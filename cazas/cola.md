@@ -119,6 +119,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | en curso | en curso | — |
+| 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | en curso | en curso | — |
 | 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | en curso | en curso | — |
 | 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | instant download, printable planner, gumroad, payhip, cheat sheet pdf, spreadsheet template + 15 conteos por page_id | 1 tarjeta (Studio Facile); 3 señales | 4 nodos nuevos |
 | 2026-11-30 (17:38, pedida por el dueño) | EN | A huella | — | study guide pdf, workbook pdf, checklist bundle + 5 conteos page_id | 0 tarjetas; señal Maestrías Digitales | 1 nodo nuevo |
