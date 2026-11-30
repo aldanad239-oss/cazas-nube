@@ -97,4 +97,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | en curso | en curso | — |
 | | | | | | | |
