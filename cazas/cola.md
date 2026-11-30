@@ -41,6 +41,20 @@ los nichos que emergen.
 | manualidades | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | religion | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | relaciones | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
+| oficios-de-obra-y-taller | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| juegos-de-mesa-rol-y-misterio | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| community-manager-y-social-media | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| musica | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| reparacion-de-electrodomesticos | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| reconquista | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| fitness-generico | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| running | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| tai-chi-y-qigong-para-seniors | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| antiedad-y-cuidado-personal | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| relojes | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| ciclismo | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| literatura | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
+| artesania-diy-y-crochet | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
 | estudio-visual-pdf | — | EN | superficial | 2026-11-30 · huella (6 kw) + 5 consultas por page_id | Studio Facile ≥30/311 → tarjeta; perforar subnichos (examen, oficios, idiomas) y buscar clones | B perforar |
 | planes-de-clase-instructores | — | EN | virgen | apareció por huella 2026-11-30 | The Ascent Club 367 ads, ráfaga nueva; re-medir cohorte tras 07-dic | re-medir |
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
