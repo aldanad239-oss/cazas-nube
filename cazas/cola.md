@@ -60,6 +60,8 @@ los nichos que emergen.
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
 | planners-2027-imprimibles | — | EN | virgen | apareció por huella 2026-11-30 | muchos micro-anunciantes Etsy; ninguno con 10 de 7+ | B perforar |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
+| mapas-mentais-concursos-br | mapas-mentales-pdf | BR | superficial | 2026-11-30 · huella + 7 consultas por page_id | Mapas Visuais & ilustrados ≥22/187 → tarjeta; perforar materias (concursos, medicina, ENEM) y buscar clones | B perforar |
+| guias-prescricao-medicina-br | — | BR | virgen | apareció por huella 2026-11-30 | Isabelly Martins 10 ads ≤1 día; re-medir ~07-dic | re-medir |
 
 ---
 
@@ -87,6 +89,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 | página grande en EN (>50 ads) | la API ordena por creación desc. y no pagina: los 50 son todos recientes | partir por palabras del título con `page_ids` (`Made Visual`, `drawings`) y deduplicar por id |
 | `instant download` `gumroad` `payhip` (EN) | devuelven ads de las últimas 48 h + apps/Pocket FM | usar entregable + tema |
+| `planilha pronta` (BR) | arrastra short-dramas («Continuar», «Continue assistindo») | `material digital`, `guia prático pdf` |
+| página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
 
 ## Operadores a seguir (modo C)
 
@@ -120,7 +124,7 @@ la completa al terminar.
 |---|---|---|---|---|---|---|
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | en curso | en curso | — |
 | 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | en curso | en curso | — |
-| 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | en curso | en curso | — |
+| 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | guia prático pdf, planilha pronta, material digital + 9 conteos por page_id | 1 tarjeta (Mapas Visuais & ilustrados); 4 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | instant download, printable planner, gumroad, payhip, cheat sheet pdf, spreadsheet template + 15 conteos por page_id | 1 tarjeta (Studio Facile); 3 señales | 4 nodos nuevos |
 | 2026-11-30 (17:38, pedida por el dueño) | EN | A huella | — | study guide pdf, workbook pdf, checklist bundle + 5 conteos page_id | 0 tarjetas; señal Maestrías Digitales | 1 nodo nuevo |
 | | | | | | | |
