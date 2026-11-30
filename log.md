@@ -8,3 +8,5 @@
 
 ## [2026-11-30] caza-auto | BR huella (tarde) → 1 candidato a bandeja (Mapas Visuais & ilustrados)
 ## [2026-11-30] caza-auto | ES huella (tarde) → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | EU huella (tarde) → 1 candidato a bandeja (Marco Rinaldi · Analisi Cliniche IT)

@@ -60,6 +60,9 @@ los nichos que emergen.
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
 | planners-2027-imprimibles | — | EN | virgen | apareció por huella 2026-11-30 | muchos micro-anunciantes Etsy; ninguno con 10 de 7+ | B perforar |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
+| biblioteca-schede-illustrate-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
+| mapas-concursos-publicos-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | La Mappa ASMEL/ASL/Allegato A, Concorsi in Mappe: cohortes < 10 por página | B perforar |
+| paquetes-digital-books-ro | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Digital Books RO ≥41 de 7+ días; producto desconocido | verificar en la PC |
 | mapas-mentais-concursos-br | mapas-mentales-pdf | BR | superficial | 2026-11-30 · huella + 7 consultas por page_id | Mapas Visuais & ilustrados ≥22/187 → tarjeta; perforar materias (concursos, medicina, ENEM) y buscar clones | B perforar |
 | guias-prescricao-medicina-br | — | BR | virgen | apareció por huella 2026-11-30 | Isabelly Martins 10 ads ≤1 día; re-medir ~07-dic | re-medir |
 | fichas-visuales-guias-profesionales | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Aprende con Guias Profesionales 50+ ads ≤2 días, cohorte 0; re-medir ~08-dic | re-medir |
@@ -94,6 +97,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `planilha pronta` (BR) | arrastra short-dramas («Continuar», «Continue assistindo») | `material digital`, `guia prático pdf` |
 | página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
 | `ebook paso a paso` (ES) | 393 mil resultados, basura | entregable + tema |
+| `ghid pdf` (RO) / `guida pdf` (IT) | psicoterapeutas, servicios, apps y lead magnets «Ebook gratuito» ocupan los 50 | entregable + tema: `schede illustrate`, `riassunti schemi pdf`, `pachet digital PDF` |
 
 ## Operadores a seguir (modo C)
 
@@ -126,7 +130,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | guía PDF acceso inmediato, plantillas editables pdf, apuntes resumidos pdf, ebook paso a paso, pack digital hotmart, checklist plantilla excel, manual completo ebooks bonos + 9 conteos page_id | 0 tarjetas; 3 señales | 2 nodos nuevos |
-| 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | en curso | en curso | — |
+| 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | ghid pdf (RO), pachet digital PDF (RO), guida pdf (IT), mappe concettuali (IT), riassunti schemi pdf (IT) + 9 conteos por page_id | 1 tarjeta (Marco Rinaldi · Analisi Cliniche IT); 2 señales | 3 nodos nuevos |
 | 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | guia prático pdf, planilha pronta, material digital + 9 conteos por page_id | 1 tarjeta (Mapas Visuais & ilustrados); 4 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | instant download, printable planner, gumroad, payhip, cheat sheet pdf, spreadsheet template + 15 conteos por page_id | 1 tarjeta (Studio Facile); 3 señales | 4 nodos nuevos |
 | 2026-11-30 (17:38, pedida por el dueño) | EN | A huella | — | study guide pdf, workbook pdf, checklist bundle + 5 conteos page_id | 0 tarjetas; señal Maestrías Digitales | 1 nodo nuevo |

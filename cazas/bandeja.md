@@ -68,6 +68,19 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 La Biblioteca delle Analisi Cliniche — Marco Rinaldi IT · `biblioteca-schede-illustrate-it` · 2026-11-30 · sesión EU
+- **Qué es:** biblioteca de schede illustrate sobre análisis clínicos (PDF), de una fábrica multi-SKU de «schede illustrate» (acuariofilia 400+, etc.). Precio no visible (moneda del ad USD).
+- **Por qué es ganador:** cohorte ≥16 ads de 7+ días (≈30 días) / 189 activos de la página, un solo page_id (piso: la API no pagina) · operador vivo, lanza SKUs nuevos cada pocos días · no se ve marca personal en los títulos · longevidad por API, snapshot no verificado desde la nube · ojo: los 16 son un solo lote de creación.
+- **Qué hacer:** modelar la biblioteca de fichas visuales de análisis clínicos para profesionales/estudiantes de salud y llevarla a RO (también FR/DE; IT ya la corre el operador). Antes, mirar en la PC el embudo y el precio y confirmar que no hay cara.
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1438754135979298)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día EU (2026-11-30 tarde)**
+- Digital Books (1460770633775833) RO: ≥41 de 7+ días / 50 activos (piso), mismo creativo «⭐ 4,9/5,0» sin copy por API; no sé qué vende → verificar en la PC. Familia: Digital Shop, Biblioteca Profesional, Edu Digital (1-3 ads).
+- La Mappa ASMEL 2026 / ASL 2027 / Allegato A (IT): mapas mentales para concursos públicos (17,90 € · garantía 30 días), 12 activos y cohorte 3 en la mayor; mismo molde que Maestrías Digitales (EN).
+
+
 ---
 
 ## Revisiones
