@@ -39,6 +39,10 @@ histórico.
 - Smarter Guides HQ (1459644813890377): 69 ads de guías de examen ilustradas (CNA, CPT, EMT, PTCE); ads de hace 4-5 días → re-medir ~12-dic.
 - Rovera Studio / Dragon Fire Method / Quiet Days Printables / LCSW Strategy: plantillas y planners con 8-13 ads, ninguno con 10 de 7+ días.
 
+EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guide pdf, workbook pdf, checklist bundle y 5 conteos por page_id.
+- Maestrías Digitales (1242730725591726): 313 ads de mapas mentales PDF («ALL OF MATH IN 120 MAPS»…) lanzados hace ≤6 días, cohorte 7+ = 0 → re-medir 02-03 dic; candidata fuerte.
+- Skills Illustrated (1492143260638583) 10 ads de guías ilustradas de granja y Osby (1283815731492515) 25 ads de CCRN: <4 días, cohorte 0.
+
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->

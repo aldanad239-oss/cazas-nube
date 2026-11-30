@@ -3,3 +3,5 @@
 ## [2026-11-30] caza | Programa de caza en la nube instalado desde el kit — nichos excluidos: recetarios, neurokids, actividades-para-adultos-mayor, manualidades, religion, relaciones
 
 ## [2026-11-30] caza-auto | EN huella (tarde) → 1 candidato a bandeja (Studio Facile)
+
+## [2026-11-30] caza-auto | EN huella (2ª, pedida por el dueño) → 0 candidatos a bandeja
