@@ -5,3 +5,5 @@
 ## [2026-11-30] caza-auto | EN huella (tarde) → 1 candidato a bandeja (Studio Facile)
 
 ## [2026-11-30] caza-auto | EN huella (2ª, pedida por el dueño) → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | BR huella (tarde) → 1 candidato a bandeja (Mapas Visuais & ilustrados)

@@ -45,6 +45,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas mentais PDF para concursos — «Mapas Visuais & ilustrados» BR · `mapas-mentais-concursos-br` · 2026-11-30 · sesión BR
+- **Qué es:** mapas mentales visuales/ilustrados en PDF (tema concursos públicos); los ads solo muestran estrellas («9.8/10», «4.8/5»). Precio no visible (BRL).
+- **Por qué es ganador:** cohorte ≥22 de 7+ días / 187 activos, un solo page_id (piso: la API no pagina) · el más viejo ~84 días y aún vivo · ads creados en ≥6 fechas distintas, incluidos hoy · página temática, no marca personal · en EN el mismo formato (Maestrías Digitales, 313 ads) acaba de aparecer.
+- **Qué hacer:** modelar el formato «mapas visuales por materia/examen» y llevarlo a IT y RO (también FR/DE); empezar por 2-3 materias de examen local. Ojo: no es el molde de idiomas ya 🔴 (Fluente com Legenda).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1316538911539485)
+- **Landing:** no disponible (la API no trae URL); verificar precio y embudo en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-11-30 tarde)**
+- Isabelly Martins (904757272722592): guías de prescripciones para estudiantes de medicina, 10 ads de ≤1 día; cohorte 0 → re-medir ~07-dic.
+- Saber na Prática (1480339365163035): 15 activos, solo 1 con 7+ días; no pasa.
+- Fabiola Meloo (199927703210273): 23 ads «Baixe agora mesmo» lanzados hoy; cohorte 0 → re-medir ~07-dic.
+- Huella `planilha pronta` en BR trae short-dramas: no sirve.
+
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
