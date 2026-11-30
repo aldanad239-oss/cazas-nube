@@ -34,9 +34,11 @@ DESCARTAR, contactar a un vendedor, `git push --force`.
 - **Siempre primero `git pull --rebase origin main`**: la bandeja que ves en el disco puede tener horas.
 - **«procesá la bandeja»** (o «revisé la bandeja»): Claude hace `git pull`, muestra las tarjetas pendientes en el
   chat y el dueño decide **con palabras**, nunca editando el archivo:
-  - `Idea` → Claude crea la ficha `wiki/productos/<slug>/<slug>.md` (estado Idea) desde el informe de RAW, con
-    oferta, ángulo, embudo, precio, par mercado fuente → destino y los `ad_snapshot_url` más duplicados; y la suma
-    a «Winners cazados» del hub.
+  - `Idea` → **la ficha se escribe en el cerebro de Obsidian que contiene este repo** (carpeta padre: `11 Competidores`
+    con su plantilla y, si hay producto propio para hacer, `14 Banco de ideas`), desde el informe de RAW, con oferta,
+    ángulo, embudo, precio, par mercado fuente → destino y los `ad_snapshot_url` más duplicados. Acá solo se suma a
+    «Winners cazados» del hub con el enlace a esa ficha. No se crean fichas en `wiki/productos/` (regla del
+    `CLAUDE.md` del cerebro, 2026-11-30).
   - `tirar` → fila en `descartados.md` con el motivo y la permanencia que diga el dueño.
   - `re-cazar <fecha>` → agenda del hub. `profundizar` → el nodo vuelve a la cola en modo B.
   Las tarjetas decididas bajan al histórico de la bandeja y se anota la tasa de aprobación (`Idea` / revisadas):
