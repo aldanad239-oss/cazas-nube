@@ -58,6 +58,9 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 - Saber na Prática (1480339365163035): 15 activos, solo 1 con 7+ días; no pasa.
 - Fabiola Meloo (199927703210273): 23 ads «Baixe agora mesmo» lanzados hoy; cohorte 0 → re-medir ~07-dic.
 - Huella `planilha pronta` en BR trae short-dramas: no sirve.
+- Prof Fabio Zouain (185927154604884): «500 questões comentadas» por Guarda Municipal de cada ciudad, 15 activos, cohorte 4: fábrica por ciudad viva, no llega a 10 (2ª sesión BR).
+- Revisão Civil (1380225111839250): resúmenes/mapas/flashcards de Eng. Civil, 12 activos, cohorte 0 (el más viejo 6 días) → re-medir ~07-dic.
+- Mapa dos Idiomas (1477444015452260): «520 aulas prontas» de inglés, cohorte 0; molde idiomas ya en lista negra.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 

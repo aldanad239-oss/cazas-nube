@@ -67,6 +67,8 @@ los nichos que emergen.
 | guias-prescricao-medicina-br | — | BR | virgen | apareció por huella 2026-11-30 | Isabelly Martins 10 ads ≤1 día; re-medir ~07-dic | re-medir |
 | fichas-visuales-guias-profesionales | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Aprende con Guias Profesionales 50+ ads ≤2 días, cohorte 0; re-medir ~08-dic | re-medir |
 | seguridad-e-higiene-capacitacion | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Higiene y Seguridad Latinoamérica cohorte 9/18; re-medir ~07-dic; ojo oficios-de-obra | re-medir |
+| concursos-resumos-y-mapas-br | — | BR | virgen | apareció por huella 2026-11-30 (BR tarde) | Revisão Civil 12 ads (0 de 7+), Resumos Odonto 6 (2), Prof Fabio Zouain 15 (4), Clube da Venda 6 (0); ninguno llega a 10 | B perforar (subnichos: concursos, salud/enfermería, ingeniería) |
+| reforma-tributaria-2027-br | — | BR | virgen | apareció por huella 2026-11-30 (BR tarde) | Geo Jogos «Reforma Tributária em Mapas 2027», Prof. Pontalti, Contador Feliz: sin contar; ventana por fecha (31/12) | B perforar |
 
 ---
 
@@ -93,6 +95,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 | página grande en EN (>50 ads) | la API ordena por creación desc. y no pagina: los 50 son todos recientes | partir por palabras del título con `page_ids` (`Made Visual`, `drawings`) y deduplicar por id |
+| `planilha pronta` (BR) | short-dramas («Continuar», BlinkDrama) + servicios/consultorías | `mapas mentais`, `material digital pdf` rinden mejor para ver páginas |
+| página BR con 50+ ads (Mapas Visuais & ilustrados) | la API devuelve solo los 50 más nuevos y la cohorte parece 0 | partir con `search_terms` (palabra del ad, ej. `mapas mentais`) + `page_ids` para ver los viejos |
 | `instant download` `gumroad` `payhip` (EN) | devuelven ads de las últimas 48 h + apps/Pocket FM | usar entregable + tema |
 | `planilha pronta` (BR) | arrastra short-dramas («Continuar», «Continue assistindo») | `material digital`, `guia prático pdf` |
 | página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
@@ -132,6 +136,7 @@ la completa al terminar.
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | guía PDF acceso inmediato, plantillas editables pdf, apuntes resumidos pdf, ebook paso a paso, pack digital hotmart, checklist plantilla excel, manual completo ebooks bonos + 9 conteos page_id | 0 tarjetas; 3 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | ghid pdf (RO), pachet digital PDF (RO), guida pdf (IT), mappe concettuali (IT), riassunti schemi pdf (IT) + 9 conteos por page_id | 1 tarjeta (Marco Rinaldi · Analisi Cliniche IT); 2 señales | 3 nodos nuevos |
 | 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | guia prático pdf, planilha pronta, material digital + 9 conteos por page_id | 1 tarjeta (Mapas Visuais & ilustrados); 4 señales | 2 nodos nuevos |
+| 2026-11-30 (tarde, 2ª BR) | BR | A huella (duplicada) | — | mapas mentais, ebook completo + 11 conteos por page_id | 0 tarjetas nuevas; coberturas extra en RAW `-tarde-2` | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | instant download, printable planner, gumroad, payhip, cheat sheet pdf, spreadsheet template + 15 conteos por page_id | 1 tarjeta (Studio Facile); 3 señales | 4 nodos nuevos |
 | 2026-11-30 (17:38, pedida por el dueño) | EN | A huella | — | study guide pdf, workbook pdf, checklist bundle + 5 conteos page_id | 0 tarjetas; señal Maestrías Digitales | 1 nodo nuevo |
 | | | | | | | |
