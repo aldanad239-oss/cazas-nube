@@ -61,6 +61,11 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas editables, apuntes resumidos, pack digital, checklist plantilla y 9 conteos por page_id.
+- Higiene y Seguridad Latinoamérica (564187653627376): 600 charlas de seguridad en 6 ebooks + 30 PowerPoint, cohorte 9 / 18 (a uno de la vara), USD; roza oficios-de-obra → mirar antes de decidir; re-medir ~07-dic.
+- Aprende con Guias Profesionales (1380966491766673): ráfaga de «50 fichas» visuales por tema (normas, contrataciones, procedimiento laboral), MXN, 50+ ads ≤ 2 días, cohorte 0 → re-medir ~08-dic; candidata fuerte.
+- Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
+
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
 ---
