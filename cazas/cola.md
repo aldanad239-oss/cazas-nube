@@ -41,6 +41,10 @@ los nichos que emergen.
 | manualidades | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | religion | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | relaciones | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
+| estudio-visual-pdf | — | EN | superficial | 2026-11-30 · huella (6 kw) + 5 consultas por page_id | Studio Facile ≥30/311 → tarjeta; perforar subnichos (examen, oficios, idiomas) y buscar clones | B perforar |
+| planes-de-clase-instructores | — | EN | virgen | apareció por huella 2026-11-30 | The Ascent Club 367 ads, ráfaga nueva; re-medir cohorte tras 07-dic | re-medir |
+| guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
+| planners-2027-imprimibles | — | EN | virgen | apareció por huella 2026-11-30 | muchos micro-anunciantes Etsy; ninguno con 10 de 7+ | B perforar |
 
 ---
 
@@ -66,6 +70,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
+| página grande en EN (>50 ads) | la API ordena por creación desc. y no pagina: los 50 son todos recientes | partir por palabras del título con `page_ids` (`Made Visual`, `drawings`) y deduplicar por id |
+| `instant download` `gumroad` `payhip` (EN) | devuelven ads de las últimas 48 h + apps/Pocket FM | usar entregable + tema |
 
 ## Operadores a seguir (modo C)
 
@@ -97,5 +103,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | en curso | en curso | — |
+| 2026-11-30 (tarde) | EN | A huella (cola vacía, sin nodo B) | — | instant download, printable planner, gumroad, payhip, cheat sheet pdf, spreadsheet template + 15 conteos por page_id | 1 tarjeta (Studio Facile); 3 señales | 4 nodos nuevos |
 | | | | | | | |

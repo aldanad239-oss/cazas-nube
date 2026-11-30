@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Libros PDF ilustrados «Made Visual» — Studio Facile US/GB/NZ · `estudio-visual-pdf` · 2026-11-30 · sesión EN
+- **Qué es:** serie de libros/guías PDF ilustrados por tema («X Made Visual», «X, finally clear», «explained with drawings»: salud, oficios, idiomas, economía, cerveza, IA) + bundle «3 books, one small price». Gancho: «Flip through before you download» (hojear páginas). Precio no visible (USD).
+- **Por qué es ganador:** cohorte ≥30 ads (piso) de 7+ días / 311 activos, un solo page_id · ads desde ~05-nov (25 días) y aún vivos · lanza tema nuevo cada pocos días (fábrica multi-SKU) · no es marca personal · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar la plantilla visual y llevarla a IT y DE (también FR/RO); empezar por 2-3 temas de examen/oficio local y un bundle de 3. Ángulo: vista previa de páginas.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1272162682644374) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1272162682644374) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1272162682644374)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día EN (2026-11-30 tarde)**
+- The Ascent Club (page 102421131594782): 367 ads, ráfaga de planes de clase imprimibles por nicho lanzada hoy; cohorte 7+ = 0 → re-medir en 7 días.
+- Smarter Guides HQ (1459644813890377): 69 ads de guías de examen ilustradas (CNA, CPT, EMT, PTCE); ads de hace 4-5 días → re-medir ~12-dic.
+- Rovera Studio / Dragon Fire Method / Quiet Days Printables / LCSW Strategy: plantillas y planners con 8-13 ads, ninguno con 10 de 7+ días.
+
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
