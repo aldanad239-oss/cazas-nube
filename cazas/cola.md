@@ -133,6 +133,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 (tarde 2ª, 18:34) | EN | B perforar | planners-2027-imprimibles | en curso | en curso | en curso |
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | guía PDF acceso inmediato, plantillas editables pdf, apuntes resumidos pdf, ebook paso a paso, pack digital hotmart, checklist plantilla excel, manual completo ebooks bonos + 9 conteos page_id | 0 tarjetas; 3 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | ghid pdf (RO), pachet digital PDF (RO), guida pdf (IT), mappe concettuali (IT), riassunti schemi pdf (IT) + 9 conteos por page_id | 1 tarjeta (Marco Rinaldi · Analisi Cliniche IT); 2 señales | 3 nodos nuevos |
 | 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | guia prático pdf, planilha pronta, material digital + 9 conteos por page_id | 1 tarjeta (Mapas Visuais & ilustrados); 4 señales | 2 nodos nuevos |
