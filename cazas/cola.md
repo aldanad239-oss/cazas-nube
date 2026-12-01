@@ -140,6 +140,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | en curso | en curso | — |
 | 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | planner pdf (RO), modelli excel, checklist pdf, kit contabile (IT), fișe ilustrate, șabloane Excel (RO) + 8 conteos page_id | 1 tarjeta (Giulia Ferraresi IT, ≥18/169, nodo kits-contables-pdf-excel); 3 señales (Studio Facile RO 18/20) | kits-contables-pdf-excel sube a IT; 3 nodos EU siguen virgen |
 | 2026-11-30 (tarde 2ª, 18:45) | ES | C operadores (sin nodo ES libre: ambos tocados hoy) con huellas distintas | — | apuntes enfermería pdf, plantillas contabilidad excel, kit contable práctico + 5 conteos page_id | 1 tarjeta (Ebookify 28/38; 2º operador Formación Práctica AR); 1 señal | 1 nodo nuevo |
 | 2026-11-30 (tarde 3ª, 18:36) | BR | B perforar | reforma-tributaria-2027-br | reforma tributária mapas/guia/ebook, IBS CBS material, mapas mentais contabilidade + 7 conteos page_id | 1 tarjeta (Resumos Animados, 11/39, nodo mapas-mentais-concursos-br); reforma tributária: ráfaga, cohorte 0 en todas | reforma-tributaria-2027-br superficial; 2 nodos nuevos |
