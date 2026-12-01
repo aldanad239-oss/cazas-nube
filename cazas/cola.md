@@ -58,7 +58,7 @@ los nichos que emergen.
 | estudio-visual-pdf | — | EN | superficial | 2026-11-30 · huella (6 kw) + 5 consultas por page_id | Studio Facile ≥30/311 → tarjeta; perforar subnichos (examen, oficios, idiomas) y buscar clones | B perforar |
 | planes-de-clase-instructores | — | EN | virgen | apareció por huella 2026-11-30 | The Ascent Club 367 ads, ráfaga nueva; re-medir cohorte tras 07-dic | re-medir |
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
-| planners-2027-imprimibles | — | EN | virgen | apareció por huella 2026-11-30 | muchos micro-anunciantes Etsy; ninguno con 10 de 7+ | B perforar |
+| planners-2027-imprimibles | — | EN | superficial | 2026-11-30 tarde · 8 kw + 3 conteos page_id | micro-anunciantes Etsy, ninguno con 10 de 7+; Atlas Media Group ≥35/70 pero hobby (cruceros, billar, genealogía) | B perforar avatar profesional (enfermería, inmobiliaria, freelancers) |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
 | biblioteca-schede-illustrate-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
 | mapas-concursos-publicos-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | La Mappa ASMEL/ASL/Allegato A, Concorsi in Mappe: cohortes < 10 por página | B perforar |
@@ -133,7 +133,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-11-30 (tarde 2ª, 18:34) | EN | B perforar | planners-2027-imprimibles | en curso | en curso | en curso |
+| 2026-11-30 (tarde 2ª, 18:34) | EN | B perforar | planners-2027-imprimibles | 2027 planner printable, teacher planner 2027, nurse planner, budget planner, student planner, small business planner pdf, ADHD planner, cruise planner + 3 conteos page_id | 0 tarjetas; 1 señal (Atlas Media Group, hobby) | superficial |
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | guía PDF acceso inmediato, plantillas editables pdf, apuntes resumidos pdf, ebook paso a paso, pack digital hotmart, checklist plantilla excel, manual completo ebooks bonos + 9 conteos page_id | 0 tarjetas; 3 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | ghid pdf (RO), pachet digital PDF (RO), guida pdf (IT), mappe concettuali (IT), riassunti schemi pdf (IT) + 9 conteos por page_id | 1 tarjeta (Marco Rinaldi · Analisi Cliniche IT); 2 señales | 3 nodos nuevos |
 | 2026-11-30 (tarde) | BR | A huella (sin nodos BR en la cola) | — | guia prático pdf, planilha pronta, material digital + 9 conteos por page_id | 1 tarjeta (Mapas Visuais & ilustrados); 4 señales | 2 nodos nuevos |

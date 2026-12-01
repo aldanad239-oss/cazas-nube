@@ -26,6 +26,9 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-11-30 (3ª corrida, tarde): nada que pase la vara; se barrió 2027 planner printable, teacher/nurse/budget/student/ADHD planner, small business planner pdf, cruise planner y 3 conteos por page_id.
+- Atlas Media Group (1254679187727827): fábrica multi-SKU, 70 activos, ≥35 de 7+ días (cruceros Alaska, Pool Practice Book, moldes navideños de madera, genealogía), pero avatares de hobby y entregable (PDF vs libro físico) no confirmable por API → solo señal; verificar en la PC.
+
 ### 🎯 Libros PDF ilustrados «Made Visual» — Studio Facile US/GB/NZ · `estudio-visual-pdf` · 2026-11-30 · sesión EN
 - **Qué es:** serie de libros/guías PDF ilustrados por tema («X Made Visual», «X, finally clear», «explained with drawings»: salud, oficios, idiomas, economía, cerveza, IA) + bundle «3 books, one small price». Gancho: «Flip through before you download» (hojear páginas). Precio no visible (USD).
 - **Por qué es ganador:** cohorte ≥30 ads (piso) de 7+ días / 311 activos, un solo page_id · ads desde ~05-nov (25 días) y aún vivos · lanza tema nuevo cada pocos días (fábrica multi-SKU) · no es marca personal · longevidad por API, snapshot no verificado desde la nube.
