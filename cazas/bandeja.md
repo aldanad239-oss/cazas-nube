@@ -128,6 +128,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-01: nada que pase la vara; se barrió schede illustrate / schede infermieristica / anatomia illustrata (IT) y fișe ilustrate / anatomie ilustrată (RO).
+
+**Señales del día EU (2026-12-01 mañana)**
+- Studio Facile IT (1232011766670582): cohorte ≥22 de 7+ días / 482 activos (piso), el más viejo ~19 días → corrige la señal del 11-30 (no era solo ráfaga): IT está tomada por el mismo operador de la tarjeta EN «Made Visual»; destino restante DE/FR.
+- Fenix Library (1455853117614278) IT: fábrica de guías visuales «N pagine» (anatomía dental, neuroanatomía, POCUS, corso DM 140, drone, patente nautica), 98 activos, cohorte 0 (el más viejo ~6 d) → re-medir ~08-dic; candidata fuerte.
+- EmoLab (1396487370222672) IT: «Atlante Visivo di Immunoematologia», 10 ads de 7+ días pero 0 activos → cementerio.
+
 ### 🎯 Kit Contabile Pratico 2027 (7 quaderni + 8 bonus) — Giulia Ferraresi IT · `kits-contables-pdf-excel` · 2026-11-30 (tarde 2ª) · sesión EU
 - **Qué es:** kit de contabilidad práctica en 7 cuadernos + 8 bonus (PDF/Excel, «Kit Contabile Pratico 2027»), en italiano; hermano de la tarjeta ES (Ebookify, kit contable por país). Precio no visible (moneda del ad USD).
 - **Por qué es ganador:** cohorte ≥18 ads de 7+ días / 169 activos, un solo page_id (piso: la API devuelve 50) · el más viejo ~12 días, 5 lotes de creación, el último de hoy · el mismo kit rota por fanpages hermanas (Marica Saggesi «Contabilità in Pratica 2027», Camille Dubois «paghe e contributi») = operador que escala · longevidad por API, snapshot no verificado desde la nube.

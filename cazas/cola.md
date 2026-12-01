@@ -60,7 +60,7 @@ los nichos que emergen.
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
 | planners-2027-imprimibles | — | EN | superficial | 2026-11-30 tarde · 8 kw + 3 conteos page_id | micro-anunciantes Etsy, ninguno con 10 de 7+; Atlas Media Group ≥35/70 pero hobby (cruceros, billar, genealogía) | B perforar avatar profesional (enfermería, inmobiliaria, freelancers) |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
-| biblioteca-schede-illustrate-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
+| biblioteca-schede-illustrate-it | — | EU | superficial | 2026-12-01 · 4 kw IT + 3 RO + 9 conteos; apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
 | mapas-concursos-publicos-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | La Mappa ASMEL/ASL/Allegato A, Concorsi in Mappe: cohortes < 10 por página | B perforar |
 | paquetes-digital-books-ro | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Digital Books RO ≥41 de 7+ días; producto desconocido | verificar en la PC |
 | kits-contables-pdf-excel | — | ES · EU | superficial | apareció por huella 2026-11-30 (tarde 2ª) · 3 kw + 5 conteos; EU 2026-11-30 tarde 2ª: IT Giulia Ferraresi ≥18/169 → tarjeta (Marica Saggesi, Camille Dubois hermanas) | Ebookify 28/38 → tarjeta; Formación Práctica AR ≥30/108 (¿«anillado» físico?); Modopro PE | B perforar (nómina, impuestos por país, estudiantes) |
@@ -108,6 +108,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `planilha pronta` (BR) | arrastra short-dramas («Continuar», «Continue assistindo») | `material digital`, `guia prático pdf` |
 | página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
 | `ebook paso a paso` (ES) | 393 mil resultados, basura | entregable + tema |
+| `anatomie ilustrată` / `fișe asistenți medicali PDF` (RO) | 0-5 resultados, salud ilustrada casi no existe en RO | `fișe ilustrate` (64) rinde para ver páginas |
 | `ghid pdf` (RO) / `guida pdf` (IT) | psicoterapeutas, servicios, apps y lead magnets «Ebook gratuito» ocupan los 50 | entregable + tema: `schede illustrate`, `riassunti schemi pdf`, `pachet digital PDF` |
 | `reforma tributária guia` / `IBS CBS` (BR) | traen contadores, consultorías y cursos (servicios) | `reforma tributária mapas`, `reforma tributária ebook` con `ALL` |
 | `plantillas contabilidad excel` (ES) | academias y cursos en vivo | `kit contable práctico` rinde |
@@ -150,7 +151,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | en curso | en curso | en curso |
+| 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | schede illustrate, schede infermieristica, anatomia illustrata, tavole illustrate medicina (IT); fișe ilustrate, anatomie ilustrată, fișe asistenți medicali PDF (RO) + 9 conteos page_id | 0 tarjetas; 3 señales (Studio Facile IT ≥22/482 = misma oferta de la tarjeta EN; Fenix Library cohorte 0/98; EmoLab 0 activos) | superficial |
 | 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
 | 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | 5 conteos page_id (Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos, Prof Fabio Zouain) | 0 tarjetas nuevas; Resumos Animados 11/40 estable con 2 editais nuevos; Fabio Zouain 5/15; Mente Contábil 0/37; Mapeia 1/7 | operadores sembrados en la tabla; Mente Contábil re-medir ~04-dic |
 | 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | planner pdf (RO), modelli excel, checklist pdf, kit contabile (IT), fișe ilustrate, șabloane Excel (RO) + 8 conteos page_id | 1 tarjeta (Giulia Ferraresi IT, ≥18/169, nodo kits-contables-pdf-excel); 3 señales (Studio Facile RO 18/20) | kits-contables-pdf-excel sube a IT; 3 nodos EU siguen virgen |
