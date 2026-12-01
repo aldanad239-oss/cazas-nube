@@ -80,6 +80,17 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Contable Práctico (70 casos, PDF + Excel) — Ebookify MX/GT · `kits-contables-pdf-excel` · 2026-11-30 · sesión ES
+- **Qué es:** kit de contabilidad práctica por país (70 casos reales de México y de Guatemala en PDF + Excel), calculadoras de IVA y aguinaldo, calendario fiscal SAT 2027; cobro por transferencia. Precio no visible (moneda del ad USD).
+- **Por qué es ganador:** cohorte 28 / 38 activos de 7+ días, un solo page_id (≈24 días el más viejo) · replica el molde país a país (México, Guatemala, Declaraguate) · segundo operador con la misma oferta: Formación Práctica AR (≥30 de 7+ / 108 activos, «Kit Contable Definitivo») · sin cara en los títulos · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el kit de casos + plantillas Excel con la normativa fiscal local y llevarlo a RO, IT, FR o DE (mercado fuente ES). Antes, en la PC: ver embudo/precio y si el «Combo Contable anillado» de Formación Práctica es físico.
+- **Ads Library:** [Ebookify MX](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=530640753468877) · [Formación Práctica AR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1314377845092137)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 · Decisión: —
+
+Señales del día ES (tarde 2ª):
+- Doctor PDF (114914206902993): fichas visuales de enfermería y guardias, MXN, cohorte 3 / 16; no llega, vigilar.
+
 ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas editables, apuntes resumidos, pack digital, checklist plantilla y 9 conteos por page_id.
 - Higiene y Seguridad Latinoamérica (564187653627376): 600 charlas de seguridad en 6 ebooks + 30 PowerPoint, cohorte 9 / 18 (a uno de la vara), USD; roza oficios-de-obra → mirar antes de decidir; re-medir ~07-dic.
 - Aprende con Guias Profesionales (1380966491766673): ráfaga de «50 fichas» visuales por tema (normas, contrataciones, procedimiento laboral), MXN, 50+ ads ≤ 2 días, cohorte 0 → re-medir ~08-dic; candidata fuerte.
