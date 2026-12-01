@@ -98,6 +98,19 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Contabile Pratico 2027 (7 quaderni + 8 bonus) — Giulia Ferraresi IT · `kits-contables-pdf-excel` · 2026-11-30 (tarde 2ª) · sesión EU
+- **Qué es:** kit de contabilidad práctica en 7 cuadernos + 8 bonus (PDF/Excel, «Kit Contabile Pratico 2027»), en italiano; hermano de la tarjeta ES (Ebookify, kit contable por país). Precio no visible (moneda del ad USD).
+- **Por qué es ganador:** cohorte ≥18 ads de 7+ días / 169 activos, un solo page_id (piso: la API devuelve 50) · el más viejo ~12 días, 5 lotes de creación, el último de hoy · el mismo kit rota por fanpages hermanas (Marica Saggesi «Contabilità in Pratica 2027», Camille Dubois «paghe e contributi») = operador que escala · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** IT ya la corre el operador; llevar el kit (casos + plantillas Excel con normativa local) a RO, FR o DE, junto con la tarjeta ES (mismo molde, mercado fuente ES/IT). Antes, en la PC: ver embudo/precio y confirmar que no hay cara (el nombre de página es de persona; los títulos son de producto).
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1299765756564104)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día EU (2026-11-30 tarde 2ª)**
+- Studio Facile RO (1272162682644374, mismo page_id de la tarjeta EN «Made Visual»): cohorte 18 / 20 de 7+ días, el más viejo ~20 días, «… în imagini» → RO ya la corre el operador; en IT la página hermana (1232011766670582) tiene 482 activos en ráfaga de ≤3,5 días. La tarjeta EN decía «llevarlo a IT»: IT y RO están tomadas, queda DE/FR.
+- Pixel Academy (1391770477350786) IT: guías «Illustrato» (Controllo di Gestione, BIM e Revit, SAP, Project Management) con «2 guide in regalo», 25 activos, ráfaga de hoy, cohorte 1 → re-medir ~08-dic.
+- Grafetta (1519501427902439) RO: «Sterilizarea ilustrată + 2 cărți cadou», 5 ads de hoy, cohorte 0 → re-medir ~08-dic.
+
 ### 🎯 La Biblioteca delle Analisi Cliniche — Marco Rinaldi IT · `biblioteca-schede-illustrate-it` · 2026-11-30 · sesión EU
 - **Qué es:** biblioteca de schede illustrate sobre análisis clínicos (PDF), de una fábrica multi-SKU de «schede illustrate» (acuariofilia 400+, etc.). Precio no visible (moneda del ad USD).
 - **Por qué es ganador:** cohorte ≥16 ads de 7+ días (≈30 días) / 189 activos de la página, un solo page_id (piso: la API no pagina) · operador vivo, lanza SKUs nuevos cada pocos días · no se ve marca personal en los títulos · longevidad por API, snapshot no verificado desde la nube · ojo: los 16 son un solo lote de creación.

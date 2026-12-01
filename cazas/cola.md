@@ -63,7 +63,7 @@ los nichos que emergen.
 | biblioteca-schede-illustrate-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
 | mapas-concursos-publicos-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | La Mappa ASMEL/ASL/Allegato A, Concorsi in Mappe: cohortes < 10 por página | B perforar |
 | paquetes-digital-books-ro | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Digital Books RO ≥41 de 7+ días; producto desconocido | verificar en la PC |
-| kits-contables-pdf-excel | — | ES | superficial | apareció por huella 2026-11-30 (tarde 2ª) · 3 kw + 5 conteos | Ebookify 28/38 → tarjeta; Formación Práctica AR ≥30/108 (¿«anillado» físico?); Modopro PE | B perforar (nómina, impuestos por país, estudiantes) |
+| kits-contables-pdf-excel | — | ES · EU | superficial | apareció por huella 2026-11-30 (tarde 2ª) · 3 kw + 5 conteos; EU 2026-11-30 tarde 2ª: IT Giulia Ferraresi ≥18/169 → tarjeta (Marica Saggesi, Camille Dubois hermanas) | Ebookify 28/38 → tarjeta; Formación Práctica AR ≥30/108 (¿«anillado» físico?); Modopro PE | B perforar (nómina, impuestos por país, estudiantes) |
 | mapas-mentais-concursos-br | mapas-mentales-pdf | BR | superficial | 2026-11-30 · huella + 7 consultas por page_id | Mapas Visuais & ilustrados ≥22/187 → tarjeta; perforar materias (concursos, medicina, ENEM) y buscar clones | B perforar |
 | guias-prescricao-medicina-br | — | BR | virgen | apareció por huella 2026-11-30 | Isabelly Martins 10 ads ≤1 día; re-medir ~07-dic | re-medir |
 | fichas-visuales-guias-profesionales | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Aprende con Guias Profesionales 50+ ads ≤2 días, cohorte 0; re-medir ~08-dic | re-medir |
@@ -107,6 +107,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `ghid pdf` (RO) / `guida pdf` (IT) | psicoterapeutas, servicios, apps y lead magnets «Ebook gratuito» ocupan los 50 | entregable + tema: `schede illustrate`, `riassunti schemi pdf`, `pachet digital PDF` |
 | `reforma tributária guia` / `IBS CBS` (BR) | traen contadores, consultorías y cursos (servicios) | `reforma tributária mapas`, `reforma tributária ebook` con `ALL` |
 | `plantillas contabilidad excel` (ES) | academias y cursos en vivo | `kit contable práctico` rinde |
+| `planner pdf` (RO) | trae anuncios en inglés de otros países (muebles, Download Studio, Music Solved) | `fișe ilustrate`, `pachet digital PDF` |
 | `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
 
 ## Operadores a seguir (modo C)
@@ -139,7 +140,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | en curso | en curso | — |
+| 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | planner pdf (RO), modelli excel, checklist pdf, kit contabile (IT), fișe ilustrate, șabloane Excel (RO) + 8 conteos page_id | 1 tarjeta (Giulia Ferraresi IT, ≥18/169, nodo kits-contables-pdf-excel); 3 señales (Studio Facile RO 18/20) | kits-contables-pdf-excel sube a IT; 3 nodos EU siguen virgen |
 | 2026-11-30 (tarde 2ª, 18:45) | ES | C operadores (sin nodo ES libre: ambos tocados hoy) con huellas distintas | — | apuntes enfermería pdf, plantillas contabilidad excel, kit contable práctico + 5 conteos page_id | 1 tarjeta (Ebookify 28/38; 2º operador Formación Práctica AR); 1 señal | 1 nodo nuevo |
 | 2026-11-30 (tarde 3ª, 18:36) | BR | B perforar | reforma-tributaria-2027-br | reforma tributária mapas/guia/ebook, IBS CBS material, mapas mentais contabilidade + 7 conteos page_id | 1 tarjeta (Resumos Animados, 11/39, nodo mapas-mentais-concursos-br); reforma tributária: ráfaga, cohorte 0 en todas | reforma-tributaria-2027-br superficial; 2 nodos nuevos |
 | 2026-11-30 (tarde 2ª, 18:34) | EN | B perforar | planners-2027-imprimibles | 2027 planner printable, teacher planner 2027, nurse planner, budget planner, student planner, small business planner pdf, ADHD planner, cruise planner + 3 conteos page_id | 0 tarjetas; 1 señal (Atlas Media Group, hobby) | superficial |
