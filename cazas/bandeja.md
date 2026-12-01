@@ -48,6 +48,19 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas de revisão por concurso y cargo — «Resumos Animados» BR · `mapas-mentais-concursos-br` · 2026-11-30 (tarde 3ª) · sesión BR
+- **Qué es:** un pack de «111-158 Mapas de Revisão» por convocatoria y cargo (UFPE Assistente em Administração, Câmara de Petrolina Técnico Legislativo, Pires do Rio, São Francisco do Sul, UFMS…). Fábrica de un SKU por edital local. Precio no visible (BRL).
+- **Por qué es ganador:** cohorte 11 de 7+ días / 39 activos, un solo page_id (conteo completo, no piso) · el más viejo ~25 días y vivo · ≥8 lotes de creación distintos, el último de hoy · página temática, sin cara ni nombre de persona en los títulos · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «mapas de revisión por convocatoria + cargo» y llevarlo a IT y RO (también FR/DE); empezar por 2-3 convocatorias locales y un pack por cargo. Ojo: mismo formato visual que la tarjeta Mapas Visuais de arriba, pero la palanca es el edital local.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1454128997777436)
+- **Landing:** no disponible (la API no trae URL); verificar precio, entregable (PDF o plataforma) y embudo en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-11-30 tarde 3ª)**
+- Reforma tributária 2027 (nodo perforado): ráfaga de mapas visuales de 48 h, ningún page_id con ads de 7+ días → Mente Contábil (1392165530655958) ≥27 ads de 3,5 días «160+ Mapas Visuais», Reforma Sem Confusão (1440889595779457) 15 ads de ≤1,5 días, Santiago Ferraz (1261705450357266) ≥24 (el más viejo 6,2 d, nombre de persona), Facilitaê (220873114449117) ≥19 (el más viejo 6,9 d) → re-medir ~07-12 dic; ventana por fecha (PIS/Cofins acaban el 31/12).
+- Clube do Cálculo (1309225238944939): cálculo para ingeniería, cohorte 4 / 8 activos, el más viejo ~23 días; no llega a 10.
+- Mapeia Estudos (1438804845971404): «300 Mapas para Engenharia Civil por R$ 17,90» y «+3.000 mapas mentais para concursos», 6 ads de ≤3 días → re-medir ~08-dic.
+
 ### 🎯 Mapas mentais PDF para concursos — «Mapas Visuais & ilustrados» BR · `mapas-mentais-concursos-br` · 2026-11-30 · sesión BR
 - **Qué es:** mapas mentales visuales/ilustrados en PDF (tema concursos públicos); los ads solo muestran estrellas («9.8/10», «4.8/5»). Precio no visible (BRL).
 - **Por qué es ganador:** cohorte ≥22 de 7+ días / 187 activos, un solo page_id (piso: la API no pagina) · el más viejo ~84 días y aún vivo · ads creados en ≥6 fechas distintas, incluidos hoy · página temática, no marca personal · en EN el mismo formato (Maestrías Digitales, 313 ads) acaba de aparecer.

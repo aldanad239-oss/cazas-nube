@@ -68,7 +68,9 @@ los nichos que emergen.
 | fichas-visuales-guias-profesionales | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Aprende con Guias Profesionales 50+ ads ≤2 días, cohorte 0; re-medir ~08-dic | re-medir |
 | seguridad-e-higiene-capacitacion | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Higiene y Seguridad Latinoamérica cohorte 9/18; re-medir ~07-dic; ojo oficios-de-obra | re-medir |
 | concursos-resumos-y-mapas-br | — | BR | virgen | apareció por huella 2026-11-30 (BR tarde) | Revisão Civil 12 ads (0 de 7+), Resumos Odonto 6 (2), Prof Fabio Zouain 15 (4), Clube da Venda 6 (0); ninguno llega a 10 | B perforar (subnichos: concursos, salud/enfermería, ingeniería) |
-| reforma-tributaria-2027-br | — | BR | virgen | apareció por huella 2026-11-30 (BR tarde) | Geo Jogos «Reforma Tributária em Mapas 2027», Prof. Pontalti, Contador Feliz: sin contar; ventana por fecha (31/12) | B perforar |
+| reforma-tributaria-2027-br | — | BR | superficial | 2026-11-30 tarde 3ª · 5 kw + 7 conteos page_id | ráfaga de 48 h: Mente Contábil ≥27, Santiago Ferraz ≥24, Facilitaê ≥19, Reforma Sem Confusão 15; cohorte 7+ = 0 en todas; ventana 31/12 | re-medir ~07-12 dic (Mente Contábil, Facilitaê, Santiago Ferraz) |
+| mapas-revision-por-concurso-br | mapas-mentais-concursos-br | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Resumos Animados 11/39 → tarjeta; buscar clones por edital (Mapeia Estudos 6 ads ≤3 d, Radar Concurseiro) | B perforar |
+| ingenieria-calculo-br | — | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 4/8; Mapeia Estudos «300 Mapas Engenharia Civil R$ 17,90» | B perforar |
 
 ---
 
@@ -102,6 +104,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
 | `ebook paso a paso` (ES) | 393 mil resultados, basura | entregable + tema |
 | `ghid pdf` (RO) / `guida pdf` (IT) | psicoterapeutas, servicios, apps y lead magnets «Ebook gratuito» ocupan los 50 | entregable + tema: `schede illustrate`, `riassunti schemi pdf`, `pachet digital PDF` |
+| `reforma tributária guia` / `IBS CBS` (BR) | traen contadores, consultorías y cursos (servicios) | `reforma tributária mapas`, `reforma tributária ebook` con `ALL` |
+| `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
 
 ## Operadores a seguir (modo C)
 
@@ -133,7 +137,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-11-30 (tarde 3ª, 18:36) | BR | B perforar | reforma-tributaria-2027-br | en curso | — | — |
+| 2026-11-30 (tarde 3ª, 18:36) | BR | B perforar | reforma-tributaria-2027-br | reforma tributária mapas/guia/ebook, IBS CBS material, mapas mentais contabilidade + 7 conteos page_id | 1 tarjeta (Resumos Animados, 11/39, nodo mapas-mentais-concursos-br); reforma tributária: ráfaga, cohorte 0 en todas | reforma-tributaria-2027-br superficial; 2 nodos nuevos |
 | 2026-11-30 (tarde 2ª, 18:34) | EN | B perforar | planners-2027-imprimibles | 2027 planner printable, teacher planner 2027, nurse planner, budget planner, student planner, small business planner pdf, ADHD planner, cruise planner + 3 conteos page_id | 0 tarjetas; 1 señal (Atlas Media Group, hobby) | superficial |
 | 2026-11-30 (tarde) | ES | A huella (sin nodos ES en la cola) | — | guía PDF acceso inmediato, plantillas editables pdf, apuntes resumidos pdf, ebook paso a paso, pack digital hotmart, checklist plantilla excel, manual completo ebooks bonos + 9 conteos page_id | 0 tarjetas; 3 señales | 2 nodos nuevos |
 | 2026-11-30 (tarde) | EU | A huella (sin nodos EU en la cola) | — | ghid pdf (RO), pachet digital PDF (RO), guida pdf (IT), mappe concettuali (IT), riassunti schemi pdf (IT) + 9 conteos por page_id | 1 tarjeta (Marco Rinaldi · Analisi Cliniche IT); 2 señales | 3 nodos nuevos |

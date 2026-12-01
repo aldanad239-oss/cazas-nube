@@ -14,3 +14,5 @@
 ## [2026-11-30] caza-auto | BR huella (2ª corrida tarde, duplicada) → 0 candidatos nuevos; confirma la tarjeta Mapas Visuais
 
 ## [2026-11-30] caza-auto | EN perforar planners-2027-imprimibles (tarde) → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | BR perforar reforma-tributaria-2027-br (tarde 3ª) → 1 candidato a bandeja (Resumos Animados · mapas de revisão por concurso)
