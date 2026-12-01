@@ -48,6 +48,13 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos y Prof Fabio Zouain.
+- Señal: Resumos Animados (1454128997777436) sigue en 11/40 de 7+ días (tarjeta del 11-30 vigente) y lanzó dos editais nuevos, Prefeitura de Contagem-MG e IFFar.
+- Señal: Mapas Visuais & ilustrados sigue en 187 activos, sin cambio.
+- Señal: Mente Contábil (1392165530655958) 37 activos, cohorte 0 (el más viejo ~3 d) → re-medir ~04-dic.
+- Señal: Prof Fabio Zouain (185927154604884) cohorte 5/15, ciudades nuevas (Paulínia, Campinas, Salvador); no llega a 10.
+- Señal: Mapeia Estudos (1438804845971404) 1/7 de 7+ días; no llega a 10.
+
 ### 🎯 Mapas de revisão por concurso y cargo — «Resumos Animados» BR · `mapas-mentais-concursos-br` · 2026-11-30 (tarde 3ª) · sesión BR
 - **Qué es:** un pack de «111-158 Mapas de Revisão» por convocatoria y cargo (UFPE Assistente em Administração, Câmara de Petrolina Técnico Legislativo, Pires do Rio, São Francisco do Sul, UFMS…). Fábrica de un SKU por edital local. Precio no visible (BRL).
 - **Por qué es ganador:** cohorte 11 de 7+ días / 39 activos, un solo page_id (conteo completo, no piso) · el más viejo ~25 días y vivo · ≥8 lotes de creación distintos, el último de hoy · página temática, sin cara ni nombre de persona en los títulos · longevidad por API, snapshot no verificado desde la nube.
