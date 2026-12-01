@@ -26,6 +26,28 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías PDF ilustradas de examen y certificación «Fenix Library» — Fenix Library US/GB/NZ · `estudio-visual-pdf` · 2026-12-01 · sesión EN
+- **Qué es:** serie de guías PDF de ~55-58 páginas dibujadas, una por examen o certificación (Amateur Extra, Level 3 AET, NEBOSH, Life & Health, A2 CofC, Level 3 emergency care, sound engineering), con gancho «flip through before you download» y bundle «+ 2 bonus books». Precio no visible (USD).
+- **Por qué es ganador:** cohorte ≥24 de 7+ días / 521 activos, un solo page_id (piso: partido por palabra del título; Amateur Extra US 15 de 24 a ~13 días, Level 3 GB ≥12 de 44 a 8-10 días) · lanza SKU nuevo cada pocos días · página temática, sin cara · mismo molde que Studio Facile (segundo operador independiente) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el molde (guía ilustrada por examen local + 2 bonus + vista previa de páginas) y llevarlo a IT, DE, FR y RO empezando por 2-3 exámenes locales de salud o certificaciones profesionales; evitar los que caen en oficios de obra (ej. 18th Edition eléctrica).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1455853117614278) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1455853117614278) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1455853117614278)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+### 🎯 «X Illustrated + 2 free books» (certificaciones técnicas) — In pictures books US/GB/NZ · `estudio-visual-pdf` · 2026-12-01 · sesión EN
+- **Qué es:** guías PDF ilustradas de ~67 páginas por certificación técnica (Elevator Inspector, Fire Plans Examiner, Fire Alarm, CWI, Irrigation Technician, Confined Space Rescue, Special Hazards, D1/D2), cada una con «+ 2 free/bonus books». Precio no visible (USD).
+- **Por qué es ganador:** cohorte ≥18 de 7+ días / 147 activos, un solo page_id (piso; Fire Alarm 9 y Fire Plans Examiner 3 a 7-13 días, D1/D2 6 a 8 días; US solo ≥9 en una consulta) · temas nuevos cada pocos días · sin marca personal · mismo molde de Studio Facile y Fenix Library; Pencraft Manuals lo copia hoy (ráfaga de ≤2 días, cohorte 0).
+- **Qué hacer:** modelar tal cual el paquete «guía ilustrada + 2 bonus»; destino sugerido DE e IT (certificaciones locales de seguridad contra incendios, inspección, ADR/Sicherheit); ojo con los temas de soldadura y obra, que tocan el nicho excluido.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1354208894450767) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1354208894450767) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1354208894450767)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día EN (2026-12-01 mañana)**
+- Pencraft Manuals (1528406293682526): 298 activos, ráfaga de «X Illustrated + 2 free books» (Trapping, Forklift, Rigger, Asbestos, PI) lanzada hace ≤2 días, cohorte 0 → re-medir ~08-dic.
+- Furgo Libre (1405313469331346): clon en EUR de la guía ilustrada (Automation & PLC, Ultrasound, Photography), 27 activos, cohorte 0 (≤4.5 d) → re-medir ~08-dic.
+- Ready Room Academy (1485217448010276, 54), Claire Sullivan (BCBA, 11), Grace Whitman (MBE, 8), Daniel Brooks (ARE, 4), Doitvisual (15): guías/quizzes de examen de ≤2 días, cohorte 0 → re-medir ~08-dic.
+- Made Easy (286376951232686): guías «Money Side of…» para negocios de servicio, 6 de 7+ / 44, no llega a 10; Zonaebook.pro (858351214021820): ≥6 de 7+ / 80 (lesson plans, «Teacher Ready»), no llega a 10.
+
 EN 2026-11-30 (3ª corrida, tarde): nada que pase la vara; se barrió 2027 planner printable, teacher/nurse/budget/student/ADHD planner, small business planner pdf, cruise planner y 3 conteos por page_id.
 - Atlas Media Group (1254679187727827): fábrica multi-SKU, 70 activos, ≥35 de 7+ días (cruceros Alaska, Pool Practice Book, moldes navideños de madera, genealogía), pero avatares de hobby y entregable (PDF vs libro físico) no confirmable por API → solo señal; verificar en la PC.
 

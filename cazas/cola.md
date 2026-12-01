@@ -55,9 +55,10 @@ los nichos que emergen.
 | ciclismo | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
 | literatura | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
 | artesania-diy-y-crochet | — | todas | 🔴 | — | **EXCLUIDO por el dueño (lista «No recomendados para modelar» de Sin Filtros (2026-11-09), pasada el 2026-11-30): no se busca, no se perfora, no se agrega como hijo** |
-| estudio-visual-pdf | — | EN | superficial | 2026-11-30 · huella (6 kw) + 5 consultas por page_id | Studio Facile ≥30/311 → tarjeta; perforar subnichos (examen, oficios, idiomas) y buscar clones | B perforar |
+| estudio-visual-pdf | — | EN | profundo | 2026-12-01 · 6 kw + 12 consultas angostas + 14 conteos por page_id | Studio Facile ≥30/311 → tarjeta (11-30); Fenix Library ≥24/521 y In pictures books ≥18/147 → tarjetas (12-01); clones: Made Easy 6/44, Furgo Libre 0/27, Pencraft Manuals 0/298 | modo C: re-medir Pencraft/Furgo ~08-dic; By Made Simple cae en oficios (excluido) |
 | planes-de-clase-instructores | — | EN | virgen | apareció por huella 2026-11-30 | The Ascent Club 367 ads, ráfaga nueva; re-medir cohorte tras 07-dic | re-medir |
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
+| guias-examen-certificacion-ilustradas | estudio-visual-pdf | EN | virgen | apareció al perforar 2026-12-01 | Pencraft Manuals 0/298 (ráfaga ≤2 d), Furgo Libre 0/27 (EUR), Ready Room Academy 0/54, Claire Sullivan 0/11; re-medir ~08-dic | re-medir |
 | planners-2027-imprimibles | — | EN | superficial | 2026-11-30 tarde · 8 kw + 3 conteos page_id | micro-anunciantes Etsy, ninguno con 10 de 7+; Atlas Media Group ≥35/70 pero hobby (cruceros, billar, genealogía) | B perforar avatar profesional (enfermería, inmobiliaria, freelancers) |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
 | biblioteca-schede-illustrate-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
@@ -116,6 +117,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página ES con 50+ ads (Academia Contable) y `page_name` que cambia con la misma page_id | la API devuelve solo los 50 más nuevos; contar por page_id | `page_ids` + `search_terms` (`mapas`) para ver los viejos |
 | moneda del ad (BRL en ads de CO) | la moneda no dice el país | contar con `countries` de a uno (CO) |
 | `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
+| `made visual` `flip through` (EN) | short-dramas y apps (12 mil a 111 mil resultados) | `explained drawings`, `exam illustrated`, `fire alarm` con `page_ids` |
+| página EN con 100+ ads (Fenix Library, In pictures books) | la API devuelve solo los 50 más nuevos | partir con una palabra del título (`amateur extra`, `level 3`, `fire alarm`) + `page_ids` para ver los viejos |
 
 ## Operadores a seguir (modo C)
 
@@ -151,7 +154,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | en curso | en curso | en curso |
-| 2026-12-01 (mañana, 06:50) | EN | B perforar | estudio-visual-pdf | en curso | — | — |
+| 2026-12-01 (mañana, 06:50) | EN | B perforar | estudio-visual-pdf | made visual, explained drawings, exam explained drawings, illustrated study guide, finally clear pdf + 12 consultas angostas con page_ids | 2 tarjetas (Fenix Library ≥24/521; In pictures books ≥18/147); 4 señales | profundo; 1 nodo nuevo |
 | 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
 | 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | 5 conteos page_id (Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos, Prof Fabio Zouain) | 0 tarjetas nuevas; Resumos Animados 11/40 estable con 2 editais nuevos; Fabio Zouain 5/15; Mente Contábil 0/37; Mapeia 1/7 | operadores sembrados en la tabla; Mente Contábil re-medir ~04-dic |
 | 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | planner pdf (RO), modelli excel, checklist pdf, kit contabile (IT), fișe ilustrate, șabloane Excel (RO) + 8 conteos page_id | 1 tarjeta (Giulia Ferraresi IT, ≥18/169, nodo kits-contables-pdf-excel); 3 señales (Studio Facile RO 18/20) | kits-contables-pdf-excel sube a IT; 3 nodos EU siguen virgen |
