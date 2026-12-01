@@ -87,6 +87,29 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas jurídicos «QUIERO LOS MAPAS DEL…» — Mapas del Derecho + Derecho en Mapas CO · `mapas-derecho-concursos-co` · 2026-12-01 · sesión ES
+- **Qué es:** mapas mentales/resúmenes de derecho colombiano por código y rama (CPACA, CGP, Penal, Disciplinario, Laboral, Administrativo), para quien rinde concursos y exámenes jurídicos; un SKU por rama. Precio no visible (moneda del ad BRL, país CO).
+- **Por qué es ganador:** Mapas del Derecho cohorte 17 / 40 activos (el más viejo ~17 días) y Derecho en Mapas 12 / 39, cada una de un solo page_id y conteo completo, misma plantilla de creativo (red de fanpages) · lotes nuevos en ≥7 fechas, el último hace ~14 h · páginas temáticas, sin cara · formato mapas ya validado en BR (Mapas Visuais, Resumos Animados), EN (Maestrías Digitales) e IT (ASMEL) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «mapas por código/rama del derecho» para el examen de acceso local y llevarlo a FR, DE o RO (IT ya corre mapas de concursos, cohorte baja); empezar por 3 ramas (civil, penal, laboral) y un pack. Antes, en la PC: ver embudo (¿WhatsApp?), precio y si el entregable es PDF.
+- **Ads Library:** [Mapas del Derecho CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1404914672699239) · [Derecho en Mapas CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1356269490904663)
+- **Landing:** no disponible (la API no trae URL); título del enlace «QUIERO LOS MAPAS…» sugiere WhatsApp/mensaje; verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+### 🎯 Mapas fiscales 2027 y guías visuales — Academia Contable MX/CO · `mapas-fiscales-mx-co` · 2026-12-01 · sesión ES
+- **Qué es:** mapas visuales y guías de impuestos y contabilidad para independientes y pymes: «Los impuestos de 2027, en mapas», «La reforma 2027, en mapas», «Independiente: la renta 2027 en mapas», «Más de 100 páginas del DOF… o un mapa», RESICO, «Guía visual de Propiedad Horizontal» (CO) y una plantilla «Mis Finanzas en Orden 2027». Precio no visible (USD).
+- **Por qué es ganador:** cohorte ≥15 de 7+ días / 111 activos, un solo page_id (piso: la API devuelve 50, medido con `mapas`; el más viejo ~17 días) · 71 ads en MX y 40 en CO · lotes en ≥6 fechas, el último hoy · sin cara en los títulos · ojo: la página cambió de nombre («Vida con propósito» → «Academia Contable»), posible página reciclada · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «los impuestos del año en mapas» (calendario fiscal + régimen de autónomos/pymes) para RO, IT, FR o DE, junto con el kit contable de Ebookify (tarjeta ES del 11-30: mismo avatar, otro formato). Antes, en la PC: embudo/precio y si «Academia» esconde un curso en vivo.
+- **Ads Library:** [Academia Contable MX](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1118542624667712) · [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1118542624667712)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día ES (2026-12-01 mañana):
+- Resúmenes Acelerados (1450425171489936) CO: «QUIERO LOS RESÚMENES DEL CONCURSO DOCENTE / PROCURADURÍA», misma red que la tarjeta de mapas jurídicos; 0 / 20 (el más viejo ~6,5 d) → re-medir ~03-dic. Mapa Opos (1555282194334093): 2 ads de hoy «Todo el Bloque I en 37 mapas mentales».
+- Aprende con Guias Profesionales (1380966491766673): siguen saliendo lotes de «50/52 FICHAS» (MXN), el más viejo <1,5 d, cohorte 0 → re-medir ~08-dic.
+- Higiene y Seguridad Latinoamérica (564187653627376): 5 / 18 de 7+ días (bajó de 9/18); roza oficios-de-obra; no llega.
+- LaOfi (101087078492489) «El kit original (y el más completo)»: 12 ads, todos de hoy, USD; Ebooks info (1267273703146465) «Atlas Visual de Psicología»: 7 ads de hoy; ambos cohorte 0 → re-medir ~08-dic.
+- Doctor PDF (114914206902993): fichas visuales de enfermería, 6 ads de hoy, cohorte 0.
+
 ### 🎯 Kit Contable Práctico (70 casos, PDF + Excel) — Ebookify MX/GT · `kits-contables-pdf-excel` · 2026-11-30 · sesión ES
 - **Qué es:** kit de contabilidad práctica por país (70 casos reales de México y de Guatemala en PDF + Excel), calculadoras de IVA y aguinaldo, calendario fiscal SAT 2027; cobro por transferencia. Precio no visible (moneda del ad USD).
 - **Por qué es ganador:** cohorte 28 / 38 activos de 7+ días, un solo page_id (≈24 días el más viejo) · replica el molde país a país (México, Guatemala, Declaraguate) · segundo operador con la misma oferta: Formación Práctica AR (≥30 de 7+ / 108 activos, «Kit Contable Definitivo») · sin cara en los títulos · longevidad por API, snapshot no verificado desde la nube.

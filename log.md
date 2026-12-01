@@ -20,3 +20,4 @@
 ## [2026-11-30] caza-auto | ES operadores (tarde 2ª, sin nodo libre) kits-contables-pdf-excel → 1 candidato a bandeja
 ## [2026-11-30] caza-auto | EU A-huella (tarde 2ª, sin nodo libre) kits-contables-pdf-excel → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | BR operadores (C) → 0 candidatos a bandeja (Resumos Animados estable 11/40)
+## [2026-12-01] caza-auto | ES A-huella → 2 candidatos a bandeja (mapas jurídicos CO; mapas fiscales MX/CO)

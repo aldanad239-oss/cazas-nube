@@ -72,6 +72,10 @@ los nichos que emergen.
 | reforma-tributaria-2027-br | — | BR | superficial | 2026-11-30 tarde 3ª · 5 kw + 7 conteos page_id | ráfaga de 48 h: Mente Contábil ≥27, Santiago Ferraz ≥24, Facilitaê ≥19, Reforma Sem Confusão 15; cohorte 7+ = 0 en todas; ventana 31/12 | re-medir ~07-12 dic (Mente Contábil, Facilitaê, Santiago Ferraz) |
 | mapas-revision-por-concurso-br | mapas-mentais-concursos-br | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Resumos Animados 11/39 → tarjeta; buscar clones por edital (Mapeia Estudos 6 ads ≤3 d, Radar Concurseiro) | B perforar |
 | ingenieria-calculo-br | — | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 4/8; Mapeia Estudos «300 Mapas Engenharia Civil R$ 17,90» | B perforar |
+| mapas-derecho-concursos-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 · 4 kw + 8 conteos page_id | Mapas del Derecho 17/40 y Derecho en Mapas 12/39 (CO) → tarjeta; Resúmenes Acelerados 0/20, Mapa Opos 2 ads; buscar clones MX/PE/CL/ES (oposiciones) | B perforar (ramas: civil, penal, laboral, oposiciones ES) |
+| mapas-fiscales-mx-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 | Academia Contable (ex «Vida con propósito») ≥15/111 → tarjeta; MX 71 · CO 40 | B perforar (RESICO, reforma 2027, autónomos, propiedad horizontal) |
+| fichas-psicologia-visual-es | — | ES | virgen | apareció por huella 2026-12-01 | Ebooks info «Atlas Visual de Psicología» 7 ads de hoy; re-medir ~08-dic | re-medir |
+| kits-oficina-laofi-es | — | ES | virgen | apareció por huella 2026-12-01 | LaOfi 12 ads «El kit original» de hoy (USD); re-medir ~08-dic; ¿qué vende? verificar en la PC | re-medir |
 
 ---
 
@@ -108,6 +112,9 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `reforma tributária guia` / `IBS CBS` (BR) | traen contadores, consultorías y cursos (servicios) | `reforma tributária mapas`, `reforma tributária ebook` con `ALL` |
 | `plantillas contabilidad excel` (ES) | academias y cursos en vivo | `kit contable práctico` rinde |
 | `planner pdf` (RO) | trae anuncios en inglés de otros países (muebles, Download Studio, Music Solved) | `fișe ilustrate`, `pachet digital PDF` |
+| `te lo envío PDF` (ES) | ráfagas de lead-magnets de hoy («Descarga Ahora», «Recíbelo por WhatsApp», «Recibe primero y paga después») + recetarios y velas | `mapas mentales pdf`, `fichas visuales pdf` rinden para ver páginas |
+| página ES con 50+ ads (Academia Contable) y `page_name` que cambia con la misma page_id | la API devuelve solo los 50 más nuevos; contar por page_id | `page_ids` + `search_terms` (`mapas`) para ver los viejos |
+| moneda del ad (BRL en ads de CO) | la moneda no dice el país | contar con `countries` de a uno (CO) |
 | `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
 
 ## Operadores a seguir (modo C)
@@ -143,7 +150,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 (mañana, 06:45) | ES | A huella (en curso) | — | — | en curso | — |
+| 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
 | 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | 5 conteos page_id (Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos, Prof Fabio Zouain) | 0 tarjetas nuevas; Resumos Animados 11/40 estable con 2 editais nuevos; Fabio Zouain 5/15; Mente Contábil 0/37; Mapeia 1/7 | operadores sembrados en la tabla; Mente Contábil re-medir ~04-dic |
 | 2026-11-30 (tarde 2ª, 18:50) | EU | A huella (sin nodo EU libre: los 3 tocados hoy) con huellas distintas | — | planner pdf (RO), modelli excel, checklist pdf, kit contabile (IT), fișe ilustrate, șabloane Excel (RO) + 8 conteos page_id | 1 tarjeta (Giulia Ferraresi IT, ≥18/169, nodo kits-contables-pdf-excel); 3 señales (Studio Facile RO 18/20) | kits-contables-pdf-excel sube a IT; 3 nodos EU siguen virgen |
 | 2026-11-30 (tarde 2ª, 18:45) | ES | C operadores (sin nodo ES libre: ambos tocados hoy) con huellas distintas | — | apuntes enfermería pdf, plantillas contabilidad excel, kit contable práctico + 5 conteos page_id | 1 tarjeta (Ebookify 28/38; 2º operador Formación Práctica AR); 1 señal | 1 nodo nuevo |
