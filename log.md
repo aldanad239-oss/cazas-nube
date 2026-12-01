@@ -22,3 +22,10 @@
 ## [2026-12-01] caza-auto | BR operadores (C) → 0 candidatos a bandeja (Resumos Animados estable 11/40)
 ## [2026-12-01] caza-auto | ES A-huella → 2 candidatos a bandeja (mapas jurídicos CO; mapas fiscales MX/CO)
 ## [2026-12-01] caza-auto | EU B perforar biblioteca-schede-illustrate-it → 0 candidatos a bandeja (Studio Facile IT ≥22/482 = oferta de tarjeta EN)
+## [2026-11-30] caza-local | ventilacion-mecanica-pdf (PC, con navegador) → 1 candidato a bandeja (Impulso Digital · Manual de Ventilación Mecánica IT → RO)
+
+## [2026-11-30] caza-local | 5 mercados (BR, CO, US, GB, FR) → RO (PC, con navegador) → 4 finalistas (Atril Estudio psicología CO · Impulso ventilación IT · Entraînements de Football FR · Sosseguinho BR)
+
+## [2026-11-30] caza-local | psicologia-en-mapas RO profundo (PC, con navegador) → corrige «hueco nativo»: 5 operadores testearon en rumano y apagaron en ≤7 d; solo Zentra EN ≥17/65; veredicto NO ENTRAR tal cual
+## [2026-11-30] caza-local | organizacion-herramientas-profesionales (PC, con navegador) → whale Kit Contabile Pratico IT (~130/168, 18,90 €, Impultienda) pero molde clonado en IT/FR/DE/RO → SUBNICHO; Coordenação Pronta BR 9/19 re-cazar
+## [2026-12-01] caza-local | 6 destinos FR·RO·GR·NL·US·CA (PC, con navegador) → 0 tarjetas; señales: Guardia Sin Dudas GR ≥8/61 (embudo Impultienda verificado), Study Pages CA 7/27

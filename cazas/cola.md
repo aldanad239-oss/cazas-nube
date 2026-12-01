@@ -76,6 +76,9 @@ los nichos que emergen.
 | mapas-fiscales-mx-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 | Academia Contable (ex «Vida con propósito») ≥15/111 → tarjeta; MX 71 · CO 40 | B perforar (RESICO, reforma 2027, autónomos, propiedad horizontal) |
 | fichas-psicologia-visual-es | — | ES | virgen | apareció por huella 2026-12-01 | Ebooks info «Atlas Visual de Psicología» 7 ads de hoy; re-medir ~08-dic | re-medir |
 | kits-oficina-laofi-es | — | ES | virgen | apareció por huella 2026-12-01 | LaOfi 12 ads «El kit original» de hoy (USD); re-medir ~08-dic; ¿qué vende? verificar en la PC | re-medir |
+| ventilacion-mecanica-pdf | estudio-visual-pdf | EU | superficial | 2026-11-30 · sesión local con navegador, 6 keywords + 12 conteos | Impulso Digital IT 22/40 → tarjeta; RO con hueco; re-medir FR (Studio Facile entró hoy) ~07-dic | B perforar (otros SKU de UCI: emogasanálisis, ECG) |
+| guardia-medica-residentes | estudio-visual-pdf | GR RO FR NL | superficial | 2026-12-01 · sesión local, embudo verificado | Espacio para Crecer GR ≥8/61, RO 4/46, entrando a FR/NL/EN hoy | re-medir 04-dic; subnichos: pediatría, enfermería, obstetricia de guardia |
+| examenes-licencia-profesional-ca | estudio-visual-pdf | CA | superficial | 2026-12-01 · sesión local, embudo verificado | Study Pages Co. 7/27 (OACIQ, Barreau, AMF, LLQP, RIBO, MCCQE) | re-medir 08-dic; buscar examen equivalente en RO/GR/FR |
 
 ---
 

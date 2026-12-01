@@ -128,6 +128,15 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+LOCAL 2026-12-01 (FR · RO · GR · NL · US · CA, con navegador): nada que pase la vara; se barrieron 12 keywords nativas de formato y 11 conteos por page_id. Informe: `RAW/cazas-auto/2026-12-01-local-6-destinos-FR-RO-GR-NL-US-CA.md`.
+
+**Señales de la sesión local (2026-12-01)**
+- Espacio para Crecer «Guardia Sin Dudas» (1123168470875944): 180 cuadros de guardia de adultos para médicos residentes, **embudo verificado** (Impultienda; GR US$29, AR $19.980), página sin cara; GR **≥8 / 61** (lotes de 7–8,5 d), RO 4/46, AR 137 activos, y 90 ads lanzados en FR/NL/US/CA en las últimas 72 h → tester escalando a 10 países, re-medir **04-dic** (GR/RO). [GR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GR&view_all_page_id=1123168470875944&search_type=page&media_type=all) · [RO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1123168470875944&search_type=page&media_type=all)
+- Study Pages Co. (1385043808036718) CA: guías dibujadas para exámenes de licencia (OACIQ, Barreau, AMF, LLQP, RIBO, MCCQE) en notonia.com, PDF de 102 p., ancla $59, garantía 30 d; **7 / 27**, el más viejo ~12,6 d → re-medir 08-dic. [CA](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CA&view_all_page_id=1385043808036718&search_type=page&media_type=all)
+- Master Vault (1374129882460552) RO/GR: guías visuales técnicas (PLC, fotovoltaica, ascensores, navío), 0 / 36, ≤6 d; ojo oficios-de-obra → re-medir 08-dic.
+- Escuela Saludable (100723261734448) RO: 100 protocolos para psicoterapeutas, 79 lei, 3 / 14; psicologia-terapia ya falló en IT.
+- Sin medir (≤3 d): preparación y vida sin luz en RO/NL (Gospodăria Pregătită, Lisa Niles, Creativo Digital).
+
 EU 2026-12-01: nada que pase la vara; se barrió schede illustrate / schede infermieristica / anatomia illustrata (IT) y fișe ilustrate / anatomie ilustrată (RO).
 
 **Señales del día EU (2026-12-01 mañana)**
@@ -147,6 +156,18 @@ EU 2026-12-01: nada que pase la vara; se barrió schede illustrate / schede infe
 - Studio Facile RO (1272162682644374, mismo page_id de la tarjeta EN «Made Visual»): cohorte 18 / 20 de 7+ días, el más viejo ~20 días, «… în imagini» → RO ya la corre el operador; en IT la página hermana (1232011766670582) tiene 482 activos en ráfaga de ≤3,5 días. La tarjeta EN decía «llevarlo a IT»: IT y RO están tomadas, queda DE/FR.
 - Pixel Academy (1391770477350786) IT: guías «Illustrato» (Controllo di Gestione, BIM e Revit, SAP, Project Management) con «2 guide in regalo», 25 activos, ráfaga de hoy, cohorte 1 → re-medir ~08-dic.
 - Grafetta (1519501427902439) RO: «Sterilizarea ilustrată + 2 cărți cadou», 5 ads de hoy, cohorte 0 → re-medir ~08-dic.
+### 🎯 Manual Práctico de Ventilación Mecánica (PDF) — Impulso Digital IT (+ Studio Facile) · `ventilacion-mecanica-pdf` · 2026-11-30 · sesión local (PC)
+- **Qué es:** PDF de 57 páginas para enfermería/UCI: modos, parámetros, alarmas, curvas, emogasanálisis, pediatría + 8 capítulos extra, 6 casos clínicos y 3 bonus (ficha de parámetros, gases en 4 pasos, curvas de asincronías). **11,00 € pago único**, garantía 7 días, checkout Impultienda.
+- **Por qué es ganador:** cohorte **22 / 40** en IT, un solo page_id, escalonada a 8·11·16·19·23 días · en DE un ad de 40 días · página fantasma, mono-producto · embudo **verificado con navegador** (landing → checkout Impultienda) · un 2º operador (Studio Facile) corre el mismo SKU en US/DE/RO/FR.
+- **Qué hacer:** modelarlo tal cual (misma plataforma) y lanzarlo en **RO** (único destino con hueco: 1 solo ad de Studio Facile), después FR. Ángulo: caso clínico con números en el hook («PEEP 8, FiO₂ 40 % – e corect?») + «entendé cada alarma en 30 segundos, en el turno, desde el celular».
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1200804286458567&search_type=page&media_type=all) · [DE](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1200804286458567&search_type=page&media_type=all) · Studio Facile [RO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1272162682644374&search_type=page&media_type=all)
+- **Landing:** https://impulsodigital.live/ebookventimec → checkout `ventilacion-italia.impultienda.ar/o/manuale-ventilazione-meccanica`
+- Evidencia: API + navegador (embudo y precio verificados) · Score 1/4 (solo ④ hueco RO; pasa la vara del repo) · Decisión: —
+
+**Señales de la sesión local (2026-11-30 noche)**
+- Digital Books RO (1460770633775833): cohorte ≥40/50, pero vende **recetarios** (nicho 🔴) → no es tarjeta.
+- Studio Facile (1272162682644374): embudo verificado (19,90 € IT, checkout propio); ≥53 de 7+ días en US, pero ya corre en RO, DE, FR e IT (página 1232011766670582, 482 activos) → whale dominante, no conviene competirle el formato completo.
+- Marco Rinaldi IT (1438754135979298): la fábrica mezcla «Riparazione degli Elettrodomestici» (nicho 🔴); los 50 ads visibles tienen ≤3 días.
 
 ### 🎯 La Biblioteca delle Analisi Cliniche — Marco Rinaldi IT · `biblioteca-schede-illustrate-it` · 2026-11-30 · sesión EU
 - **Qué es:** biblioteca de schede illustrate sobre análisis clínicos (PDF), de una fábrica multi-SKU de «schede illustrate» (acuariofilia 400+, etc.). Precio no visible (moneda del ad USD).

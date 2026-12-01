@@ -18,7 +18,8 @@ dentro de la semana.
 
 | Fecha | Qué | Mercado | Por qué se re-mira |
 |---|---|---|---|
-| | | | |
+| 2026-12-04 | Espacio para Crecer «Guardia Sin Dudas» (1123168470875944) | GR · RO | ¿la cohorte 7+ pasa de 10? Es tester escalando a 10 países |
+| 2026-12-08 | Study Pages Co. (1385043808036718) · Master Vault (1374129882460552) | CA · RO | CA 7/27; RO 0/36 todo ≤6 d |
 
 ## Territorios descartados
 
