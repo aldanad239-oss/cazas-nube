@@ -101,6 +101,20 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Biblioteca Visual de Gestión (+100 herramientas en mapas) — Bibliotecadegestion AR · `mapas-gestion-administracion-ar` · 2026-12-01 · sesión ES
+- **Qué es:** biblioteca de mapas visuales/cartas de herramientas de gestión (KPI vs OKR, FODA vs PESTEL, costo fijo vs variable; «las 108 herramientas en 1 página») para estudiantes de Administración e Ingeniería Industrial y dueños de pyme; ángulos «Llegá al parcial con todas las cartas», «La IA te da texto. Esto te da el mapa». Precio no visible (moneda del ad USD).
+- **Por qué es ganador:** cohorte 13 / 34 activos de 7+ días, un solo page_id, solo en AR (conteo completo) · el más viejo ~13 días · lotes nuevos en ≥6 fechas, el último hoy · sin cara, no es marca personal · hermana con la misma oferta: «Mapas Visuales de Gestión» (~12 ads, sin sumar) · ojo: la page_id corría antes «Ciberseguridad desde Cero» (página reciclada).
+- **Qué hacer:** modelar «herramientas de management en mapas visuales» para estudiantes de economía/gestión y pymes y llevarlo a RO, IT, FR o DE; empezar con 30-40 herramientas y un bundle. Antes, en la PC: ver embudo/precio y si es PDF o cartas físicas.
+- **Ads Library:** [Bibliotecadegestion AR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1307491202444261)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día ES (2026-12-01 tarde):
+- Atlas Visual de Psicofarmacología (red por país: MX 1550040658187197, CO 1523399990846099, CL 1404691966069048, base 1380801565124948): ads de hoy en cada página, cohorte 0; re-medir ~08-dic.
+- PharmaSystem (1564757733384842): 25 ads, 21 de ≤1 día, «+1.600 fichas de fármacos», USD, cohorte 0; Fármacos a Mano (1501857749674865, EUR/ES) 5 ads ≤4 días; Estantería Digital (1428024453721613) 3 ads: misma familia farmacología visual, re-medir ~08-dic.
+- Profe Mariel Rodríguez (1356242177579570): psicología, 15 ads totales, ≤9 de 7+, no llega; PsicoEsquemas (1457039034162557) 10 ads de ayer, cohorte 0.
+- Doctoberto (151050004769529): Química General ilustrada +200 preguntas PDF, PEN, 12 ads totales, no llega.
+
 ### 🎯 Mapas jurídicos «QUIERO LOS MAPAS DEL…» — Mapas del Derecho + Derecho en Mapas CO · `mapas-derecho-concursos-co` · 2026-12-01 · sesión ES
 - **Qué es:** mapas mentales/resúmenes de derecho colombiano por código y rama (CPACA, CGP, Penal, Disciplinario, Laboral, Administrativo), para quien rinde concursos y exámenes jurídicos; un SKU por rama. Precio no visible (moneda del ad BRL, país CO).
 - **Por qué es ganador:** Mapas del Derecho cohorte 17 / 40 activos (el más viejo ~17 días) y Derecho en Mapas 12 / 39, cada una de un solo page_id y conteo completo, misma plantilla de creativo (red de fanpages) · lotes nuevos en ≥7 fechas, el último hace ~14 h · páginas temáticas, sin cara · formato mapas ya validado en BR (Mapas Visuais, Resumos Animados), EN (Maestrías Digitales) e IT (ASMEL) · longevidad por API, snapshot no verificado desde la nube.

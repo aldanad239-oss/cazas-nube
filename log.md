@@ -31,3 +31,5 @@
 ## [2026-12-01] caza-local | 6 destinos FR·RO·GR·NL·US·CA (PC, con navegador) → 0 tarjetas; señales: Guardia Sin Dudas GR ≥8/61 (embudo Impultienda verificado), Study Pages CA 7/27
 
 ## [2026-12-01] caza-auto | BR perforar concursos-resumos-y-mapas-br (tarde) → 1 candidato a bandeja (Tutoria EAD ≥36/53)
+
+## [2026-12-01] caza-auto | ES huella (tarde, sin nodo libre) → 1 candidato a bandeja (Bibliotecadegestion AR 13/34)

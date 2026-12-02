@@ -74,6 +74,8 @@ los nichos que emergen.
 | ingenieria-calculo-br | — | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 4/8; Mapeia Estudos «300 Mapas Engenharia Civil R$ 17,90» | B perforar |
 | mapas-derecho-concursos-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 · 4 kw + 8 conteos page_id | Mapas del Derecho 17/40 y Derecho en Mapas 12/39 (CO) → tarjeta; Resúmenes Acelerados 0/20, Mapa Opos 2 ads; buscar clones MX/PE/CL/ES (oposiciones) | B perforar (ramas: civil, penal, laboral, oposiciones ES) |
 | mapas-fiscales-mx-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 | Academia Contable (ex «Vida con propósito») ≥15/111 → tarjeta; MX 71 · CO 40 | B perforar (RESICO, reforma 2027, autónomos, propiedad horizontal) |
+| mapas-gestion-administracion-ar | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 tarde · 3 kw + 6 conteos | Bibliotecadegestion AR 13/34 → tarjeta; hermana «Mapas Visuales de Gestión» ~12 ads; page_id reciclada (antes «Ciberseguridad desde Cero») | B perforar (ramas: ingeniería industrial, contabilidad, marketing, pymes; buscar clones MX/CO/CL) |
+| psicofarmacologia-visual-es | — | ES | virgen | apareció por huella 2026-12-01 tarde | Atlas Visual de Psicofarmacología red por país (MX/CO/CL), PharmaSystem 25 ads ≤1 d; cohorte 0 | re-medir ~08-dic |
 | fichas-psicologia-visual-es | — | ES | virgen | apareció por huella 2026-12-01 | Ebooks info «Atlas Visual de Psicología» 7 ads de hoy; re-medir ~08-dic | re-medir |
 | kits-oficina-laofi-es | — | ES | virgen | apareció por huella 2026-12-01 | LaOfi 12 ads «El kit original» de hoy (USD); re-medir ~08-dic; ¿qué vende? verificar en la PC | re-medir |
 | ventilacion-mecanica-pdf | estudio-visual-pdf | EU | superficial | 2026-11-30 · sesión local con navegador, 6 keywords + 12 conteos | Impulso Digital IT 22/40 → tarjeta; RO con hueco; re-medir FR (Studio Facile entró hoy) ~07-dic | B perforar (otros SKU de UCI: emogasanálisis, ECG) |
@@ -110,6 +112,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `instant download` `gumroad` `payhip` (EN) | devuelven ads de las últimas 48 h + apps/Pocket FM | usar entregable + tema |
 | `planilha pronta` (BR) | arrastra short-dramas («Continuar», «Continue assistindo») | `material digital`, `guia prático pdf` |
 | página BR >50 ads con títulos solo de estrellas | los 50 devueltos son todos recientes | `page_ids` + `search_terms` con una palabra que el ad tenga (`mapas mentais`) para ver los viejos |
+| `guía de estudio pdf` (ES) | 3.538 resultados: religión, lead magnets, academias | `mapas visuales <materia>`, `flashcards pdf` rinden para ver páginas |
+| `cartas resumen examen pdf` (ES) | 0 resultados | `flashcards pdf` |
 | `ebook paso a paso` (ES) | 393 mil resultados, basura | entregable + tema |
 | `anatomie ilustrată` / `fișe asistenți medicali PDF` (RO) | 0-5 resultados, salud ilustrada casi no existe en RO | `fișe ilustrate` (64) rinde para ver páginas |
 | `ghid pdf` (RO) / `guida pdf` (IT) | psicoterapeutas, servicios, apps y lead magnets «Ebook gratuito» ocupan los 50 | entregable + tema: `schede illustrate`, `riassunti schemi pdf`, `pachet digital PDF` |
@@ -155,7 +159,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | en curso | | |
+| 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | banco de preguntas pdf, protocolos guía rápida pdf, plantillas excel pymes, flashcards pdf, guía de estudio pdf, mapas visuales herramientas gestión, farmacología fichas pdf + 9 conteos page_id/ALL/país | 1 tarjeta (Bibliotecadegestion AR 13/34); 4 señales | 2 nodos nuevos |
 | 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | mapas mentais concurso, resumos enfermagem pdf, resumos odontologia + 4 conteos page_id/ALL | 1 tarjeta (Tutoria EAD ≥36/53); 4 señales | superficial |
 | 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | schede illustrate, schede infermieristica, anatomia illustrata, tavole illustrate medicina (IT); fișe ilustrate, anatomie ilustrată, fișe asistenți medicali PDF (RO) + 9 conteos page_id | 0 tarjetas; 3 señales (Studio Facile IT ≥22/482 = misma oferta de la tarjeta EN; Fenix Library cohorte 0/98; EmoLab 0 activos) | superficial |
 | 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
