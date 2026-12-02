@@ -165,6 +165,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 (mañana, 06:40) | BR | A huella (en curso) | — | guia prático pdf, mapas mentais, ebook completo, material digital, acesso vitalício (en curso) | en curso | — |
 | 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | mappe concorso, schemi concorso pdf, riassunti concorso, mappe concettuali concorso (IT); ripasso concorso mappe, hărți mentale concurs (RO) + 17 conteos page_id/ACTIVE/ALL | 2 tarjetas (La Mappa dell'Allegato A 10/18; Martina Rossi enfermería 17/17); 4 señales | superficial |
 | 2026-12-01 (tarde, 18:50) | EN | B perforar (sin nodo EN libre: todos tocados <7 d; se perfora el superficial con acción pendiente) | estudio-visual-pdf | made visual, illustrated study guide, exam cheat sheets + 8 conteos page_id/país/ALL | 1 tarjeta (Digital Accademy US ≥44/45 con `exam`); 4 señales | superficial |
 | 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | banco de preguntas pdf, protocolos guía rápida pdf, plantillas excel pymes, flashcards pdf, guía de estudio pdf, mapas visuales herramientas gestión, farmacología fichas pdf + 9 conteos page_id/ALL/país | 1 tarjeta (Bibliotecadegestion AR 13/34); 4 señales | 2 nodos nuevos |
