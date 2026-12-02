@@ -154,6 +154,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | en curso | — | — |
 | 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | schede illustrate, schede infermieristica, anatomia illustrata, tavole illustrate medicina (IT); fișe ilustrate, anatomie ilustrată, fișe asistenți medicali PDF (RO) + 9 conteos page_id | 0 tarjetas; 3 señales (Studio Facile IT ≥22/482 = misma oferta de la tarjeta EN; Fenix Library cohorte 0/98; EmoLab 0 activos) | superficial |
 | 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
 | 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | 5 conteos page_id (Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos, Prof Fabio Zouain) | 0 tarjetas nuevas; Resumos Animados 11/40 estable con 2 editais nuevos; Fabio Zouain 5/15; Mente Contábil 0/37; Mapeia 1/7 | operadores sembrados en la tabla; Mente Contábil re-medir ~04-dic |
