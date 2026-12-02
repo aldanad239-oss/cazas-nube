@@ -68,7 +68,7 @@ los nichos que emergen.
 | guias-prescricao-medicina-br | — | BR | virgen | apareció por huella 2026-11-30 | Isabelly Martins 10 ads ≤1 día; re-medir ~07-dic | re-medir |
 | fichas-visuales-guias-profesionales | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Aprende con Guias Profesionales 50+ ads ≤2 días, cohorte 0; re-medir ~08-dic | re-medir |
 | seguridad-e-higiene-capacitacion | — | ES | virgen | apareció por huella 2026-11-30 (tarde) | Higiene y Seguridad Latinoamérica cohorte 9/18; re-medir ~07-dic; ojo oficios-de-obra | re-medir |
-| concursos-resumos-y-mapas-br | — | BR | virgen | apareció por huella 2026-11-30 (BR tarde) | Revisão Civil 12 ads (0 de 7+), Resumos Odonto 6 (2), Prof Fabio Zouain 15 (4), Clube da Venda 6 (0); ninguno llega a 10 | B perforar (subnichos: concursos, salud/enfermería, ingeniería) |
+| concursos-resumos-y-mapas-br | — | BR | superficial | 2026-12-01 tarde · 3 kw + 4 conteos; apareció por huella 2026-11-30 (BR tarde) · Tutoria EAD ≥36/53 → tarjeta;  Revisão Civil 12 ads (0 de 7+), Resumos Odonto 6 (2), Prof Fabio Zouain 15 (4), Clube da Venda 6 (0); ninguno llega a 10 | B perforar (subnichos: concursos, salud/enfermería, ingeniería) |
 | reforma-tributaria-2027-br | — | BR | superficial | 2026-11-30 tarde 3ª · 5 kw + 7 conteos page_id | ráfaga de 48 h: Mente Contábil ≥27, Santiago Ferraz ≥24, Facilitaê ≥19, Reforma Sem Confusão 15; cohorte 7+ = 0 en todas; ventana 31/12 | re-medir ~07-12 dic (Mente Contábil, Facilitaê, Santiago Ferraz) |
 | mapas-revision-por-concurso-br | mapas-mentais-concursos-br | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Resumos Animados 11/39 → tarjeta; buscar clones por edital (Mapeia Estudos 6 ads ≤3 d, Radar Concurseiro) | B perforar |
 | ingenieria-calculo-br | — | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 4/8; Mapeia Estudos «300 Mapas Engenharia Civil R$ 17,90» | B perforar |
@@ -132,6 +132,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Mapas Visuais & ilustrados | 1316538911539485 | BR | 187 activos el 12-01 (sin cambio), ráfaga diaria de lotes |
 | Mente Contábil | 1392165530655958 | BR | 37 activos «160+ Mapas Visuais da Reforma Tributária», 0 de 7+ el 12-01; el más viejo ~3 d → re-medir ~04-dic |
 | Prof Fabio Zouain | 185927154604884 | BR | 5/15 de 7+ el 12-01; fábrica por ciudad (Guarda Municipal), ciudades nuevas Paulínia, Campinas, Salvador |
+| Tutoria EAD | 113895654244531 | BR | ≥36/53 de 7+ el 12-01; «Apostila do Concurso de <municipio>» PDF o impressa, WhatsApp; SKUs nuevos Juazeiro do Norte-CE y SEDUC-SP |
 
 ## Rotación vigente
 
@@ -154,7 +155,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | en curso | — | — |
+| 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | mapas mentais concurso, resumos enfermagem pdf, resumos odontologia + 4 conteos page_id/ALL | 1 tarjeta (Tutoria EAD ≥36/53); 4 señales | superficial |
 | 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | schede illustrate, schede infermieristica, anatomia illustrata, tavole illustrate medicina (IT); fișe ilustrate, anatomie ilustrată, fișe asistenți medicali PDF (RO) + 9 conteos page_id | 0 tarjetas; 3 señales (Studio Facile IT ≥22/482 = misma oferta de la tarjeta EN; Fenix Library cohorte 0/98; EmoLab 0 activos) | superficial |
 | 2026-12-01 (mañana, 06:45) | ES | A huella | — | mapas mentales pdf, fichas visuales pdf, kit completo plantillas, te lo envío PDF + 14 conteos page_id/país | 2 tarjetas (Mapas del Derecho 17/40 + Derecho en Mapas 12/39 CO; Academia Contable ≥15/111 MX/CO); 5 señales | 4 nodos nuevos (2 superficial, 2 virgen) |
 | 2026-12-01 (mañana, 06:40) | BR | C operadores (tabla de operadores y agenda vacías: se siguen las páginas BR de las tarjetas/señales del 11-30) | — | 5 conteos page_id (Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos, Prof Fabio Zouain) | 0 tarjetas nuevas; Resumos Animados 11/40 estable con 2 editais nuevos; Fabio Zouain 5/15; Mente Contábil 0/37; Mapeia 1/7 | operadores sembrados en la tabla; Mente Contábil re-medir ~04-dic |

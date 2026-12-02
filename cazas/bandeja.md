@@ -48,6 +48,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Apostilas por concurso municipal en PDF — «Tutoria EAD» BR · `concursos-resumos-y-mapas-br` · 2026-12-01 (tarde) · sesión BR
+- **Qué es:** apostila «focada no edital» por convocatoria municipal/estatal (Boa Viagem-CE, Aparecida de Goiânia-GO, Jandira-SP, Firmino Alves-BA, Custódia-PE, São João de Meriti-RJ, Juazeiro do Norte-CE, SEDUC-SP), «Estude em PDF ou com versão impressa»; CTA «Converse conosco» (WhatsApp). Precio no visible (BRL).
+- **Por qué es ganador:** cohorte ≥36 de 7+ días / 53 activos, un solo page_id (piso: la API devolvió 50) · el más viejo ~20 días y vivo · ≥8 lotes de creación, el último hace ~3 días · un SKU por edital local · página temática, sin persona en los títulos · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «material de estudio por convocatoria local» y llevarlo a IT y RO (también FR/DE) sobre concursos/oposiciones locales; empezar por 2-3 convocatorias. Ojo: misma palanca (edital local) que la tarjeta Resumos Animados, pero formato apostila de texto, no mapas; verificar si el entregable es PDF o físico impreso.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=113895654244531)
+- **Landing:** no disponible (la API no trae URL); embudo WhatsApp («Converse conosco»): verificar precio, entregable y oferta en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-01 tarde)**
+- Dentista On (476012252259729): ≥22 de 7+ / 32 activos, pero cupones de influencers y marca «ON» → plataforma/curso con afiliados, no PDF; no tarjeta.
+- Resumos de Odontologia (397526090121420): ≥12 ads, el más viejo ~4 d, 0 de 7+ → re-medir ~08-dic; Resumos Odonto (104688215550261) 4 ads de hoy.
+- Concursos Brasil (1394988700375031): 8 activos, el más viejo ~2 d, «Apostila GCM Angra R$ 40,72» → re-medir ~08-dic.
+- Reforma Tributária em Mapas (1381641521706996) y Português Mapeado (1456961130835351): ads de hoy, sin cohorte; re-medir ~08-dic.
+
 BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas Visuais, Resumos Animados, Mente Contábil, Mapeia Estudos y Prof Fabio Zouain.
 - Señal: Resumos Animados (1454128997777436) sigue en 11/40 de 7+ días (tarjeta del 11-30 vigente) y lanzó dos editais nuevos, Prefeitura de Contagem-MG e IFFar.
 - Señal: Mapas Visuais & ilustrados sigue en 187 activos, sin cambio.

@@ -29,3 +29,5 @@
 ## [2026-11-30] caza-local | psicologia-en-mapas RO profundo (PC, con navegador) → corrige «hueco nativo»: 5 operadores testearon en rumano y apagaron en ≤7 d; solo Zentra EN ≥17/65; veredicto NO ENTRAR tal cual
 ## [2026-11-30] caza-local | organizacion-herramientas-profesionales (PC, con navegador) → whale Kit Contabile Pratico IT (~130/168, 18,90 €, Impultienda) pero molde clonado en IT/FR/DE/RO → SUBNICHO; Coordenação Pronta BR 9/19 re-cazar
 ## [2026-12-01] caza-local | 6 destinos FR·RO·GR·NL·US·CA (PC, con navegador) → 0 tarjetas; señales: Guardia Sin Dudas GR ≥8/61 (embudo Impultienda verificado), Study Pages CA 7/27
+
+## [2026-12-01] caza-auto | BR perforar concursos-resumos-y-mapas-br (tarde) → 1 candidato a bandeja (Tutoria EAD ≥36/53)
