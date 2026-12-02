@@ -159,6 +159,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | en curso | — | — |
 | 2026-12-01 (tarde, 18:50) | EN | B perforar (sin nodo EN libre: todos tocados <7 d; se perfora el superficial con acción pendiente) | estudio-visual-pdf | en curso | — | — |
 | 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | banco de preguntas pdf, protocolos guía rápida pdf, plantillas excel pymes, flashcards pdf, guía de estudio pdf, mapas visuales herramientas gestión, farmacología fichas pdf + 9 conteos page_id/ALL/país | 1 tarjeta (Bibliotecadegestion AR 13/34); 4 señales | 2 nodos nuevos |
 | 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | mapas mentais concurso, resumos enfermagem pdf, resumos odontologia + 4 conteos page_id/ALL | 1 tarjeta (Tutoria EAD ≥36/53); 4 señales | superficial |
