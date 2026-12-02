@@ -167,6 +167,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 (mañana, 06:50) | ES | B perforar (sin nodo ES libre <7 d; se perfora el superficial más viejo) | kits-contables-pdf-excel | en curso | — | — |
 | 2026-12-02 (mañana, 06:40) | BR | A huella | — | guia prático pdf, acesso vitalício, material digital, ebook completo, atlas visual + 25 conteos page_id | 0 tarjetas (Atlas Medicina 8/12 queda a 2 de la vara); 5 señales | 1 nodo nuevo |
 | 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | mappe concorso, schemi concorso pdf, riassunti concorso, mappe concettuali concorso (IT); ripasso concorso mappe, hărți mentale concurs (RO) + 17 conteos page_id/ACTIVE/ALL | 2 tarjetas (La Mappa dell'Allegato A 10/18; Martina Rossi enfermería 17/17); 4 señales | superficial |
 | 2026-12-01 (tarde, 18:50) | EN | B perforar (sin nodo EN libre: todos tocados <7 d; se perfora el superficial con acción pendiente) | estudio-visual-pdf | made visual, illustrated study guide, exam cheat sheets + 8 conteos page_id/país/ALL | 1 tarjeta (Digital Accademy US ≥44/45 con `exam`); 4 señales | superficial |
