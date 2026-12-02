@@ -124,6 +124,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-02 (mañana): nada que pase la vara; se barrió kit contable práctico, nómina/liquidación de sueldos, ejercicios contables resueltos, declaración renta autónomos, kit facturación pymes.
+
+Señales del día ES (2026-12-02 mañana):
+- Formación Práctica AR (96 activos, ≥14 de 7+ en la muestra): misma oferta de la tarjeta Ebookify; SKUs nuevos «liquidación de sueldos con casos resueltos» y «7 cuadernillos de impuestos 2026»; sigue sin verificar si el «anillado» es físico.
+- Aula Profesional AR: 3/10 de 7+ (Liquidación de Sueldos con 3 planillas Excel; «9 cuadernillos contables» $19.990 ARS); re-medir ~09-dic.
+- Aprende Más con Aprendia MX: fábrica multitema de «54 fichas / 100 ejercicios resueltos» (190 activos, contabilidad 3/8 de 7+); mismo molde que Guias Profesionales; re-medir ~08-dic.
+- Cuadra 2027 (ad único en EUR, «7 cuadernos de impuestos y contabilidad»): copia del molde de Formación Práctica, hoy; re-medir ~09-dic.
+
 ### 🎯 Biblioteca Visual de Gestión (+100 herramientas en mapas) — Bibliotecadegestion AR · `mapas-gestion-administracion-ar` · 2026-12-01 · sesión ES
 - **Qué es:** biblioteca de mapas visuales/cartas de herramientas de gestión (KPI vs OKR, FODA vs PESTEL, costo fijo vs variable; «las 108 herramientas en 1 página») para estudiantes de Administración e Ingeniería Industrial y dueños de pyme; ángulos «Llegá al parcial con todas las cartas», «La IA te da texto. Esto te da el mapa». Precio no visible (moneda del ad USD).
 - **Por qué es ganador:** cohorte 13 / 34 activos de 7+ días, un solo page_id, solo en AR (conteo completo) · el más viejo ~13 días · lotes nuevos en ≥6 fechas, el último hoy · sin cara, no es marca personal · hermana con la misma oferta: «Mapas Visuales de Gestión» (~12 ads, sin sumar) · ojo: la page_id corría antes «Ciberseguridad desde Cero» (página reciclada).
