@@ -159,6 +159,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 (tarde, 18:50) | EN | B perforar (sin nodo EN libre: todos tocados <7 d; se perfora el superficial con acción pendiente) | estudio-visual-pdf | en curso | — | — |
 | 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | banco de preguntas pdf, protocolos guía rápida pdf, plantillas excel pymes, flashcards pdf, guía de estudio pdf, mapas visuales herramientas gestión, farmacología fichas pdf + 9 conteos page_id/ALL/país | 1 tarjeta (Bibliotecadegestion AR 13/34); 4 señales | 2 nodos nuevos |
 | 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | mapas mentais concurso, resumos enfermagem pdf, resumos odontologia + 4 conteos page_id/ALL | 1 tarjeta (Tutoria EAD ≥36/53); 4 señales | superficial |
 | 2026-12-01 (mañana, 06:55) | EU | B perforar | biblioteca-schede-illustrate-it | schede illustrate, schede infermieristica, anatomia illustrata, tavole illustrate medicina (IT); fișe ilustrate, anatomie ilustrată, fișe asistenți medicali PDF (RO) + 9 conteos page_id | 0 tarjetas; 3 señales (Studio Facile IT ≥22/482 = misma oferta de la tarjeta EN; Fenix Library cohorte 0/98; EmoLab 0 activos) | superficial |
