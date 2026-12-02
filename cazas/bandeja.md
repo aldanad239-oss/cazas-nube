@@ -195,6 +195,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-02 (mañana, C operadores): nada que pase la vara; se barrió La Mappa ASMEL (IT, 8/17, a 2 de la vara), La Mappa dell'Allegato A (IT, cayó a 1/6), Martina Rossi (IT, 17/17 estable, ya es tarjeta) y Digital Books (RO, 20/40 pero sin copy ni producto verificable).
+
 ### 🎯 La Mappa dell'Allegato A (120 mappe, concorso docenti) — IT · `mapas-concursos-publicos-it` · 2026-12-01 (tarde) · sesión EU
 - **Qué es:** 120 mapas de una página para el concurso docenti (Allegato A: Bruner vs Ausubel, PEI vs PDP…) + plan «Il concorso in un Piano di 21 sere», 17,90 € y garantía 30 días (precio del título del ad). Mismo molde de mapas visuales que Maestrías Digitales (EN) y Mapas del Derecho (CO).
 - **Por qué es ganador:** cohorte **10 / 18** activos de 7+ días, un solo page_id (9 ads de ~22 d + 1 de ~10 d; 179 ads en total con `ALL`: rota creativos sin parar) · operador con ≥8 fanpages «La Mappa <ente> <año>» (ASMEL 9/12, ASL, INPS, SNA, Magistrato…) + una clon con el mismo ad · longevidad por API, snapshot no verificado desde la nube.

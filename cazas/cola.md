@@ -149,7 +149,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Mente Contábil | 1392165530655958 | BR | 37 activos «160+ Mapas Visuais da Reforma Tributária», 0 de 7+ el 12-01; el más viejo ~3 d → re-medir ~04-dic |
 | Prof Fabio Zouain | 185927154604884 | BR | 5/15 de 7+ el 12-01; fábrica por ciudad (Guarda Municipal), ciudades nuevas Paulínia, Campinas, Salvador |
 | Tutoria EAD | 113895654244531 | BR | ≥36/53 de 7+ el 12-01; «Apostila do Concurso de <municipio>» PDF o impressa, WhatsApp; SKUs nuevos Juazeiro do Norte-CE y SEDUC-SP |
-| La Mappa dell'Allegato A | 1459330957257632 | IT | 10/18 el 12-01 (tarjeta); operador con ≥8 páginas «La Mappa <ente> <año>»: re-medir ASMEL 1476622288866758 (9/12) ~04-dic |
+| La Mappa dell'Allegato A | 1459330957257632 | IT | 1/6 el 12-02 (cayó desde 10/18 el 12-01, tarjeta); operador con ≥8 páginas «La Mappa <ente> <año>»: ASMEL 1476622288866758 8/17 el 12-02, re-medir ~04-dic |
+| Digital Books | 1460770633775833 | RO | 20/40 el 12-02, creativo «⭐ 4,9/5,0» sin copy; qué vende: verificar en la PC |
 | Martina Rossi | 782531528270117 | IT | 17/17 «200 Mappe Concettuali di Infermieristica» el 12-01 (tarjeta); 121 ads, multi-SKU |
 
 ## Rotación vigente
@@ -173,7 +174,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (mañana, 07:00) | EU | C operadores (en curso) | — | conteos page_id de La Mappa dell'Allegato A, ASMEL, Martina Rossi, Digital Books RO | en curso | — |
+| 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
 | 2026-12-02 (mañana, 06:55) | EN | C operadores (tabla EN vacía: se siguen las páginas EN de tarjetas/señales) | — | 7 conteos page_id (Maestrías Digitales 0/279, The Ascent Club 0/432, Smarter Guides HQ 0/55, Doitvisual 0/20, Digital Accademy 39/45, Studio Facile ≥12/50) | 0 tarjetas nuevas; 4 señales de re-medición (todas ráfagas ≤3 d) | sin cambio; operadores EN sembrados en la tabla |
 | 2026-12-02 (mañana, 06:50) | ES | B perforar (sin nodo ES libre <7 d; se perfora el superficial más viejo) | kits-contables-pdf-excel | kit contable práctico, nómina plantilla excel, liquidación sueldos casos resueltos, declaración renta autónomos plantilla, ejercicios contabilidad resueltos pdf, kit facturación pymes excel + 7 conteos page_id | 0 tarjetas (Formación Práctica ya cubierta; Aula Profesional 3/10; Aprendia cohorte no medible); 4 señales | superficial |
 | 2026-12-02 (mañana, 06:40) | BR | A huella | — | guia prático pdf, acesso vitalício, material digital, ebook completo, atlas visual + 25 conteos page_id | 0 tarjetas (Atlas Medicina 8/12 queda a 2 de la vara); 5 señales | 1 nodo nuevo |
