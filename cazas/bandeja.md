@@ -170,6 +170,28 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 La Mappa dell'Allegato A (120 mappe, concorso docenti) — IT · `mapas-concursos-publicos-it` · 2026-12-01 (tarde) · sesión EU
+- **Qué es:** 120 mapas de una página para el concurso docenti (Allegato A: Bruner vs Ausubel, PEI vs PDP…) + plan «Il concorso in un Piano di 21 sere», 17,90 € y garantía 30 días (precio del título del ad). Mismo molde de mapas visuales que Maestrías Digitales (EN) y Mapas del Derecho (CO).
+- **Por qué es ganador:** cohorte **10 / 18** activos de 7+ días, un solo page_id (9 ads de ~22 d + 1 de ~10 d; 179 ads en total con `ALL`: rota creativos sin parar) · operador con ≥8 fanpages «La Mappa <ente> <año>» (ASMEL 9/12, ASL, INPS, SNA, Magistrato…) + una clon con el mismo ad · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** llevar el molde «mapas de una página por concurso + plan de N noches» a RO (concursos de titularizare/evaluare, donde Impulso Digital ya corre «hărți mentale pentru concurs») y a FR/DE (concours fonction publique / Staatsexamen). Antes, en la PC: ver embudo (¿checkout, WhatsApp?) y confirmar que no hay cara.
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1459330957257632)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+### 🎯 200 Mappe Concettuali di Infermieristica — Martina Rossi IT · `mapas-concursos-publicos-it` (rama salud) · 2026-12-01 (tarde) · sesión EU
+- **Qué es:** pack de 200 mapas conceptuales de enfermería para estudiantes/concursos, en italiano; la página rota más SKUs («+200 strumenti pratici», «SCARICA ORA»). Precio no visible (moneda USD).
+- **Por qué es ganador:** SKU enfermería **17 / 17** activos de 7+ días (todos de ~18 d), un solo page_id; la página suma 121 ads en IT (`ALL`) con lotes nuevos de hoy · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** IT ya lo corre el operador; en RO ya existe Impulso Digital («300 hărți mentale de asistent medical», 5/9), así que el destino abierto es FR/DE. ⚠️ Antes: nombre de página = persona (verificar en la PC que no hay cara) y `descartados.md` tiene «Mappe Infusionali» (molde ProMind, IT, testeado: anuncios caros, casi sin IC) — es otro SKU del mismo molde; decide el dueño.
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=782531528270117)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día EU (2026-12-01 tarde)**
+- La Mappa ASMEL 2026 (1476622288866758) IT: 9 / 12 (6 de ellos de ~7,0 d, justo en el borde) → re-medir ~04-dic; si pasa a 10 sería 2ª tarjeta del mismo operador. Assistente ASL 5/8; ASL Roma 0 activos; Magistrato Ordinario 0/13 (ráfaga de 2,5 d).
+- Concorsi in Mappe (133896043148377) IT: 9 activos, todos de hoy (los de 5-6 d ya apagados), cohorte 0; «250 Mappe del TUEL» y «200 Mappe di Diritto Amministrativo» → re-medir ~08-dic.
+- Impulso Digital RO (1339782509218557): «300 hărți mentale de asistent medical» 5 / 9 → RO ya no tiene hueco en enfermería.
+- Accademia Docenti IT (100363796181451): kit concorso docenti 9,90–24,90 €, 1 activo, el resto apagado → competidor directo de Allegato A, sin cohorte.
+
 LOCAL 2026-12-01 (FR · RO · GR · NL · US · CA, con navegador): nada que pase la vara; se barrieron 12 keywords nativas de formato y 11 conteos por page_id. Informe: `RAW/cazas-auto/2026-12-01-local-6-destinos-FR-RO-GR-NL-US-CA.md`.
 
 **Señales de la sesión local (2026-12-01)**

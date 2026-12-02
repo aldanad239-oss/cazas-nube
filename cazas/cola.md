@@ -61,7 +61,7 @@ los nichos que emergen.
 | planners-2027-imprimibles | — | EN | superficial | 2026-11-30 tarde · 8 kw + 3 conteos page_id | micro-anunciantes Etsy, ninguno con 10 de 7+; Atlas Media Group ≥35/70 pero hobby (cruceros, billar, genealogía) | B perforar avatar profesional (enfermería, inmobiliaria, freelancers) |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
 | biblioteca-schede-illustrate-it | — | EU | superficial | 2026-12-01 · 4 kw IT + 3 RO + 9 conteos; apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
-| mapas-concursos-publicos-it | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | La Mappa ASMEL/ASL/Allegato A, Concorsi in Mappe: cohortes < 10 por página | B perforar |
+| mapas-concursos-publicos-it | — | EU | superficial | 2026-12-01 tarde · 6 kw (4 IT + 2 RO) + 17 conteos page_id; apareció por huella 2026-11-30 (tarde) | La Mappa dell'Allegato A IT 10/18 y Martina Rossi (enfermería) 17/17 → tarjetas; ASMEL 9/12, ASL 5/8, Magistrato 0/13 (ráfaga); Concorsi in Mappe 0/9 | B perforar (ramas: docenti/scuola, enfermería, enti locali; buscar clones FR/DE; re-medir ASMEL ~04-dic) |
 | paquetes-digital-books-ro | — | EU | virgen | apareció por huella 2026-11-30 (tarde) | Digital Books RO ≥41 de 7+ días; producto desconocido | verificar en la PC |
 | kits-contables-pdf-excel | — | ES · EU | superficial | apareció por huella 2026-11-30 (tarde 2ª) · 3 kw + 5 conteos; EU 2026-11-30 tarde 2ª: IT Giulia Ferraresi ≥18/169 → tarjeta (Marica Saggesi, Camille Dubois hermanas) | Ebookify 28/38 → tarjeta; Formación Práctica AR ≥30/108 (¿«anillado» físico?); Modopro PE | B perforar (nómina, impuestos por país, estudiantes) |
 | mapas-mentais-concursos-br | mapas-mentales-pdf | BR | superficial | 2026-11-30 · huella + 7 consultas por page_id | Mapas Visuais & ilustrados ≥22/187 → tarjeta; perforar materias (concursos, medicina, ENEM) y buscar clones | B perforar |
@@ -83,6 +83,7 @@ los nichos que emergen.
 | ventilacion-mecanica-pdf | estudio-visual-pdf | EU | superficial | 2026-11-30 · sesión local con navegador, 6 keywords + 12 conteos | Impulso Digital IT 22/40 → tarjeta; RO con hueco; re-medir FR (Studio Facile entró hoy) ~07-dic | B perforar (otros SKU de UCI: emogasanálisis, ECG) |
 | guardia-medica-residentes | estudio-visual-pdf | GR RO FR NL | superficial | 2026-12-01 · sesión local, embudo verificado | Espacio para Crecer GR ≥8/61, RO 4/46, entrando a FR/NL/EN hoy | re-medir 04-dic; subnichos: pediatría, enfermería, obstetricia de guardia |
 | examenes-licencia-profesional-ca | estudio-visual-pdf | CA | superficial | 2026-12-01 · sesión local, embudo verificado | Study Pages Co. 7/27 (OACIQ, Barreau, AMF, LLQP, RIBO, MCCQE) | re-medir 08-dic; buscar examen equivalente en RO/GR/FR |
+| mapas-enfermeria-it | mapas-concursos-publicos-it | EU | superficial | apareció al perforar 2026-12-01 tarde | Martina Rossi IT 17/17 «200 Mappe Concettuali di Infermieristica»; Impulso Digital RO 5/9; ¿misma familia que Mappe Infusionali 🔴? | B perforar (SKUs de la página; buscar clones FR/DE) |
 
 ---
 
@@ -126,6 +127,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página ES con 50+ ads (Academia Contable) y `page_name` que cambia con la misma page_id | la API devuelve solo los 50 más nuevos; contar por page_id | `page_ids` + `search_terms` (`mapas`) para ver los viejos |
 | moneda del ad (BRL en ads de CO) | la moneda no dice el país | contar con `countries` de a uno (CO) |
 | `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
+| `ripasso concorso mappe` (RO) / `search_terms` + `page_ids` con una palabra suelta (`TUEL`) (IT) | 0 resultados | RO `hărți mentale concurs`; IT `riassunti concorso`, `mappe concettuali concorso`; para ver los ads viejos de una página IT usar `ACTIVE` + `page_ids` (los apagados no ocupan el tope de 50) |
 
 ## Operadores a seguir (modo C)
 
@@ -139,6 +141,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Mente Contábil | 1392165530655958 | BR | 37 activos «160+ Mapas Visuais da Reforma Tributária», 0 de 7+ el 12-01; el más viejo ~3 d → re-medir ~04-dic |
 | Prof Fabio Zouain | 185927154604884 | BR | 5/15 de 7+ el 12-01; fábrica por ciudad (Guarda Municipal), ciudades nuevas Paulínia, Campinas, Salvador |
 | Tutoria EAD | 113895654244531 | BR | ≥36/53 de 7+ el 12-01; «Apostila do Concurso de <municipio>» PDF o impressa, WhatsApp; SKUs nuevos Juazeiro do Norte-CE y SEDUC-SP |
+| La Mappa dell'Allegato A | 1459330957257632 | IT | 10/18 el 12-01 (tarjeta); operador con ≥8 páginas «La Mappa <ente> <año>»: re-medir ASMEL 1476622288866758 (9/12) ~04-dic |
+| Martina Rossi | 782531528270117 | IT | 17/17 «200 Mappe Concettuali di Infermieristica» el 12-01 (tarjeta); 121 ads, multi-SKU |
 
 ## Rotación vigente
 
@@ -161,7 +165,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | en curso | — | — |
+| 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | mappe concorso, schemi concorso pdf, riassunti concorso, mappe concettuali concorso (IT); ripasso concorso mappe, hărți mentale concurs (RO) + 17 conteos page_id/ACTIVE/ALL | 2 tarjetas (La Mappa dell'Allegato A 10/18; Martina Rossi enfermería 17/17); 4 señales | superficial |
 | 2026-12-01 (tarde, 18:50) | EN | B perforar (sin nodo EN libre: todos tocados <7 d; se perfora el superficial con acción pendiente) | estudio-visual-pdf | made visual, illustrated study guide, exam cheat sheets + 8 conteos page_id/país/ALL | 1 tarjeta (Digital Accademy US ≥44/45 con `exam`); 4 señales | superficial |
 | 2026-12-01 (tarde, 18:41) | ES | A huella (sin nodo ES libre: todos tocados <7 d), huellas distintas | — | banco de preguntas pdf, protocolos guía rápida pdf, plantillas excel pymes, flashcards pdf, guía de estudio pdf, mapas visuales herramientas gestión, farmacología fichas pdf + 9 conteos page_id/ALL/país | 1 tarjeta (Bibliotecadegestion AR 13/34); 4 señales | 2 nodos nuevos |
 | 2026-12-01 (tarde, 18:36) | BR | B perforar | concursos-resumos-y-mapas-br | mapas mentais concurso, resumos enfermagem pdf, resumos odontologia + 4 conteos page_id/ALL | 1 tarjeta (Tutoria EAD ≥36/53); 4 señales | superficial |
