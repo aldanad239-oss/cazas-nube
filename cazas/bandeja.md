@@ -62,6 +62,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-02: nada que pase la vara; se barrió guia prático pdf, acesso vitalício, material digital, ebook completo, atlas visual + 25 conteos page_id.
+
+**Señales del día BR (2026-12-02)**
+- Atlas Medicina (1069260019608321): «Atlas Visual de Ultrassonografia | +157 Fichas Ilustradas», cohorte 8 / 12 activos, el más viejo 19 días; a 2 ads de la vara → re-medir ~04-dic. Red de páginas «atlas/fichas visuales» el mismo día (todas de ≤2 d): Aline Medeiros (508186962385978, TC de cráneo), Biblioteca Prática (102068981572025, hemodiálisis), Estude em Mapas (1507552752434148, psicofarmacologia), Estudante do Campo (1133851959810452, mapas veterinaria 0/34).
+- Instituto Filipe Ferrara (1169606222893924): radiofrecuencia estética, 6 de 7+ / 45; curso con aulas y estética (nicho cercano a excluido) → no tarjeta.
+- Aprova Mais (107258685565988): «200 Mapas de Revisão DEFENSORIA PÚBLICA DO DF 2027» 15 ads de ≤9 d, cohorte real 0 (los 4 viejos son de «Fatos Obscuros») → re-medir ~08-dic.
+- Dra. Fabiane Monteiro (101779665553153): «Protocolos de Laserterapia» odonto/enfermagem, ≥50 ads de ≤1,5 d, cohorte 0; ojo, página con nombre de persona → re-medir ~08-dic.
+- Red «Áurea em Estudo / Movimento / Criatividade» (1293498580509771, 1053085717898277): 28 y 24 ads, 0 de 7+, ≤4 d; incluye crochet (excluido) → ignorar.
+
 ### 🎯 Apostilas por concurso municipal en PDF — «Tutoria EAD» BR · `concursos-resumos-y-mapas-br` · 2026-12-01 (tarde) · sesión BR
 - **Qué es:** apostila «focada no edital» por convocatoria municipal/estatal (Boa Viagem-CE, Aparecida de Goiânia-GO, Jandira-SP, Firmino Alves-BA, Custódia-PE, São João de Meriti-RJ, Juazeiro do Norte-CE, SEDUC-SP), «Estude em PDF ou com versão impressa»; CTA «Converse conosco» (WhatsApp). Precio no visible (BRL).
 - **Por qué es ganador:** cohorte ≥36 de 7+ días / 53 activos, un solo page_id (piso: la API devolvió 50) · el más viejo ~20 días y vivo · ≥8 lotes de creación, el último hace ~3 días · un SKU por edital local · página temática, sin persona en los títulos · longevidad por API, snapshot no verificado desde la nube.
