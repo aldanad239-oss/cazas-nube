@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-02 (mañana): nada que pase la vara; se siguieron 6 operadores EN por page_id (modo C).
+
+Señales del día EN (2026-12-02):
+- Maestrías Digitales (1242730725591726): 279 activos, cohorte 0 (ad más viejo ~2 d, 11-30); «ALL OF <materia> IN 100 MAPS» → los primeros cumplen 7 d ~12-07 (corrige el 12-03 de la señal anterior).
+- The Ascent Club (102421131594782): 432 activos, cohorte 0 (≤1,7 d); planes de práctica deportiva y guías de diagnóstico, mucho hobby/oficio → re-medir ~12-07.
+- Smarter Guides HQ (1459644813890377): 55 activos, cohorte 0 (más viejo 11-28); suma CHHA, CPT, Fire Warden, Crane, CCN1 y GB (dental nurse, AAT FAPS, Dryliner HS&E) → re-medir ~12-06.
+- Digital Accademy (tarjeta 12-01) estable 39/45 con `exam`, 6 ads nuevos hoy; Studio Facile 169 activos con temas nuevos (notary exam, EPA 608, VLOOKUP).
+
 ### 🎯 Guías de examen ilustradas «explained visually» — Digital Accademy US · `estudio-visual-pdf` · 2026-12-01 · sesión EN
 - **Qué es:** guías de estudio ilustradas por examen de licencia/trámite (EA, CFP, SHRM-CP/PHR, Series 65, SAFE MLO, NCMHCE, Bar exam, CSLB en español, VA benefits, cuidado de padres). Mismo molde que Studio Facile («Made Visual», «drawn as a map»). Precio no visible por API.
 - **Por qué es ganador:** cohorte ≥44 de 7+ días / 45 activos con `exam` (US, un solo page_id; 88 activos en total) · ads desde ~20 días y aún vivos · tanda de SKUs nuevos hace ~16 h (fábrica multi-SKU) · solo US (GB/NZ = 0) · no es marca personal · longevidad por API, snapshot no verificado desde la nube.

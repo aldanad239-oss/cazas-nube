@@ -40,3 +40,5 @@
 ## [2026-12-02] caza-auto | BR huella → 0 candidatos a bandeja (Atlas Medicina 8/12 a re-medir)
 
 ## [2026-12-02] caza-auto | ES B perforar kits-contables-pdf-excel → 0 candidatos a bandeja
+
+## [2026-12-02] caza-auto | EN C operadores → 0 candidatos a bandeja (Maestrías Digitales, Ascent Club, Smarter Guides: cohorte 0; re-medir ~12-06/07)

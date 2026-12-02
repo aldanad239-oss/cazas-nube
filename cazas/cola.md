@@ -139,6 +139,11 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
+| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 |
+| The Ascent Club | 102421131594782 | US/GB/NZ | EN: 0/432 el 12-02; planes de práctica deportiva + guías de diagnóstico (mucho hobby/oficio); re-medir ~12-07 |
+| Smarter Guides HQ | 1459644813890377 | US/GB/NZ | EN: 0/55 el 12-02, los más viejos del 11-28; guías «drawn» de examen (RRP, CHHA, CPT, PTCE, dental nurse GB, AAT FAPS); re-medir ~12-06 |
+| Digital Accademy | 304351576094657 | US | EN: 39/45 con `exam` el 12-02 (tarjeta); tanda nueva de 6 ads (SAFE MLO, EA, CFP) |
+| Studio Facile | 1272162682644374 | US/GB/NZ | EN: 169 activos, ≥12/50 de 7+ (piso) el 12-02 (tarjeta); temas nuevos: notary exam, EPA 608, VLOOKUP |
 | Resumos Animados | 1454128997777436 | BR | 11/40 el 12-01 (11/39 el 11-30); fábrica de «Mapas de Revisão» por edital, SKUs nuevos Contagem-MG e IFFar (12-01) |
 | Mapas Visuais & ilustrados | 1316538911539485 | BR | 187 activos el 12-01 (sin cambio), ráfaga diaria de lotes |
 | Mente Contábil | 1392165530655958 | BR | 37 activos «160+ Mapas Visuais da Reforma Tributária», 0 de 7+ el 12-01; el más viejo ~3 d → re-medir ~04-dic |
@@ -168,7 +173,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (mañana, 06:55) | EN | C operadores (en curso) | — | conteos page_id de Maestrías Digitales, Studio Facile, Digital Accademy, Smarter Guides HQ, The Ascent Club, Doitvisual, Kit Library | en curso | — |
+| 2026-12-02 (mañana, 06:55) | EN | C operadores (tabla EN vacía: se siguen las páginas EN de tarjetas/señales) | — | 7 conteos page_id (Maestrías Digitales 0/279, The Ascent Club 0/432, Smarter Guides HQ 0/55, Doitvisual 0/20, Digital Accademy 39/45, Studio Facile ≥12/50) | 0 tarjetas nuevas; 4 señales de re-medición (todas ráfagas ≤3 d) | sin cambio; operadores EN sembrados en la tabla |
 | 2026-12-02 (mañana, 06:50) | ES | B perforar (sin nodo ES libre <7 d; se perfora el superficial más viejo) | kits-contables-pdf-excel | kit contable práctico, nómina plantilla excel, liquidación sueldos casos resueltos, declaración renta autónomos plantilla, ejercicios contabilidad resueltos pdf, kit facturación pymes excel + 7 conteos page_id | 0 tarjetas (Formación Práctica ya cubierta; Aula Profesional 3/10; Aprendia cohorte no medible); 4 señales | superficial |
 | 2026-12-02 (mañana, 06:40) | BR | A huella | — | guia prático pdf, acesso vitalício, material digital, ebook completo, atlas visual + 25 conteos page_id | 0 tarjetas (Atlas Medicina 8/12 queda a 2 de la vara); 5 señales | 1 nodo nuevo |
 | 2026-12-01 (tarde, 18:50) | EU | B perforar (sin nodo EU libre <7 d; se perfora el virgen más viejo, tocado solo por huella) | mapas-concursos-publicos-it | mappe concorso, schemi concorso pdf, riassunti concorso, mappe concettuali concorso (IT); ripasso concorso mappe, hărți mentale concurs (RO) + 17 conteos page_id/ACTIVE/ALL | 2 tarjetas (La Mappa dell'Allegato A 10/18; Martina Rossi enfermería 17/17); 4 señales | superficial |
