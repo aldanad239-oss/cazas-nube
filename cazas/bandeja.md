@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías de examen ilustradas «explained visually» — Digital Accademy US · `estudio-visual-pdf` · 2026-12-01 · sesión EN
+- **Qué es:** guías de estudio ilustradas por examen de licencia/trámite (EA, CFP, SHRM-CP/PHR, Series 65, SAFE MLO, NCMHCE, Bar exam, CSLB en español, VA benefits, cuidado de padres). Mismo molde que Studio Facile («Made Visual», «drawn as a map»). Precio no visible por API.
+- **Por qué es ganador:** cohorte ≥44 de 7+ días / 45 activos con `exam` (US, un solo page_id; 88 activos en total) · ads desde ~20 días y aún vivos · tanda de SKUs nuevos hace ~16 h (fábrica multi-SKU) · solo US (GB/NZ = 0) · no es marca personal · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar la plantilla visual por examen y llevarla a IT y DE (también FR/RO): empezar con 2-3 exámenes/oficios locales + bundle. Ángulo: «explained visually / drawn as a map». Verificar landing, precio y entregable en la PC antes de decidir.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=304351576094657)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día EN (2026-12-01 tarde):
+- The Kit Library (1440434845817613): bundles $27 (Pharmacology Drawn Out, 100 Positioning Sheets, Bookkeeping, Workbooks) 6/31 de 7+ días → re-medir ~12-dic.
+- Doitvisual (1412297858634656): 20 ads de las últimas 16 h (soldadura, A&P aviación, inspector ICC B1, electricidad), cohorte 0 → re-medir ~08-dic.
+- Red «X Made Simple» (Real Estate 3/7, US Insurance 3/13 de 7+; Esthetics ≈11/14 pero cuidado personal): mismo molde que Studio Facile, ninguna llega a 10 válidas.
+- World of Technology (1299305233274581): «100+ Visual Ultrasound Cheat Sheets» para veterinarios, 4 ads de ~1 día → re-medir.
+
 EN 2026-11-30 (3ª corrida, tarde): nada que pase la vara; se barrió 2027 planner printable, teacher/nurse/budget/student/ADHD planner, small business planner pdf, cruise planner y 3 conteos por page_id.
 - Atlas Media Group (1254679187727827): fábrica multi-SKU, 70 activos, ≥35 de 7+ días (cruceros Alaska, Pool Practice Book, moldes navideños de madera, genealogía), pero avatares de hobby y entregable (PDF vs libro físico) no confirmable por API → solo señal; verificar en la PC.
 

@@ -33,3 +33,4 @@
 ## [2026-12-01] caza-auto | BR perforar concursos-resumos-y-mapas-br (tarde) → 1 candidato a bandeja (Tutoria EAD ≥36/53)
 
 ## [2026-12-01] caza-auto | ES huella (tarde, sin nodo libre) → 1 candidato a bandeja (Bibliotecadegestion AR 13/34)
+## [2026-12-01] caza-auto | EN perforar estudio-visual-pdf (tarde) → 1 candidato a bandeja (Digital Accademy US ≥44/45)
