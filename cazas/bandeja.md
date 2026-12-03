@@ -70,6 +70,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-02 tarde: nada que pase la vara; se barrió mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf, Mapeia Estudos, Clube do Cálculo + 3 conteos page_id.
+
+**Señales del día BR (2026-12-02 tarde)**
+- Clube do Cálculo (1309225238944939): ≥17 activos con el mismo creativo «⭐ 4,9/5,0», el más viejo ~3,5 d, cohorte 0 → re-medir ~08-dic (producto sin URL; embudo no verificado desde la nube).
+- Biblioteca dos Professores (1073962375791221): 21 activos «Estudante de Engenharia Ambiental / Agronomia, veja isso», el más viejo ~3,9 d, cohorte 0 → re-medir ~08-dic.
+- Vórtice Concursos (1143429918843214): «Resumos <concurso> 2026 · Engenharia Civil/Elétrica/Mecânica, R$ 147», cohorte 4 / 14 (el más viejo ~13 d); fábrica por edital, lejos de la vara; operador a seguir.
+- Mapeia Estudos (1438804845971404): «300 Mapas para Engenharia Civil R$ 17,90» ~3 d y «+3.000 Mapas Mentais R$ 19,90»; cohorte 1 / ~7 → sin cambio.
+- Revisão Civil (1380225111839250): 0 / 15, todos ≤2 d (antes 0/12); Educa Visual Digital (1125950840608312) 0 / ~14 (≤4,5 d).
+
 BR 2026-12-02: nada que pase la vara; se barrió guia prático pdf, acesso vitalício, material digital, ebook completo, atlas visual + 25 conteos page_id.
 
 **Señales del día BR (2026-12-02)**

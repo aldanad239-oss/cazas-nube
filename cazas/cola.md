@@ -72,7 +72,7 @@ los nichos que emergen.
 | reforma-tributaria-2027-br | — | BR | superficial | 2026-11-30 tarde 3ª · 5 kw + 7 conteos page_id | ráfaga de 48 h: Mente Contábil ≥27, Santiago Ferraz ≥24, Facilitaê ≥19, Reforma Sem Confusão 15; cohorte 7+ = 0 en todas; ventana 31/12 | re-medir ~07-12 dic (Mente Contábil, Facilitaê, Santiago Ferraz) |
 | atlas-visual-saude-br | — | BR | virgen | apareció por huella 2026-12-02 · atlas visual + conteos | Atlas Medicina 8/12 (Ultrassonografia, 19 d); red del mismo molde ≤2 d: Aline Medeiros (TC), Biblioteca Prática (hemodiálisis), Estude em Mapas (psicofarmacologia) | re-medir ~04-dic; luego B perforar |
 | mapas-revision-por-concurso-br | mapas-mentais-concursos-br | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Resumos Animados 11/39 → tarjeta; buscar clones por edital (Mapeia Estudos 6 ads ≤3 d, Radar Concurseiro) | B perforar |
-| ingenieria-calculo-br | — | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 4/8; Mapeia Estudos «300 Mapas Engenharia Civil R$ 17,90» | B perforar |
+| ingenieria-calculo-br | — | BR | superficial | 2026-12-02 tarde · 5 kw + 5 conteos page_id; apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 0/≥17 (≤3,5 d); Biblioteca dos Professores 0/21 (Eng. Ambiental/Agronomia); Vórtice Concursos 4/14 (resumos por edital R$ 147); Mapeia 1/~7; Revisão Civil 0/15 | re-medir ~08-dic (Clube do Cálculo, Biblioteca dos Professores); luego B perforar (Eng. Elétrica/Mecânica, perícia) |
 | mapas-derecho-concursos-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 · 4 kw + 8 conteos page_id | Mapas del Derecho 17/40 y Derecho en Mapas 12/39 (CO) → tarjeta; Resúmenes Acelerados 0/20, Mapa Opos 2 ads; buscar clones MX/PE/CL/ES (oposiciones) | B perforar (ramas: civil, penal, laboral, oposiciones ES) |
 | mapas-fiscales-mx-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 | Academia Contable (ex «Vida con propósito») ≥15/111 → tarjeta; MX 71 · CO 40 | B perforar (RESICO, reforma 2027, autónomos, propiedad horizontal) |
 | mapas-gestion-administracion-ar | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 tarde · 3 kw + 6 conteos | Bibliotecadegestion AR 13/34 → tarjeta; hermana «Mapas Visuales de Gestión» ~12 ads; page_id reciclada (antes «Ciberseguridad desde Cero») | B perforar (ramas: ingeniería industrial, contabilidad, marketing, pymes; buscar clones MX/CO/CL) |
@@ -130,6 +130,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `ebook completo` / `acesso vitalício` (BR) | ads de hoy: tarot, recetas, cursos con aulas, black friday de influencers | `atlas visual`, `mapas visuais` rinden para ver páginas de fichas |
 | `page_ids` con varias páginas + `limit: 50` (BR) | el tope se reparte y esconde los ads viejos de la página grande | una página por consulta cuando pasa de ~25 ads |
 | `nómina plantilla excel` (ES) | apps de nómina, SaaS, iglesias | `liquidación sueldos casos resueltos` rinde para ver páginas; `declaración renta autónomos plantilla` y `kit facturación pymes excel` dan 0 con ACTIVE (repetir con ALL) |
+| `cálculo resolvidos` / `formulário engenharia pdf` (BR) | arrastra reforma tributária y veterinaria / 3 resultados de servicios | `mapas engenharia`, `resumos engenharia`, `mapas mentais cálculo` rinden para ver páginas; `Clube do Cálculo` con `ALL` da 1590 por tokens: usar `page_ids` |
 | `ripasso concorso mappe` (RO) / `search_terms` + `page_ids` con una palabra suelta (`TUEL`) (IT) | 0 resultados | RO `hărți mentale concurs`; IT `riassunti concorso`, `mappe concettuali concorso`; para ver los ads viejos de una página IT usar `ACTIVE` + `page_ids` (los apagados no ocupan el tope de 50) |
 
 ## Operadores a seguir (modo C)
@@ -152,6 +153,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | La Mappa dell'Allegato A | 1459330957257632 | IT | 1/6 el 12-02 (cayó desde 10/18 el 12-01, tarjeta); operador con ≥8 páginas «La Mappa <ente> <año>»: ASMEL 1476622288866758 8/17 el 12-02, re-medir ~04-dic |
 | Digital Books | 1460770633775833 | RO | 20/40 el 12-02, creativo «⭐ 4,9/5,0» sin copy; qué vende: verificar en la PC |
 | Martina Rossi | 782531528270117 | IT | 17/17 «200 Mappe Concettuali di Infermieristica» el 12-01 (tarjeta); 121 ads, multi-SKU |
+| Vórtice Concursos | 1143429918843214 | BR | 4/14 de 7+ el 12-02; «Resumos <concurso> 2026 · Engenharia» R$ 147 por edital; re-medir ~12-09 |
+| Clube do Cálculo | 1309225238944939 | BR | 0/≥17 el 12-02, creativo único «⭐ 4,9/5,0», ads de ≤3,5 d; re-medir ~12-08 |
 
 ## Rotación vigente
 
@@ -174,7 +177,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | en curso | en curso | en curso |
+| 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf + 5 conteos page_id/ALL | 0 tarjetas (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14); 5 señales | superficial |
 | 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
 | 2026-12-02 (mañana, 06:55) | EN | C operadores (tabla EN vacía: se siguen las páginas EN de tarjetas/señales) | — | 7 conteos page_id (Maestrías Digitales 0/279, The Ascent Club 0/432, Smarter Guides HQ 0/55, Doitvisual 0/20, Digital Accademy 39/45, Studio Facile ≥12/50) | 0 tarjetas nuevas; 4 señales de re-medición (todas ráfagas ≤3 d) | sin cambio; operadores EN sembrados en la tabla |
 | 2026-12-02 (mañana, 06:50) | ES | B perforar (sin nodo ES libre <7 d; se perfora el superficial más viejo) | kits-contables-pdf-excel | kit contable práctico, nómina plantilla excel, liquidación sueldos casos resueltos, declaración renta autónomos plantilla, ejercicios contabilidad resueltos pdf, kit facturación pymes excel + 7 conteos page_id | 0 tarjetas (Formación Práctica ya cubierta; Aula Profesional 3/10; Aprendia cohorte no medible); 4 señales | superficial |

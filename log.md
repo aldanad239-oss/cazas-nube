@@ -43,3 +43,5 @@
 
 ## [2026-12-02] caza-auto | EN C operadores → 0 candidatos a bandeja (Maestrías Digitales, Ascent Club, Smarter Guides: cohorte 0; re-medir ~12-06/07)
 ## [2026-12-02] caza-auto | EU C operadores → 0 candidatos a bandeja (ASMEL 8/17 a re-medir ~12-04; Allegato A cayó a 1/6; Martina Rossi 17/17 ya es tarjeta)
+
+## [2026-12-02] caza-auto | BR B perforar ingenieria-calculo-br (tarde) → 0 candidatos a bandeja (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14; re-medir ~12-08)
