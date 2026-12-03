@@ -47,3 +47,5 @@
 ## [2026-12-02] caza-auto | BR B perforar ingenieria-calculo-br (tarde) → 0 candidatos a bandeja (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14; re-medir ~12-08)
 
 ## [2026-12-02] caza-auto | ES B perforar mapas-derecho-concursos-co (tarde) → 1 candidato a bandeja (Maestro del Temario ≥22/111; Valeria 3/21, SMS Murcia 0/14)
+
+## [2026-12-02] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 1 candidato a bandeja (Excelbychris US ≥50/74, nodo plantillas-excel-us; Bright Digital Hub 1/19)

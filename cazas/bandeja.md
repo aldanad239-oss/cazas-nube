@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «300 Excel Templates (95% OFF)» — Excelbychris US · `plantillas-excel-us` · 2026-12-02 tarde · sesión EN
+- **Qué es:** bundle de 300 plantillas de Excel (presupuesto, contabilidad básica, seguimiento) a bajo ticket con descuento «95% OFF». Precio no visible por API.
+- **Por qué es ganador:** cohorte ≥50 de 7+ días / 74 activos (US, un solo page_id; piso porque la API corta en 50; 110 en total con ALL) · ads desde ~27 días, lotes de creación en ≥6 fechas distintas, el último el 11-24 · un solo mensaje repetido en todos los ads (creativo escalado) · solo US (GB/NZ = 0) · producto, no cara, en el título · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** llevar el bundle de plantillas Excel a IT y DE (también FR/RO): empezar con 3-4 plantillas locales (presupuesto familiar, facturación autónomos, control de gastos) + bundle. Ojo: «Excelbychris» podría ser marca personal leve; mirar el creativo en la PC antes de decidir. Sin ads de los últimos 8 días: vigilar si sigue vivo.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=316333711567922)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día EN (2026-12-02 tarde):
+- Bright Digital Hub (1298625959999268): 19 activos, cohorte 1 (18 de ≤6 d); kit de contabilidad para estudiantes, Python y cálculo (guías de examen) → re-medir ~12-09.
+- Bi Deals (5000+ Excel Templates, PLR/MRR), Create Your Digital Dream (200 productos con resell rights), Printable WITH Lisa: reventa de derechos, no producto final; ignorados.
+- Planners con avatar profesional (enfermería, inmobiliaria, freelancers, docentes): casi vacío en US/GB/NZ, ningún page_id llega a 10 → el eje «planners profesionales» queda superficial.
+
 EN 2026-12-02 (mañana): nada que pase la vara; se siguieron 6 operadores EN por page_id (modo C).
 
 Señales del día EN (2026-12-02):

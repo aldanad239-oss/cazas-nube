@@ -59,6 +59,7 @@ los nichos que emergen.
 | planes-de-clase-instructores | — | EN | virgen | apareció por huella 2026-11-30 | The Ascent Club 367 ads, ráfaga nueva; re-medir cohorte tras 07-dic | re-medir |
 | guias-examen-ilustradas | — | EN | virgen | apareció por huella 2026-11-30 | Smarter Guides HQ 69 ads, 4-5 días; re-medir ~12-dic | re-medir |
 | planners-2027-imprimibles | — | EN | superficial | 2026-11-30 tarde · 8 kw + 3 conteos page_id | micro-anunciantes Etsy, ninguno con 10 de 7+; Atlas Media Group ≥35/70 pero hobby (cruceros, billar, genealogía) | B perforar avatar profesional (enfermería, inmobiliaria, freelancers) |
+| plantillas-excel-us | planners-2027-imprimibles | EN | superficial | 2026-12-02 tarde · 3 kw (`bookkeeping spreadsheet template`, `excel templates bundle`, `excel spreadsheet templates`) + 3 conteos page_id | Excelbychris US ≥50/74 → tarjeta (GB/NZ 0); Bi Deals/PLR ignorado; Bright Digital Hub 1/19 (kit contabilidad estudiantes) | B perforar (presupuesto, facturación, inventario; buscar clones GB/NZ y IT/DE); re-medir Excelbychris ~12-09 |
 | mapas-mentales-pdf | — | EN | virgen | apareció por huella 2026-11-30 (17:38) | Maestrías Digitales 313 ads, cohorte 0 (≤6 días); re-medir 2026-12-03 | re-medir |
 | biblioteca-schede-illustrate-it | — | EU | superficial | 2026-12-01 · 4 kw IT + 3 RO + 9 conteos; apareció por huella 2026-11-30 (tarde) | Marco Rinaldi IT 189 activos, cohorte ≥16 «Analisi Cliniche»; perforar subnichos de salud y buscar clones | B perforar |
 | mapas-concursos-publicos-it | — | EU | superficial | 2026-12-01 tarde · 6 kw (4 IT + 2 RO) + 17 conteos page_id; apareció por huella 2026-11-30 (tarde) | La Mappa dell'Allegato A IT 10/18 y Martina Rossi (enfermería) 17/17 → tarjetas; ASMEL 9/12, ASL 5/8, Magistrato 0/13 (ráfaga); Concorsi in Mappe 0/9 | B perforar (ramas: docenti/scuola, enfermería, enti locali; buscar clones FR/DE; re-medir ASMEL ~04-dic) |
@@ -133,6 +134,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `nómina plantilla excel` (ES) | apps de nómina, SaaS, iglesias | `liquidación sueldos casos resueltos` rinde para ver páginas; `declaración renta autónomos plantilla` y `kit facturación pymes excel` dan 0 con ACTIVE (repetir con ALL) |
 | `cálculo resolvidos` / `formulário engenharia pdf` (BR) | arrastra reforma tributária y veterinaria / 3 resultados de servicios | `mapas engenharia`, `resumos engenharia`, `mapas mentais cálculo` rinden para ver páginas; `Clube do Cálculo` con `ALL` da 1590 por tokens: usar `page_ids` |
 | `ripasso concorso mappe` (RO) / `search_terms` + `page_ids` con una palabra suelta (`TUEL`) (IT) | 0 resultados | RO `hărți mentale concurs`; IT `riassunti concorso`, `mappe concettuali concorso`; para ver los ads viejos de una página IT usar `ACTIVE` + `page_ids` (los apagados no ocupan el tope de 50) |
+| `nurse planner` (EN, ALL) / `printable planner bundle` (EN) | 77.306 resultados de short-dramas y novelas / dominan PLR y «resell rights» (Bi Deals, Printable WITH Lisa) | `nursing planner printable`; para plantillas: `bookkeeping spreadsheet template`, `excel spreadsheet templates` rinden para ver páginas |
 | `mapas mentales derecho` (ES) y página con 50+ ads (Maestro del Temario, 111) | los 50 devueltos son todos de ≤3 d y la cohorte parece 0; el filtro `countries` de a uno no cambia el conteo | `page_ids` + `search_terms` con palabra del título (`Justicia`, `docente`, `Guardia Civil`, `Auxiliar`, `Seguridad Social`), deduplicar por id |
 
 ## Operadores a seguir (modo C)
@@ -158,6 +160,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Vórtice Concursos | 1143429918843214 | BR | 4/14 de 7+ el 12-02; «Resumos <concurso> 2026 · Engenharia» R$ 147 por edital; re-medir ~12-09 |
 | Clube do Cálculo | 1309225238944939 | BR | 0/≥17 el 12-02, creativo único «⭐ 4,9/5,0», ads de ≤3,5 d; re-medir ~12-08 |
 | Maestro del Temario | 1434001323126723 | ES/CO | ≥22/111 de 7+ el 12-02 (tarjeta); oposiciones ES (Guardia Civil, Justicia, Administrativo) + docente CO; re-medir ~12-09 |
+| Excelbychris | 316333711567922 | US | EN: ≥50/74 de 7+ el 12-02 (tarjeta); «Get 300 Excel Templates (95% OFF)», un solo mensaje, GB/NZ 0, último ad creado 11-24; re-medir ~12-09 |
 
 ## Rotación vigente
 
@@ -180,7 +183,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (tarde, 18:50) | EN | B perforar (todos los nodos EN tocados <7 d; se perfora el superficial más viejo con acción pendiente) | planners-2027-imprimibles | en curso | en curso | en curso |
+| 2026-12-02 (tarde, 18:50) | EN | B perforar (todos los nodos EN tocados <7 d; se perfora el superficial más viejo con acción pendiente) | planners-2027-imprimibles | nursing planner printable, real estate agent planner pdf, freelancer planner template, nurse planner, teacher planner printable, study planner pdf, bookkeeping spreadsheet template, excel templates bundle, excel spreadsheet templates, printable planner bundle + 5 conteos page_id | 1 tarjeta (Excelbychris US ≥50/74, nodo nuevo plantillas-excel-us); 3 señales (Bright Digital Hub 1/19; PLR/MRR ignorado; planners profesionales vacíos) | superficial |
 | 2026-12-02 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial con acción pendiente) | mapas-derecho-concursos-co | mapas mentales derecho, mapas oposiciones, resúmenes derecho penal + 14 conteos page_id/partición | 1 tarjeta (Maestro del Temario ≥22/111, oposiciones ES + docente CO); 4 señales (Valeria 3/21, SMS Murcia 0/14, Cursoteca 0/7, MayaAprendizagem 0/2) | superficial |
 | 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf + 5 conteos page_id/ALL | 0 tarjetas (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14); 5 señales | superficial |
 | 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
