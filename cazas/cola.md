@@ -180,6 +180,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 (tarde, 18:50) | EN | B perforar (todos los nodos EN tocados <7 d; se perfora el superficial más viejo con acción pendiente) | planners-2027-imprimibles | en curso | en curso | en curso |
 | 2026-12-02 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial con acción pendiente) | mapas-derecho-concursos-co | mapas mentales derecho, mapas oposiciones, resúmenes derecho penal + 14 conteos page_id/partición | 1 tarjeta (Maestro del Temario ≥22/111, oposiciones ES + docente CO); 4 señales (Valeria 3/21, SMS Murcia 0/14, Cursoteca 0/7, MayaAprendizagem 0/2) | superficial |
 | 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf + 5 conteos page_id/ALL | 0 tarjetas (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14); 5 señales | superficial |
 | 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
