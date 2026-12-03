@@ -49,3 +49,4 @@
 ## [2026-12-02] caza-auto | ES B perforar mapas-derecho-concursos-co (tarde) → 1 candidato a bandeja (Maestro del Temario ≥22/111; Valeria 3/21, SMS Murcia 0/14)
 
 ## [2026-12-02] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 1 candidato a bandeja (Excelbychris US ≥50/74, nodo plantillas-excel-us; Bright Digital Hub 1/19)
+## [2026-12-02] caza-auto | EU B perforar ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja (Fenix Library cohorte 0 pero ráfaga de 143 ads; Giulia Ferri 0/23; Impulso Digital 15/23)

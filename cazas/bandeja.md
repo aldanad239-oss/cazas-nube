@@ -231,6 +231,14 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-02 (tarde, B perforar ventilacion-mecanica-pdf): nada que pase la vara; se barrió emogasanalisi / ECG guida pdf / ventilatore meccanico / terapie intensiva / farmacologia schede (IT) y ventilație mecanică / EKG ghid / calculul dozelor / farmacologie ghid ilustrat (RO).
+
+**Señales del día EU (2026-12-02 tarde)**
+- Fenix Library (1455853117614278): fábrica nueva «<tema> en N páginas» (emogasanálisis, ECG, farmacología, cálculo de dosis, odontología…), IT 143 activos de ≤1 día y RO 91 (el más viejo ~6,7 d), cohorte 0 → re-medir RO ~12-04 e IT ~12-09; candidata fuerte.
+- Giulia Ferri (1424687570730566) IT: «+100 Schede da consultare in 3 secondi», 23 activos, el más viejo 4,8 d, cohorte 0 → re-medir ~12-05; nombre de persona, juzgar marca personal en el snapshot.
+- Impulso Digital (1200804286458567) IT: 15/23 de 7+ días (era 22/40, ya es tarjeta del 11-30); ads en alemán corriendo en IT.
+
+
 EU 2026-12-02 (mañana, C operadores): nada que pase la vara; se barrió La Mappa ASMEL (IT, 8/17, a 2 de la vara), La Mappa dell'Allegato A (IT, cayó a 1/6), Martina Rossi (IT, 17/17 estable, ya es tarjeta) y Digital Books (RO, 20/40 pero sin copy ni producto verificable).
 
 ### 🎯 La Mappa dell'Allegato A (120 mappe, concorso docenti) — IT · `mapas-concursos-publicos-it` · 2026-12-01 (tarde) · sesión EU
