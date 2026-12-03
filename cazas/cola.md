@@ -177,6 +177,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial con acción pendiente) | mapas-derecho-concursos-co | en curso | — | — |
 | 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf + 5 conteos page_id/ALL | 0 tarjetas (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14); 5 señales | superficial |
 | 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
 | 2026-12-02 (mañana, 06:55) | EN | C operadores (tabla EN vacía: se siguen las páginas EN de tarjetas/señales) | — | 7 conteos page_id (Maestrías Digitales 0/279, The Ascent Club 0/432, Smarter Guides HQ 0/55, Doitvisual 0/20, Digital Accademy 39/45, Studio Facile ≥12/50) | 0 tarjetas nuevas; 4 señales de re-medición (todas ráfagas ≤3 d) | sin cambio; operadores EN sembrados en la tabla |
