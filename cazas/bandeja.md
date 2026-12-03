@@ -141,6 +141,20 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas de temario para oposiciones (Guardia Civil, Justicia, Administrativo) — Maestro del Temario ES/CO · `mapas-derecho-concursos-co` · 2026-12-02 · sesión ES (tarde)
+- **Qué es:** mapas y fichas visuales del temario de oposiciones españolas (Guardia Civil, Policía Nacional, Justicia, Auxiliar/Administrativo del Estado, Seguridad Social, ofimática y psicotécnicos) más un «Concurso Docente» para Colombia; un SKU por oposición, en mapas y PDF «listo para imprimir», con packs y bonos. Precios en los títulos: desde 9,90 € (ES) y desde 19.900 COP (CO), pago único.
+- **Por qué es ganador:** cohorte ≥22 / 111 activos de 7+ días (piso, partida por palabras del título porque la API solo devuelve los 50 más nuevos), un solo page_id; el ad más viejo es del 04-nov (~29 d) y hay lotes en ≥9 fechas distintas hasta hoy (24 ads del 12-02) · página temática, sin cara · ancla de precio contra academia («$ 355.000 o $ 19.900: haga la cuenta») · mismo molde «mapas por oposición» que ya valida BR (Resumos Animados), CO (Mapas del Derecho) e IT (ASMEL) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** llevarlo a FR (concours de la gendarmerie, police nationale, catégorie C de la fonction publique) e IT (carabinieri, polizia, ministeri; ya corre mapas de concursos con cohorte baja); DE y RO después. Empezar por un SKU de cuerpo uniformado y uno administrativo, y un pack. Antes, en la PC: ver embudo, precio real y si el entregable es PDF.
+- **Ads Library:** [Maestro del Temario ES](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1434001323126723) · [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1434001323126723)
+- **Landing:** no disponible (la API no trae URL); «Pack Completo · 3 bonos» y «pago único» sugieren checkout directo; verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día ES (2026-12-02 tarde):
+- Valeria – Derecho Penal en Mapas (1531390653380809) CO: 3/21, 16 ads de hoy, misma plantilla «Quiero los mapas del Derecho 9.8/10» que Mapas del Derecho; re-medir ~12-09.
+- El Mapa de Enfermería SMS Murcia (1370108259529052) ES: 0/14 (ads del 11-29 y de hoy, «2027»); mismo molde que Maestro del Temario, re-medir ~12-08.
+- Cursoteca Literaria (299286973269776) y MayaAprendizagem (1217739398080623): «Derecho Penal más visual» / «Ilustrado desde US$ 5», 0/7 y 0/2.
+
+
 ES 2026-12-02 (mañana): nada que pase la vara; se barrió kit contable práctico, nómina/liquidación de sueldos, ejercicios contables resueltos, declaración renta autónomos, kit facturación pymes.
 
 Señales del día ES (2026-12-02 mañana):

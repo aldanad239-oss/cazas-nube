@@ -73,7 +73,7 @@ los nichos que emergen.
 | atlas-visual-saude-br | — | BR | virgen | apareció por huella 2026-12-02 · atlas visual + conteos | Atlas Medicina 8/12 (Ultrassonografia, 19 d); red del mismo molde ≤2 d: Aline Medeiros (TC), Biblioteca Prática (hemodiálisis), Estude em Mapas (psicofarmacologia) | re-medir ~04-dic; luego B perforar |
 | mapas-revision-por-concurso-br | mapas-mentais-concursos-br | BR | virgen | apareció al perforar 2026-11-30 tarde 3ª | Resumos Animados 11/39 → tarjeta; buscar clones por edital (Mapeia Estudos 6 ads ≤3 d, Radar Concurseiro) | B perforar |
 | ingenieria-calculo-br | — | BR | superficial | 2026-12-02 tarde · 5 kw + 5 conteos page_id; apareció al perforar 2026-11-30 tarde 3ª | Clube do Cálculo 0/≥17 (≤3,5 d); Biblioteca dos Professores 0/21 (Eng. Ambiental/Agronomia); Vórtice Concursos 4/14 (resumos por edital R$ 147); Mapeia 1/~7; Revisão Civil 0/15 | re-medir ~08-dic (Clube do Cálculo, Biblioteca dos Professores); luego B perforar (Eng. Elétrica/Mecânica, perícia) |
-| mapas-derecho-concursos-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 · 4 kw + 8 conteos page_id | Mapas del Derecho 17/40 y Derecho en Mapas 12/39 (CO) → tarjeta; Resúmenes Acelerados 0/20, Mapa Opos 2 ads; buscar clones MX/PE/CL/ES (oposiciones) | B perforar (ramas: civil, penal, laboral, oposiciones ES) |
+| mapas-derecho-concursos-co | mapas-mentales-pdf | ES | superficial | 2026-12-02 tarde · 7 kw + 22 conteos page_id; apareció por huella 2026-12-01 · 4 kw + 8 conteos page_id | Mapas del Derecho 17/40 y Derecho en Mapas 12/39 (CO) → tarjeta; Resúmenes Acelerados 0/20, Mapa Opos 2 ads; buscar clones MX/PE/CL/ES (oposiciones) | B perforar (ramas: civil, penal, laboral, oposiciones ES) |
 | mapas-fiscales-mx-co | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 | Academia Contable (ex «Vida con propósito») ≥15/111 → tarjeta; MX 71 · CO 40 | B perforar (RESICO, reforma 2027, autónomos, propiedad horizontal) |
 | mapas-gestion-administracion-ar | mapas-mentales-pdf | ES | superficial | apareció por huella 2026-12-01 tarde · 3 kw + 6 conteos | Bibliotecadegestion AR 13/34 → tarjeta; hermana «Mapas Visuales de Gestión» ~12 ads; page_id reciclada (antes «Ciberseguridad desde Cero») | B perforar (ramas: ingeniería industrial, contabilidad, marketing, pymes; buscar clones MX/CO/CL) |
 | psicofarmacologia-visual-es | — | ES | virgen | apareció por huella 2026-12-01 tarde | Atlas Visual de Psicofarmacología red por país (MX/CO/CL), PharmaSystem 25 ads ≤1 d; cohorte 0 | re-medir ~08-dic |
@@ -85,6 +85,7 @@ los nichos que emergen.
 | guardia-medica-residentes | estudio-visual-pdf | GR RO FR NL | superficial | 2026-12-01 · sesión local, embudo verificado | Espacio para Crecer GR ≥8/61, RO 4/46, entrando a FR/NL/EN hoy | re-medir 04-dic; subnichos: pediatría, enfermería, obstetricia de guardia |
 | examenes-licencia-profesional-ca | estudio-visual-pdf | CA | superficial | 2026-12-01 · sesión local, embudo verificado | Study Pages Co. 7/27 (OACIQ, Barreau, AMF, LLQP, RIBO, MCCQE) | re-medir 08-dic; buscar examen equivalente en RO/GR/FR |
 | mapas-enfermeria-it | mapas-concursos-publicos-it | EU | superficial | apareció al perforar 2026-12-01 tarde | Martina Rossi IT 17/17 «200 Mappe Concettuali di Infermieristica»; Impulso Digital RO 5/9; ¿misma familia que Mappe Infusionali 🔴? | B perforar (SKUs de la página; buscar clones FR/DE) |
+| mapas-oposiciones-es | mapas-derecho-concursos-co | ES | superficial | apareció al perforar 2026-12-02 tarde | Maestro del Temario ≥22/111 → tarjeta (Guardia Civil, Justicia, Administrativo, Seg. Social, docente CO); SMS Murcia enfermería 0/14 mismo molde | B perforar (ramas: policía/guardia civil, justicia, sanidad SMS por comunidad, docentes; buscar clones MX/PE/CL) |
 
 ---
 
@@ -132,6 +133,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `nómina plantilla excel` (ES) | apps de nómina, SaaS, iglesias | `liquidación sueldos casos resueltos` rinde para ver páginas; `declaración renta autónomos plantilla` y `kit facturación pymes excel` dan 0 con ACTIVE (repetir con ALL) |
 | `cálculo resolvidos` / `formulário engenharia pdf` (BR) | arrastra reforma tributária y veterinaria / 3 resultados de servicios | `mapas engenharia`, `resumos engenharia`, `mapas mentais cálculo` rinden para ver páginas; `Clube do Cálculo` con `ALL` da 1590 por tokens: usar `page_ids` |
 | `ripasso concorso mappe` (RO) / `search_terms` + `page_ids` con una palabra suelta (`TUEL`) (IT) | 0 resultados | RO `hărți mentale concurs`; IT `riassunti concorso`, `mappe concettuali concorso`; para ver los ads viejos de una página IT usar `ACTIVE` + `page_ids` (los apagados no ocupan el tope de 50) |
+| `mapas mentales derecho` (ES) y página con 50+ ads (Maestro del Temario, 111) | los 50 devueltos son todos de ≤3 d y la cohorte parece 0; el filtro `countries` de a uno no cambia el conteo | `page_ids` + `search_terms` con palabra del título (`Justicia`, `docente`, `Guardia Civil`, `Auxiliar`, `Seguridad Social`), deduplicar por id |
 
 ## Operadores a seguir (modo C)
 
@@ -155,6 +157,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Martina Rossi | 782531528270117 | IT | 17/17 «200 Mappe Concettuali di Infermieristica» el 12-01 (tarjeta); 121 ads, multi-SKU |
 | Vórtice Concursos | 1143429918843214 | BR | 4/14 de 7+ el 12-02; «Resumos <concurso> 2026 · Engenharia» R$ 147 por edital; re-medir ~12-09 |
 | Clube do Cálculo | 1309225238944939 | BR | 0/≥17 el 12-02, creativo único «⭐ 4,9/5,0», ads de ≤3,5 d; re-medir ~12-08 |
+| Maestro del Temario | 1434001323126723 | ES/CO | ≥22/111 de 7+ el 12-02 (tarjeta); oposiciones ES (Guardia Civil, Justicia, Administrativo) + docente CO; re-medir ~12-09 |
 
 ## Rotación vigente
 
@@ -177,7 +180,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial con acción pendiente) | mapas-derecho-concursos-co | en curso | — | — |
+| 2026-12-02 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial con acción pendiente) | mapas-derecho-concursos-co | mapas mentales derecho, mapas oposiciones, resúmenes derecho penal + 14 conteos page_id/partición | 1 tarjeta (Maestro del Temario ≥22/111, oposiciones ES + docente CO); 4 señales (Valeria 3/21, SMS Murcia 0/14, Cursoteca 0/7, MayaAprendizagem 0/2) | superficial |
 | 2026-12-02 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo sin acción de re-medir) | ingenieria-calculo-br | mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf + 5 conteos page_id/ALL | 0 tarjetas (Clube do Cálculo 0/≥17, Biblioteca dos Professores 0/21, Vórtice 4/14); 5 señales | superficial |
 | 2026-12-02 (mañana, 07:00) | EU | C operadores (tabla EU con sembrados 12-01) | — | 4 conteos page_id (Allegato A 1/6, ASMEL 8/17, Martina Rossi 17/17 con `infermieristica`, Digital Books RO 20/40) + 2 verificaciones | 0 tarjetas; 3 señales (ASMEL a 2 de la vara; Allegato A cayó; Digital Books sigue sin producto) | sin cambio; ASMEL re-medir ~12-04/05 |
 | 2026-12-02 (mañana, 06:55) | EN | C operadores (tabla EN vacía: se siguen las páginas EN de tarjetas/señales) | — | 7 conteos page_id (Maestrías Digitales 0/279, The Ascent Club 0/432, Smarter Guides HQ 0/55, Doitvisual 0/20, Digital Accademy 39/45, Studio Facile ≥12/50) | 0 tarjetas nuevas; 4 señales de re-medición (todas ráfagas ≤3 d) | sin cambio; operadores EN sembrados en la tabla |
