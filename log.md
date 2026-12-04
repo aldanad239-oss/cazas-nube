@@ -55,3 +55,5 @@
 ## [2026-12-03] caza-auto | ES B perforar mapas-fiscales-mx-co (tarde) → 0 candidatos a bandeja (Mapa Fiscal MX 15/40 = misma oferta de Academia Contable, va como señal)
 
 ## [2026-12-03] caza-auto | EN B perforar examenes-licencia-visual-us (tarde) → 0 candidatos a bandeja (NurseNessa 4/12; ráfagas PMP/CPA/NCLEX con cohorte 0)
+
+## [2026-12-03] caza-auto | EU B perforar biblioteca-schede-illustrate-it (tarde) → 1 candidato a bandeja (Margot Sinclair IT 18/38, apuntes de enfermería)

@@ -259,6 +259,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Apuntes de enfermería escritos a mano — Margot Sinclair IT · `biblioteca-schede-illustrate-it` · 2026-12-03 · sesión EU
+- **Qué es:** apuntes de Infermieristica «scritti a mano» (farmaco in schemi e tabelle, tirocinio y orale, prioridades clínicas) para estudiantes de enfermería; formato PDF (o cuaderno impreso: «Pagine vere, non un pacco», no verificado); precio desconocido (anuncios en USD).
+- **Por qué es ganador:** cohorte **18 / 38** activos de un solo page_id (conteo completo, 38 < 50), el más viejo ~17 d; 3 tandas de creación (~11-13, ~11-25, 11-27/12-01) y ads nuevos hoy → operador vivo; solo IT (RO/FR/DE = 0).
+- **Qué hacer:** modelar en PDF de apuntes visuales a mano para enfermería; destino sugerido **RO** (asistenți medicali: MEDSkill cayó, sin competidor activo), luego FR/DE; ángulo «pagini reale, nu un pachet de fișiere». Ojo: misma niche que Martina Rossi (tarjeta 12-01) y `Mappe Infusionali` IT está en la lista negra (otro producto).
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1330674750140116
+- **Landing:** no disponible por API; embudo no verificado desde la nube: verificar en la PC (¿PDF o físico? ¿cara de marca personal?) antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día EU (2026-12-03 tarde):**
+- Martina Rossi IT (tarjeta 12-01): 153 activos, ahora multi-SKU (PLC/Ladder = oficios, ignorado) con ráfaga «Ultima occasione» de 12-02/03; la oferta de enfermería sigue viva (18 ads de 7+ d).
+- MEDSkill Center RO «Pachet Complet Asistenți Medicali»: 0 activos → cementerio; RO sin competidor en enfermería.
+- NexusStore RO «520 de pagini într-un singur caiet»: 1 ad de ~6 d, ¿físico?; no pasa; re-medir ~12-10.
+- Giulia Ferri IT «+100 Schede…»: ráfaga de ~50 ads de hoy, molde en lista negra (OT/Airbnb), solo mención.
+
 
 EU 2026-12-02 (mañana, C operadores): nada que pase la vara; se barrió La Mappa ASMEL (IT, 8/17, a 2 de la vara), La Mappa dell'Allegato A (IT, cayó a 1/6), Martina Rossi (IT, 17/17 estable, ya es tarjeta) y Digital Books (RO, 20/40 pero sin copy ni producto verificable).
 
