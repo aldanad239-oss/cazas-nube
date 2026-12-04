@@ -83,6 +83,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas ilustrados de Direito por matéria (R$ 17) y packs R$ 97 — «Marcelomapas» BR · `mapas-revision-por-concurso-br` · 2026-12-03 (tarde) · sesión BR
+- **Qué es:** «Direito Penal / Civil / Administrativo / Processo Civil / Português Ilustrado por R$ 17» (mapas visuais por matéria), packs «Carreiras Policiais: 22 matérias ilustradas R$ 97», «OAB completa de R$ 871 por R$ 97» y «Resumos para Escrevente TJSP» (edital publicado); ads de dolor jurídico («Seu prazo venceu no recesso?») como gancho. Precio piso R$ 17 (BRL, aproximado).
+- **Por qué es ganador:** cohorte ≥31 de 7+ días / 88 activos, un solo page_id (piso: la API devolvió 50 y se completó con 2 consultas `page_ids` + `ilustrado`/`policial`) · el más viejo ~54 días y vivo · ≥15 fechas de creación distintas, 25+ ads creados en los últimos 10 días (operador vivo) · página temática, títulos sin cara · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «mapas visuales por materia a precio de impulso (≈R$ 17) + pack de carrera (≈R$ 97)» y llevarlo a IT y RO (concorsi / oposiciones locales; también FR/DE) empezando por 2-3 materias de derecho; ojo: el nombre de página trae un nombre de pila: verificar en la PC que no sea marca personal. Distinto de las tarjetas Mapas Visuais & ilustrados y Resumos Animados (otro page_id).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100945228762390)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar entregable (PDF vs curso), precio y checkout en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-03 tarde)**
+- Felipe Resumão (759042973953984): ≥50 ads «Resumão em PDF» por cargo del concurso CONFEF (prueba 07/03/2027, salario en el título), todos de <1 día, cohorte 0 → re-medir ~12-10.
+- Mapas Português para Concursos (1441796595692593): 29 ads de ≤1 día (dos creativos), cohorte 0 → re-medir ~12-10.
+- Canjicayt (101088229457376): 41 ads «GCM Campinas | 100 vagas», cohorte 1 / 41; página de nombre propio/YouTube → no tarjeta.
+- Professor Mineirinho (114211241621355): «resumos visuais» GCM/PRF/PC MG, cohorte 1 / 26 (el más viejo ~25 d); nombre de persona → no tarjeta.
+- Editora Pontes (1372455215956336) 0 / 9 y Educação Brasil (1468347059699149) 0 / 2: sin cohorte.
+
+
 BR 2026-12-02 tarde: nada que pase la vara; se barrió mapas engenharia, cálculo resolvidos, resumos engenharia, mapas mentais cálculo, formulário engenharia pdf, Mapeia Estudos, Clube do Cálculo + 3 conteos page_id.
 
 **Señales del día BR (2026-12-02 tarde)**
