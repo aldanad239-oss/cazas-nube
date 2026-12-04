@@ -53,3 +53,5 @@
 ## [2026-12-03] caza-auto | BR B perforar mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja (Marcelomapas ≥31/88; Felipe Resumão y Mapas Português en ráfaga, re-medir ~12-10)
 
 ## [2026-12-03] caza-auto | ES B perforar mapas-fiscales-mx-co (tarde) → 0 candidatos a bandeja (Mapa Fiscal MX 15/40 = misma oferta de Academia Contable, va como señal)
+
+## [2026-12-03] caza-auto | EN B perforar examenes-licencia-visual-us (tarde) → 0 candidatos a bandeja (NurseNessa 4/12; ráfagas PMP/CPA/NCLEX con cohorte 0)

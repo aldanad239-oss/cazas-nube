@@ -26,6 +26,11 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-03 tarde: nada que pase la vara; se barrió PMP, CPA, NCLEX, SHRM, inmobiliaria, CFA, seguros, TEAS (exámenes profesionales US/GB/NZ).
+Señales del día EN (2026-12-03 tarde):
+- NurseNessa.com (US): 4 de 7+ días / 12 activos, notas de enfermería «10.000+ estudiantes»; no llega a 10.
+- ClearPass Exam Guides (PMP), CPA ATLAS (CPA), Pro Bold Creation (NCLEX-RN): ráfagas de 2-4 ads de ≤2 días, cohorte 0; re-medir ~12-10.
+
 ### 🎯 «300 Excel Templates (95% OFF)» — Excelbychris US · `plantillas-excel-us` · 2026-12-02 tarde · sesión EN
 - **Qué es:** bundle de 300 plantillas de Excel (presupuesto, contabilidad básica, seguimiento) a bajo ticket con descuento «95% OFF». Precio no visible por API.
 - **Por qué es ganador:** cohorte ≥50 de 7+ días / 74 activos (US, un solo page_id; piso porque la API corta en 50; 110 en total con ALL) · ads desde ~27 días, lotes de creación en ≥6 fechas distintas, el último el 11-24 · un solo mensaje repetido en todos los ads (creativo escalado) · solo US (GB/NZ = 0) · producto, no cara, en el título · longevidad por API, snapshot no verificado desde la nube.
