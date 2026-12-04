@@ -170,6 +170,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-03 (tarde): nada que pase la vara; se barrió RESICO guía, mapas impuestos, reforma fiscal 2027 mapas, declaración anual plantilla, monotributo guía, IVA guía pdf, SUNAT guía pdf, propiedad horizontal ebook.
+
+Señales del día ES (2026-12-03 tarde):
+- Mapa Fiscal (1387458961125724) MX: 15/40 de 7+ días (solo MX, lotes en ≥6 fechas) con el mismo creativo «Más de 100 páginas del DOF… o un mapa» de Academia Contable: segunda fanpage hermana del mismo molde que pasa sola; va con la tarjeta de Academia Contable (misma oferta), no como tarjeta nueva.
+- Academia Contable (1118542624667712): 9 de 7+ en los 50 que devuelve la API con `mapa` (de 77 activos; el 12-01 había ≥15/111); lote «La reforma 2027, en mapas» cumple 7 días mañana; SKUs nuevos «Mapa Fácil del RESICO» y «Guía visual de Derecho Administrativo».
+- Reforma tributaria (1394329377105320): hermana, 45+ ads casi todos del 12-01 (~2 d), cohorte 0, con ads «Ganancias» de AR; re-medir ~12-09.
+- Aprende con Guias Profesionales (1380966491766673) MX: ~1.081 ads, catálogo multi-nicho de fichas casi todo en nichos excluidos (oficios, manualidades, recetas); rama fiscal (ISR, RESICO/CFDI) 5 ads, 4 de 7+: no llega a 10, no se sigue.
+
 ### 🎯 Mapas de temario para oposiciones (Guardia Civil, Justicia, Administrativo) — Maestro del Temario ES/CO · `mapas-derecho-concursos-co` · 2026-12-02 · sesión ES (tarde)
 - **Qué es:** mapas y fichas visuales del temario de oposiciones españolas (Guardia Civil, Policía Nacional, Justicia, Auxiliar/Administrativo del Estado, Seguridad Social, ofimática y psicotécnicos) más un «Concurso Docente» para Colombia; un SKU por oposición, en mapas y PDF «listo para imprimir», con packs y bonos. Precios en los títulos: desde 9,90 € (ES) y desde 19.900 COP (CO), pago único.
 - **Por qué es ganador:** cohorte ≥22 / 111 activos de 7+ días (piso, partida por palabras del título porque la API solo devuelve los 50 más nuevos), un solo page_id; el ad más viejo es del 04-nov (~29 d) y hay lotes en ≥9 fechas distintas hasta hoy (24 ads del 12-02) · página temática, sin cara · ancla de precio contra academia («$ 355.000 o $ 19.900: haga la cuenta») · mismo molde «mapas por oposición» que ya valida BR (Resumos Animados), CO (Mapas del Derecho) e IT (ASMEL) · longevidad por API, snapshot no verificado desde la nube.

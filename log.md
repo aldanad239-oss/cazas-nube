@@ -51,3 +51,5 @@
 ## [2026-12-02] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 1 candidato a bandeja (Excelbychris US ≥50/74, nodo plantillas-excel-us; Bright Digital Hub 1/19)
 
 ## [2026-12-03] caza-auto | BR B perforar mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja (Marcelomapas ≥31/88; Felipe Resumão y Mapas Português en ráfaga, re-medir ~12-10)
+
+## [2026-12-03] caza-auto | ES B perforar mapas-fiscales-mx-co (tarde) → 0 candidatos a bandeja (Mapa Fiscal MX 15/40 = misma oferta de Academia Contable, va como señal)
