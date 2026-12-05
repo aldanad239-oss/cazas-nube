@@ -191,6 +191,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 (mañana, 06:55) | EU | C agenda (sábado; agenda vencida Espacio para Crecer + semana Study Pages/Master Vault + operadores EU) | — | en curso | en curso | — |
 | 2026-12-05 (mañana, 06:50) | EN | C agenda (sábado; agenda del hub sin filas EN, se siguen operadores) | — | 6 conteos page_id (Excelbychris, Small Business Bundle, Digital Accademy, Smarter Guides HQ + PTCE/RRP/CHHA, Maestrías Digitales, Studio Facile `notary exam`) | 0 tarjetas nuevas; 4 señales | sin cambio; Smarter Guides y Maestrías re-medir ~12-08/10 |
 | 2026-12-05 (mañana, 06:45) | ES | B perforar (sábado; virgen más viejo libre) | seguridad-e-higiene-capacitacion | charlas de seguridad, capacitación seguridad industrial, prevención riesgos laborales, SG-SST formatos, protección civil, NOM-STPS (ALL), IPERC (ALL), primeros auxilios + 7 conteos page_id | 0 tarjetas (Higiene y Seguridad Lat. 4/13; Red Aplicada 5/12; Estude.Fy NOM-STPS 5/8); 4 señales | superficial |
 | 2026-12-05 (mañana, 06:40) | BR | A huella (sábado) | — | guia prático pdf, material digital, checklist pdf, mapas mentais + 21 conteos page_id (+ALL) | 1 tarjeta (Mapas da Guarda 27/45); 6 señales | 2 nodos nuevos |
