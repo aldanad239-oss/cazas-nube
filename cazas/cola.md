@@ -191,6 +191,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 (mañana, 06:50) | EN | C agenda (sábado) | — | en curso: re-medir operadores EN + agenda | en curso | — |
 | 2026-12-05 (mañana, 06:45) | ES | B perforar (sábado; virgen más viejo libre) | seguridad-e-higiene-capacitacion | charlas de seguridad, capacitación seguridad industrial, prevención riesgos laborales, SG-SST formatos, protección civil, NOM-STPS (ALL), IPERC (ALL), primeros auxilios + 7 conteos page_id | 0 tarjetas (Higiene y Seguridad Lat. 4/13; Red Aplicada 5/12; Estude.Fy NOM-STPS 5/8); 4 señales | superficial |
 | 2026-12-05 (mañana, 06:40) | BR | A huella (sábado) | — | guia prático pdf, material digital, checklist pdf, mapas mentais + 21 conteos page_id (+ALL) | 1 tarjeta (Mapas da Guarda 27/45); 6 señales | 2 nodos nuevos |
 | 2026-12-04 (tarde, 18:50) | EU | B perforar (todos los nodos EU tocados <7 d; se perfora el superficial con re-medir vencida) | mapas-concursos-publicos-it | mappe concettuali concorso docenti, concorso istruttore amministrativo schemi riassunti, La Mappa concorso 2026, concorso scuola riassunti pdf, concorso OSS schemi pdf, mappe concorso scuola (ALL) (IT); concurs mapă mentală pdf, pachet fișe admitere pdf, hărți mentale examen pdf (RO) + 5 conteos page_id | 0 tarjetas (ASMEL 7/11, Concorsi in Mappe 0/10); 3 señales | superficial |
