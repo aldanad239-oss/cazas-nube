@@ -66,3 +66,4 @@
 ## [2026-12-04] caza-auto | EN B perforar plantillas-excel-us (tarde) → 1 candidato a bandeja (Small Business Bundle 45/45)
 
 ## [2026-12-05] caza-auto | BR A huella → 1 candidato a bandeja (Mapas da Guarda 27/45)
+## [2026-12-05] caza-auto | ES B perforar seguridad-e-higiene-capacitacion → 0 candidatos a bandeja

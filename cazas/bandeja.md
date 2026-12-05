@@ -220,6 +220,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-05 (mañana): nada que pase la vara; se barrió charlas de seguridad, capacitación seguridad industrial, prevención de riesgos laborales, SG-SST formatos, protección civil, NOM-STPS formatos, matriz IPERC, primeros auxilios (seguridad e higiene, bloque hispano).
+
+Señales del día ES (2026-12-05 mañana):
+- Higiene y Seguridad Latinoamérica (564187653627376): 4/13 de 7+ días (9/18 el 12-01); no llega.
+- Red Aplicada (1456831944173279) CO/MX: «STPS / SG-SST / Res. 0312 ya hechos, con formatos» (COP), 5/12 de 7+, ráfaga de 12-04/05; re-medir ~12-12.
+- Inspección Lista (1491402277389772) MX: carpeta STPS/NOM-035, 0/8 (todos ≤7 d); re-medir ~12-12.
+- Estude.Fy (1070329379507129): «60 Mapas Mentales de las NOM-STPS» 5/8 de 7+; no llega.
+
 ES 2026-12-04 (tarde): nada que pase la vara; se barrió mapas ingeniería industrial, mapas marketing, mapas visuales gestión, mapas logística, mapas recursos humanos, mapas contabilidad, mapas administración empresas (ramas de gestión/administración, bloque hispano).
 
 Señales del día ES (2026-12-04 tarde):
