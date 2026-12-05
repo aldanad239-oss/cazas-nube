@@ -88,6 +88,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas visuales de anatomía, exploración física y maniobras para estudiantes de salud — «Ana Julia - Anatomia» BR · `atlas-visual-saude-br` · 2026-12-04 (tarde) · sesión BR
+- **Qué es:** material visual de estudio (fichas/atlas ilustrados, probablemente PDF) por tema clínico: «Não lembra o nome de um músculo?», «Sequência do Exame Físico», «Veja como realizar cada manobra / teste neurológico passo a passo», sistema renal, anestesia odontológica, instrumentais cirúrgicos. Precio no visible (la API no lo trae; moneda de la cuenta USD).
+- **Por qué es ganador:** cohorte 11 de 7+ días / 29 activos, un solo page_id (no es piso: 29 < 50; `ALL` da los mismos 29) · el más viejo ~23 días y vivo · ≥10 fechas de creación distintas y 7 ads creados en los últimos 4 días (operador vivo) · lanza un tema nuevo cada pocos días (instrumentais cirúrgicos 12-04) · avatar estudiante/técnico de salud · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «fichas ilustradas por tema clínico (anatomía, exploración, maniobras, instrumental) a precio de impulso» y llevarlo a IT y RO (también FR/DE); empezar con exploración física + instrumental quirúrgico. Ojo: el nombre de página trae nombre de pila + «Anatomia»; los títulos no muestran cara ni primera persona, pero verificar en la PC que no sea marca personal. Distinto de Atlas Medicina (8/8 de 7+, a 2 de la vara) y de la red Atlas Visual.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1454390294417065)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar entregable (PDF vs curso), precio y checkout en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-04 tarde)**
+- Atlas Medicina (1069260019608321): 8 activos, 8 de 7+ días (el más viejo ~21,5 d, «Atlas Visual de Ultrassonografia +157 Fichas»); a 2 de la vara, sin ads nuevos desde ~11-26 → no sube; re-medir ~12-11.
+- Atlas da Radiografia (1533337169854239): 17 ads «Domine a Radiografia» todos de ≤1,5 d, cohorte 0 → re-medir ~12-11 (misma red de moldes «Atlas»).
+- Biblioteca Prática (102068981572025): «Visual de Hemodiálise: 60 fichas» 1 / 9 de 7+ (el más viejo ~12 d); lejos de la vara.
+- Reis Editora (402436566294268): 7 ads de fichas visuales veterinarias/UAN/ejercicios terapéuticos, cohorte 0 (≤4 d); veterinaria está en la lista negra del dueño: no sigue.
+- Produtos Na Atualidade (336207349573109): «Atlas Visual por R$ 5,50», 3 ads de ≤2 d, cohorte 0 → precio piso de referencia del molde.
+
+
 ### 🎯 Mapas ilustrados de Direito por matéria (R$ 17) y packs R$ 97 — «Marcelomapas» BR · `mapas-revision-por-concurso-br` · 2026-12-03 (tarde) · sesión BR
 - **Qué es:** «Direito Penal / Civil / Administrativo / Processo Civil / Português Ilustrado por R$ 17» (mapas visuais por matéria), packs «Carreiras Policiais: 22 matérias ilustradas R$ 97», «OAB completa de R$ 871 por R$ 97» y «Resumos para Escrevente TJSP» (edital publicado); ads de dolor jurídico («Seu prazo venceu no recesso?») como gancho. Precio piso R$ 17 (BRL, aproximado).
 - **Por qué es ganador:** cohorte ≥31 de 7+ días / 88 activos, un solo page_id (piso: la API devolvió 50 y se completó con 2 consultas `page_ids` + `ilustrado`/`policial`) · el más viejo ~54 días y vivo · ≥15 fechas de creación distintas, 25+ ads creados en los últimos 10 días (operador vivo) · página temática, títulos sin cara · longevidad por API, snapshot no verificado desde la nube.
