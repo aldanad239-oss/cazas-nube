@@ -284,6 +284,12 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-04 (tarde): nada que pase la vara; se barrió concorso docenti/scuola, istruttore amministrativo, OSS, La Mappa (IT) y mapă mentală/fișe/hărți (RO).
+
+**Señales del día EU (2026-12-04 tarde):**
+- La Mappa ASMEL 2026 IT: 7/11 de 7+ (bajó desde 8/17 el 12-02); no llega a la vara, sin ráfaga nueva.
+- Concorsi in Mappe IT (133896043148377): 0/10, todos de 12-02/03 (re-medir ~12-10); la página homónima 1474750579036389 quedó con 0 activos.
+- Clear Steps Co. RO «Kit Contabil Practic 2027 · 7 caiete + 8 bonusuri»: 7 ads de ~11-23 (nodo kits-contables-pdf-excel); contar por page_id en la próxima corrida.
 ### 🎯 Apuntes de enfermería escritos a mano — Margot Sinclair IT · `biblioteca-schede-illustrate-it` · 2026-12-03 · sesión EU
 - **Qué es:** apuntes de Infermieristica «scritti a mano» (farmaco in schemi e tabelle, tirocinio y orale, prioridades clínicas) para estudiantes de enfermería; formato PDF (o cuaderno impreso: «Pagine vere, non un pacco», no verificado); precio desconocido (anuncios en USD).
 - **Por qué es ganador:** cohorte **18 / 38** activos de un solo page_id (conteo completo, 38 < 50), el más viejo ~17 d; 3 tandas de creación (~11-13, ~11-25, 11-27/12-01) y ads nuevos hoy → operador vivo; solo IT (RO/FR/DE = 0).

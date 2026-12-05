@@ -61,3 +61,5 @@
 ## [2026-12-04] caza-auto | BR B perforar atlas-visual-saude-br (tarde) → 1 candidato a bandeja (Ana Julia - Anatomia 11/29)
 
 ## [2026-12-04] caza-auto | ES B perforar mapas-gestion-administracion-ar (tarde) → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | EU B mapas-concursos-publicos-it → 0 candidatos a bandeja
