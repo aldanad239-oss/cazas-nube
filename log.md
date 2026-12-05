@@ -59,3 +59,5 @@
 ## [2026-12-03] caza-auto | EU B perforar biblioteca-schede-illustrate-it (tarde) → 1 candidato a bandeja (Margot Sinclair IT 18/38, apuntes de enfermería)
 
 ## [2026-12-04] caza-auto | BR B perforar atlas-visual-saude-br (tarde) → 1 candidato a bandeja (Ana Julia - Anatomia 11/29)
+
+## [2026-12-04] caza-auto | ES B perforar mapas-gestion-administracion-ar (tarde) → 0 candidatos a bandeja

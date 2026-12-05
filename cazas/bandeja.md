@@ -191,6 +191,15 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-04 (tarde): nada que pase la vara; se barrió mapas ingeniería industrial, mapas marketing, mapas visuales gestión, mapas logística, mapas recursos humanos, mapas contabilidad, mapas administración empresas (ramas de gestión/administración, bloque hispano).
+
+Señales del día ES (2026-12-04 tarde):
+- Mapas Visuales de Gestión (1377871188745013): 16/16 de 7+ días, misma oferta («Más de 100 mapas visuales de gestión») de Bibliotecadegestion, que ya tiene tarjeta (12-01; hoy ≥18 de 7+ en los 50 devueltos): va con esa tarjeta, no como nueva.
+- Gabriela Hernández Ruiz (1309900218883455) 12/24 y Fernanda Gabriela (1288368941030079) 4/8: creativos «solo $150» / «SOLO $100 MXN» sin producto en el título; no se sabe qué venden (la API no trae el copy): verificar en la PC.
+- Aprende Pro+ (729352846935152) PE: 12/18 de 7+, copy «Escríbenos, envío inmediato» sin decir qué vende (cae por el test del WA); verificar en la PC.
+- ECC Digital Solutions (988699721002950): «Tácticas Policiales en Mapas +216» (España), 36 ads casi todos de 12-04, cohorte 0; re-medir ~12-11.
+- Vida Práctica MX (Manual Visual del Ingeniero Industrial, $199 MXN) 1/3 y Casa Educativa AR (mapas de ganadería bovina) 0/7: no llegan a 10.
+
 ES 2026-12-03 (tarde): nada que pase la vara; se barrió RESICO guía, mapas impuestos, reforma fiscal 2027 mapas, declaración anual plantilla, monotributo guía, IVA guía pdf, SUNAT guía pdf, propiedad horizontal ebook.
 
 Señales del día ES (2026-12-03 tarde):
