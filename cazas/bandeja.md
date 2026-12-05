@@ -328,6 +328,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Guardia Sin Dudas (180 cuadros de guardia para médicos residentes) — Espacio para Crecer RO · `guardia-medica-residentes` · 2026-12-05 · sesión EU
+- **Qué es:** guía/cuadros de guardia de adultos para médicos residentes («Guardia Sin Dudas», ~180 cuadros: qué hacer a las 4 a.m. ante ECG, ACV, sepsis, glicemia, etc.); digital; precio por la sesión local 12-01: GR US$29, AR $19.980 (embudo Impultienda, página sin cara).
+- **Por qué es ganador:** RO cohorte **12 / 45** de un solo page_id por `ad_delivery_start_time` (18 / 45 por `ad_creation_time`; 45 < 50 = conteo completo), el más viejo ~10 d; 4 tandas de creación (~11-20, ~11-24, ~11-28/30, 12-02/03) y ads de hoy → operador vivo; el 12-01 era 4/46: **cruzó la vara en 4 días**. Misma oferta traducida a RO, GR, IT (≥50 devueltos), AR, FR/NL/US/CA → tester multi-país escalando.
+- **Qué hacer:** modelar tal cual el producto de cuadros de guardia (PDF) para residentes; destino **RO** (ya vende y escala en RO), luego IT/FR/DE; ángulo «ghidul de gardă la 4 dimineața» (hooks: «Domnule doctor, scuze pentru oră…», «30 de ani de gardă»). Ojo: público muy específico (residentes) y contenido clínico: revisar responsabilidad/validación médica antes de modelar.
+- **Ads Library:** RO https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1123168470875944 · GR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GR&view_all_page_id=1123168470875944 · IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1123168470875944
+- **Landing:** embudo verificado el 12-01 por la sesión local (Impultienda); no re-verificado desde la nube (la API no trae URL de landing en este conteo).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (embudo verificado antes en sesión local). Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día EU (2026-12-05):**
+- Master Vault RO (1374129882460552, re-medir de agenda): 8/24 de 7+ por creación (antes 0/36 todo ≤6 d); ads «ghid vizual» de vehículos eléctricos, PLC/SCADA, sonde, structuri, stații electrice, brânză; multi-SKU técnico/oficio; a 2 de la vara, re-medir ~12-09.
+- Study Pages Co. RO (1385043808036718): 0 ads activos en RO (es CA).
+- La Mappa ASMEL 2026 IT: 5/7 de 7+, bajó a 7 activos (antes 7/11); sin ráfaga nueva (último ad 12-02); se enfría.
+- Espacio para Crecer GR+IT: ≥50 devueltos, sin ninguno de 7+ en la ventana devuelta (tope de API, cohorte por país no medible mezclando países; medir GR e IT por separado en la próxima).
 EU 2026-12-04 (tarde): nada que pase la vara; se barrió concorso docenti/scuola, istruttore amministrativo, OSS, La Mappa (IT) y mapă mentală/fișe/hărți (RO).
 
 **Señales del día EU (2026-12-04 tarde):**
