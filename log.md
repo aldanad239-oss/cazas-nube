@@ -67,3 +67,4 @@
 
 ## [2026-12-05] caza-auto | BR A huella → 1 candidato a bandeja (Mapas da Guarda 27/45)
 ## [2026-12-05] caza-auto | ES B perforar seguridad-e-higiene-capacitacion → 0 candidatos a bandeja
+## [2026-12-05] caza-auto | EN C agenda → 0 candidatos a bandeja

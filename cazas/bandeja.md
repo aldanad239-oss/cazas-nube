@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-05 (mañana): nada que pase la vara; se siguieron por page_id Excelbychris, Small Business Bundle, Digital Accademy, Smarter Guides HQ, Maestrías Digitales y Studio Facile (modo C).
+Señales del día EN (2026-12-05 mañana):
+- Smarter Guides HQ (1459644813890377): 0/90, todos ≤1,6 d (N10-009, ventilador CRT/RRT, BS 7671, CRCST, CSCS, CDCES, CDA, drones UK); PTCE 5 ads de ~5,9 d → re-medir ~12-10.
+- Maestrías Digitales: 0/310 (50 visibles ≤1,2 d; «ALL OF MATH IN 120 MAPS», Texas History, Chemistry) → re-medir ~12-08.
+- Digital Accademy (ya tarjeta 12-01): ≥24/92 de 7+ d; tanda nueva de 8 ads de hoy pivota a VA benefits, planificación familiar y «first tax season» (menos examen).
+- Excelbychris ≥50/74 y Small Business Bundle 44/44: sin cambios, sin lotes nuevos desde ~11-24 / ~11-21 (vigilar si se apagan).
+
 ### 🎯 «7 Tabs. One $9 Download» — Small Business Bundle US/GB/NZ · `plantillas-excel-us` · 2026-12-04 tarde · sesión EN
 - **Qué es:** archivo Excel/Google Sheets de contabilidad e inventario para micro-negocios (7 pestañas, 40 categorías, impuesto por línea, P&L de 12 meses, dashboards, reorder points) vendido a ~$9 por descarga única, contra las apps de suscripción.
 - **Por qué es ganador:** cohorte 45 de 7+ días / 45 activos (US, un solo page_id; exacta, la API devolvió <50) · ads de ~14 a ~67 días, 4 lotes de creación (09-28, 10-09, 11-18, 11-21) · tres ángulos escalados (contabilidad, inventario para ferias, dashboards) con decenas de variantes · multi-país: GB 42, NZ 36 · nombre de página = producto, sin cara · longevidad por API, snapshot no verificado desde la nube.

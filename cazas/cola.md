@@ -150,10 +150,10 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
-| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 |
+| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 · 12-05: 0/310 (50 devueltos ≤1,2 d; ALL OF MATH IN 120 MAPS, Texas History, Chemistry); re-medir ~12-08 |
 | The Ascent Club | 102421131594782 | US/GB/NZ | EN: 0/432 el 12-02; planes de práctica deportiva + guías de diagnóstico (mucho hobby/oficio); re-medir ~12-07 |
-| Smarter Guides HQ | 1459644813890377 | US/GB/NZ | EN: 0/55 el 12-02, los más viejos del 11-28; guías «drawn» de examen (RRP, CHHA, CPT, PTCE, dental nurse GB, AAT FAPS); re-medir ~12-06 |
-| Digital Accademy | 304351576094657 | US | EN: 39/45 con `exam` el 12-02 (tarjeta); tanda nueva de 6 ads (SAFE MLO, EA, CFP) |
+| Smarter Guides HQ | 1459644813890377 | US/GB/NZ | EN: 0/55 el 12-02, los más viejos del 11-28; guías «drawn» de examen (RRP, CHHA, CPT, PTCE, dental nurse GB, AAT FAPS); re-medir ~12-06 · 12-05: 0/90 (≤1,6 d; PTCE 5 ads de ~5,9 d); lotes 12-03/04 cumplen 7 d ~12-10 |
+| Digital Accademy | 304351576094657 | US | EN: 39/45 con `exam` el 12-02 (tarjeta); tanda nueva de 6 ads (SAFE MLO, EA, CFP) · 12-05: ≥24/92 de 7+ d, 8 ads de hoy; pivota a VA benefits/familia (tarjeta 12-01 sigue vigente) |
 | Studio Facile | 1272162682644374 | US/GB/NZ | EN: 169 activos, ≥12/50 de 7+ (piso) el 12-02 (tarjeta); temas nuevos: notary exam, EPA 608, VLOOKUP |
 | Resumos Animados | 1454128997777436 | BR | 11/40 el 12-01 (11/39 el 11-30); fábrica de «Mapas de Revisão» por edital, SKUs nuevos Contagem-MG e IFFar (12-01) |
 | Mapas Visuais & ilustrados | 1316538911539485 | BR | 187 activos el 12-01 (sin cambio), ráfaga diaria de lotes |
@@ -167,7 +167,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Clube do Cálculo | 1309225238944939 | BR | 0/≥17 el 12-02, creativo único «⭐ 4,9/5,0», ads de ≤3,5 d; re-medir ~12-08 |
 | Maestro del Temario | 1434001323126723 | ES/CO | ≥22/111 de 7+ el 12-02 (tarjeta); oposiciones ES (Guardia Civil, Justicia, Administrativo) + docente CO; re-medir ~12-09 |
 | Mapa Fiscal | 1387458961125724 | MX | 15/40 de 7+ el 12-03 (misma oferta que Academia Contable: «Más de 100 páginas del DOF… o un mapa»); solo MX; re-medir ~12-10 |
-| Excelbychris | 316333711567922 | US | EN: ≥50/74 de 7+ el 12-02 (tarjeta); «Get 300 Excel Templates (95% OFF)», un solo mensaje, GB/NZ 0, último ad creado 11-24; re-medir ~12-09 |
+| Excelbychris | 316333711567922 | US | EN: ≥50/74 de 7+ el 12-02 (tarjeta); «Get 300 Excel Templates (95% OFF)», un solo mensaje, GB/NZ 0, último ad creado 11-24; re-medir ~12-09 · 12-05: ≥50/74 sin cambio, sin lote nuevo desde 11-24 |
 | Mapas da Guarda | 1281225235079752 | BR | 27/45 de 7+ el 12-05 (tarjeta); un SKU por edital de Guarda Municipal (Santana, Marituba, Campinas); re-medir ~12-12 |
 
 ## Rotación vigente
@@ -191,7 +191,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-05 (mañana, 06:50) | EN | C agenda (sábado) | — | en curso: re-medir operadores EN + agenda | en curso | — |
+| 2026-12-05 (mañana, 06:50) | EN | C agenda (sábado; agenda del hub sin filas EN, se siguen operadores) | — | 6 conteos page_id (Excelbychris, Small Business Bundle, Digital Accademy, Smarter Guides HQ + PTCE/RRP/CHHA, Maestrías Digitales, Studio Facile `notary exam`) | 0 tarjetas nuevas; 4 señales | sin cambio; Smarter Guides y Maestrías re-medir ~12-08/10 |
 | 2026-12-05 (mañana, 06:45) | ES | B perforar (sábado; virgen más viejo libre) | seguridad-e-higiene-capacitacion | charlas de seguridad, capacitación seguridad industrial, prevención riesgos laborales, SG-SST formatos, protección civil, NOM-STPS (ALL), IPERC (ALL), primeros auxilios + 7 conteos page_id | 0 tarjetas (Higiene y Seguridad Lat. 4/13; Red Aplicada 5/12; Estude.Fy NOM-STPS 5/8); 4 señales | superficial |
 | 2026-12-05 (mañana, 06:40) | BR | A huella (sábado) | — | guia prático pdf, material digital, checklist pdf, mapas mentais + 21 conteos page_id (+ALL) | 1 tarjeta (Mapas da Guarda 27/45); 6 señales | 2 nodos nuevos |
 | 2026-12-04 (tarde, 18:50) | EU | B perforar (todos los nodos EU tocados <7 d; se perfora el superficial con re-medir vencida) | mapas-concursos-publicos-it | mappe concettuali concorso docenti, concorso istruttore amministrativo schemi riassunti, La Mappa concorso 2026, concorso scuola riassunti pdf, concorso OSS schemi pdf, mappe concorso scuola (ALL) (IT); concurs mapă mentală pdf, pachet fișe admitere pdf, hărți mentale examen pdf (RO) + 5 conteos page_id | 0 tarjetas (ASMEL 7/11, Concorsi in Mappe 0/10); 3 señales | superficial |
