@@ -101,6 +101,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas mentais por edital de Guarda Municipal (GCM Santana «416 mapas», Campinas, Marituba) — «Mapas da Guarda» BR · `mapas-guardas-municipais-br` · 2026-12-05 · sesión BR
+- **Qué es:** mapas mentales por convocatoria de Guardas Civis/Municipais: «416 mapas do concurso GCM Santana», «Edital da Guarda de Santana em mapas», «Mapas mentais da Guarda de Marituba» y de Campinas (nuevo hoy). Un SKU por ciudad/edital. Precio no visible (BRL); entregable (PDF vs plataforma) sin verificar.
+- **Por qué es ganador:** cohorte 27 de 7+ días / 45 activos, un solo page_id (conteo completo, 45 < 50; `ALL` da los mismos 45) · el más viejo ~38 días y vivo · ≥15 fechas de creación distintas, 5 ads de Campinas creados hoy (operador vivo) · página temática, títulos sin cara ni persona · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «mapas visuales por convocatoria local de policía municipal/guardia» (un SKU por ciudad) y llevarlo a IT (polizia locale, concorsi comunali) y RO (poliția locală), también FR/DE; empezar con 2-3 ciudades. Misma palanca (edital local) que Resumos Animados y Tutoria EAD, pero rama policial/guarda; Prof Fabio Zouain (5/15) y Canjicayt (1/41) corren las mismas convocatorias con otro formato.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1281225235079752)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar entregable, precio y checkout en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-05)**
+- Guia de Engenharia (1474577192408739): «150 Fichas Visuais de Elementos de Obra» (USD), 24 activos, el más viejo ~2,5 d, cohorte 0; rubro obra (cerca de oficios excluidos) → re-medir ~12-10 y mirar solo el avatar estudiante/estagiário.
+- Psicologia (973348565862825): «100 mapas de Psicopatologia por R$ 9,90» (USD), 20 activos, el más viejo ~4,3 d, cohorte 0 → re-medir ~12-10 (misma familia que los «Atlas Visual de Psicología» de ES).
+- Tacógrafo Visual (1483456821524411): «Guia Visual do Tacógrafo» (camioneros), 3 de 7+ / 7 activos, el más viejo ~14 d; no llega a 10.
+- Concurso Certo (1511574918701508): apostilas PCPE R$ 19,90 con «amostras grátis» (WhatsApp), 2 de 7+ / 16; no llega.
+- Sandra Betina (105989792477225): 62 ads «Toque em Saiba Mais» creados hoy, cohorte 0, producto desconocido → re-medir ~12-10.
+- Studio Revestir (guías técnicas de revestimentos R$ 27, 2/13) y Kit do Marceneiro (4/7): rubro obra/taller, excluido → no sigue.
+
 ### 🎯 Fichas visuales de anatomía, exploración física y maniobras para estudiantes de salud — «Ana Julia - Anatomia» BR · `atlas-visual-saude-br` · 2026-12-04 (tarde) · sesión BR
 - **Qué es:** material visual de estudio (fichas/atlas ilustrados, probablemente PDF) por tema clínico: «Não lembra o nome de um músculo?», «Sequência do Exame Físico», «Veja como realizar cada manobra / teste neurológico passo a passo», sistema renal, anestesia odontológica, instrumentais cirúrgicos. Precio no visible (la API no lo trae; moneda de la cuenta USD).
 - **Por qué es ganador:** cohorte 11 de 7+ días / 29 activos, un solo page_id (no es piso: 29 < 50; `ALL` da los mismos 29) · el más viejo ~23 días y vivo · ≥10 fechas de creación distintas y 7 ads creados en los últimos 4 días (operador vivo) · lanza un tema nuevo cada pocos días (instrumentais cirúrgicos 12-04) · avatar estudiante/técnico de salud · longevidad por API, snapshot no verificado desde la nube.
