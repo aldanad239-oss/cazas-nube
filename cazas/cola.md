@@ -191,6 +191,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 (mañana, 06:45) | ES | B perforar (sábado; virgen más viejo libre) | seguridad-e-higiene-capacitacion | en curso | en curso | — |
 | 2026-12-05 (mañana, 06:40) | BR | A huella (sábado) | — | guia prático pdf, material digital, checklist pdf, mapas mentais + 21 conteos page_id (+ALL) | 1 tarjeta (Mapas da Guarda 27/45); 6 señales | 2 nodos nuevos |
 | 2026-12-04 (tarde, 18:50) | EU | B perforar (todos los nodos EU tocados <7 d; se perfora el superficial con re-medir vencida) | mapas-concursos-publicos-it | mappe concettuali concorso docenti, concorso istruttore amministrativo schemi riassunti, La Mappa concorso 2026, concorso scuola riassunti pdf, concorso OSS schemi pdf, mappe concorso scuola (ALL) (IT); concurs mapă mentală pdf, pachet fișe admitere pdf, hărți mentale examen pdf (RO) + 5 conteos page_id | 0 tarjetas (ASMEL 7/11, Concorsi in Mappe 0/10); 3 señales | superficial |
 | 2026-12-04 (tarde, 18:50) | EN | B perforar (todos los nodos EN tocados <7 d; se perfora el superficial con acción pendiente) | plantillas-excel-us | budget spreadsheet template, invoice template excel, inventory tracker spreadsheet, excel templates bundle (GB+NZ), google sheets template small business + 6 conteos page_id | 1 tarjeta (Small Business Bundle 45/45); 3 señales (Savvy Sheets posible zombi, Tidy Sheets, I'm a Planner) | superficial |
