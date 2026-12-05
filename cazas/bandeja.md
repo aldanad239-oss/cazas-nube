@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «7 Tabs. One $9 Download» — Small Business Bundle US/GB/NZ · `plantillas-excel-us` · 2026-12-04 tarde · sesión EN
+- **Qué es:** archivo Excel/Google Sheets de contabilidad e inventario para micro-negocios (7 pestañas, 40 categorías, impuesto por línea, P&L de 12 meses, dashboards, reorder points) vendido a ~$9 por descarga única, contra las apps de suscripción.
+- **Por qué es ganador:** cohorte 45 de 7+ días / 45 activos (US, un solo page_id; exacta, la API devolvió <50) · ads de ~14 a ~67 días, 4 lotes de creación (09-28, 10-09, 11-18, 11-21) · tres ángulos escalados (contabilidad, inventario para ferias, dashboards) con decenas de variantes · multi-país: GB 42, NZ 36 · nombre de página = producto, sin cara · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** llevar el kit «contabilidad + inventario de pequeño negocio» a IT y DE (también FR/RO): hoja con IVA por línea, cuadro de resultados anual y stock con punto de reorden, vendida como compra única frente a software. Mismo molde que Excelbychris (tarjeta 12-02) pero con oferta enfocada, no 300 plantillas.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=653474667854909) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=653474667854909) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=653474667854909)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC (precio $9 solo por los títulos).
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día EN (2026-12-04 tarde):
+- Savvy Sheets Boutique (125202377348490): 26/26 de 7+ días (desde dic-2025, AUD, US 19 · NZ 26), pero último ad creado hace ~74 d → posible zombi; títulos vacíos, producto desconocido.
+- Tidy Sheets (GB): 2 ads (sinking funds, presupuesto de pareja); I'm a Planner (2 ads de hoy, «Pay Once. Budget for Life.»): re-medir ~12-11.
+- Bi Deals (5000+ Excel Templates, PLR/MRR): reventa de derechos, ignorado.
+
 EN 2026-12-03 tarde: nada que pase la vara; se barrió PMP, CPA, NCLEX, SHRM, inmobiliaria, CFA, seguros, TEAS (exámenes profesionales US/GB/NZ).
 Señales del día EN (2026-12-03 tarde):
 - NurseNessa.com (US): 4 de 7+ días / 12 activos, notas de enfermería «10.000+ estudiantes»; no llega a 10.
