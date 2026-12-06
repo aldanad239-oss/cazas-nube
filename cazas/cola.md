@@ -194,7 +194,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-06 (mañana, 06:40) | BR | lint de la cola (domingo) — en curso | — | — | — | — |
+| 2026-12-06 (mañana, 06:40) | BR | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; re-medir vencida: Mente Contábil; ver RAW `2026-12-06-br-lint-cola` | sin cambios |
 | 2026-12-05 (tarde, 18:50) | EU | B perforar (todos los nodos EU tocados <7 d; Digital Books RO = recetarios 🔴; se perfora ventilacion-mecanica-pdf, otros SKU de UCI) | ventilacion-mecanica-pdf | emogasanalisi guida, ECG schemi pdf, terapia intensiva infermieri, pronto soccorso schemi, mappe visive cardiologia (IT/RO), ghid ECG, terapie intensivă, gazometrie (RO, ALL) + 3 conteos page_id | 0 tarjetas (Impulso Digital 12/21 ya tarjeta; resto <10); 3 señales | superficial |
 | 2026-12-05 (tarde, 18:45) | EN | B perforar (nodos EN tocados <7 d; se perfora estudio-visual-pdf, subnichos idiomas/enfermería) | estudio-visual-pdf | language learning cheat sheet pdf (0), grammar visual guide download, nursing study guide printable, estate planning kit family handover, emergency binder + 6 conteos page_id | 1 tarjeta (My Estate Kit US ≥21/≥50); 3 señales | superficial; nodo hijo nuevo |
 | 2026-12-05 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados <7 d; se perfora el superficial más viejo) | kits-contables-pdf-excel | nómina plantilla, contabilidad ejercicios resueltos, declaración autónomos plantilla (ALL), apuntes contabilidad, facturación plantilla excel + 6 conteos page_id | 1 tarjeta (Aprendia MX ≥30/50, fábrica multitema); 5 señales (Ebookify 32/48; Cuentas Claras 0/11) | superficial |

@@ -74,3 +74,5 @@
 ## [2026-12-05] caza-auto | EN B estudio-visual-pdf (tarde) → 1 candidato a bandeja
 
 ## [2026-12-05] caza-auto | EU B perforar ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja
+
+## [2026-12-06] caza-auto | BR lint de la cola → 0 candidatos a bandeja
