@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Family Handover Kit («8-28-6 System») — My Estate Kit US · `estudio-visual-pdf` · 2026-12-05 tarde · sesión EN
+- **Qué es:** kit descargable para organizar documentos, cuentas y pasos de herencia de la familia («Family Handover Kit», sistema 8-28-6 / 5-28-6); precio no verificado.
+- **Por qué es ganador:** cohorte ≥21 de 7+ días / ≥50 activos (US, un solo page_id; la API devolvió 50 de ~62, es un piso) · lotes de creación de 10-24 a 12-05 (6 fechas) con ráfaga nueva hoy · decenas de variantes de 8 ángulos · operador vivo · nombre de página = producto · reserva: copy en 1ª persona de un profesional («my car park», «my solicitor»), posible marca personal.
+- **Qué hacer:** modelar el kit «carpeta de la familia» (qué papeles, cuentas y claves reunir y dónde) como PDF/plantilla; probar en IT/DE/FR como organizador de documentos (no asesoría legal); ángulo «un testamento no basta».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1091977304009213) · GB: 0 ads
+- **Landing:** no verificado desde la nube: verificar en la PC (producto, precio, si hay cara) antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Molde gemelo: The Family Folder (487465484456721), 0-2 de 7+, ver señales.
+
+Señales del día EN (2026-12-05 tarde):
+- The Family Folder (487465484456721): mismo molde «If I go first, would she know…», 62 estimados, cohorte 7+ ≈0–2 (ráfaga ≤10 días) → re-medir ~12-10.
+- Maestrías Digitales: «ALL OF GRAMMAR IN 55 MAPS» 10 ads recientes en US/GB/NZ; sin cambio de cohorte.
+- Idiomas: `language learning cheat sheet pdf` = 0 (ACTIVE); sin descartar, falta ALL y más keywords.
+
 EN 2026-12-05 (mañana): nada que pase la vara; se siguieron por page_id Excelbychris, Small Business Bundle, Digital Accademy, Smarter Guides HQ, Maestrías Digitales y Studio Facile (modo C).
 Señales del día EN (2026-12-05 mañana):
 - Smarter Guides HQ (1459644813890377): 0/90, todos ≤1,6 d (N10-009, ventilador CRT/RRT, BS 7671, CRCST, CSCS, CDCES, CDA, drones UK); PTCE 5 ads de ~5,9 d → re-medir ~12-10.

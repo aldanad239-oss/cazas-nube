@@ -71,3 +71,4 @@
 ## [2026-12-05] caza-auto | EU C agenda → 1 candidato a bandeja (Espacio para Crecer RO 12-18/45)
 ## [2026-12-05] caza-auto | BR B perforar guias-prescricao-medicina-br → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | ES B perforar kits-contables-pdf-excel → 1 candidato a bandeja (Aprendia MX ≥30/50)
+## [2026-12-05] caza-auto | EN B estudio-visual-pdf (tarde) → 1 candidato a bandeja
