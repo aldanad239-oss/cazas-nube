@@ -368,6 +368,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-05 (tarde, B perforar ventilacion-mecanica-pdf): nada que pase la vara; se barrió emogasanalisi, ECG, terapia intensiva infermieri, pronto soccorso schemi, mappe visive cardiologia (IT/RO), ghid ECG, terapie intensivă, gazometrie (RO) + 3 conteos page_id.
+
+**Señales del día EU (2026-12-05 tarde):**
+- Impulso Digital IT (1200804286458567): 12/21 (antes 22/40 el 11-30, ya tarjeta); abrió ramas de caso clínico (BPCO, PaO₂/FiO₂, EtCO₂, asma) y saltó a docentes («BANANA», «Stampi, rileghi e via») → fábrica multitema.
+- Studio Facile IT (1232011766670582): 545 activos, muestra de 50 con inicio ≤2 días → cohorte 0 en la muestra; temas enfermería/área crítica, odontología, fútbol, busta paga; re-medir.
+- Salute & Movimento IT (1027417377117699): 2 ads, «+230 Mappe Visive» de cardiología nuevo de hoy; <10. Bianca «Atlante Visivo delle Urgenze» 1 ad. RO: hueco en UCI/ECG/gasometría (0 con ALL).
+
 ### 🎯 Guardia Sin Dudas (180 cuadros de guardia para médicos residentes) — Espacio para Crecer RO · `guardia-medica-residentes` · 2026-12-05 · sesión EU
 - **Qué es:** guía/cuadros de guardia de adultos para médicos residentes («Guardia Sin Dudas», ~180 cuadros: qué hacer a las 4 a.m. ante ECG, ACV, sepsis, glicemia, etc.); digital; precio por la sesión local 12-01: GR US$29, AR $19.980 (embudo Impultienda, página sin cara).
 - **Por qué es ganador:** RO cohorte **12 / 45** de un solo page_id por `ad_delivery_start_time` (18 / 45 por `ad_creation_time`; 45 < 50 = conteo completo), el más viejo ~10 d; 4 tandas de creación (~11-20, ~11-24, ~11-28/30, 12-02/03) y ads de hoy → operador vivo; el 12-01 era 4/46: **cruzó la vara en 4 días**. Misma oferta traducida a RO, GR, IT (≥50 devueltos), AR, FR/NL/US/CA → tester multi-país escalando.
