@@ -236,6 +236,22 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas «54 fichas + 100 ejercicios resueltos» multitema — Aprende Más con Aprendia MX · `kits-contables-pdf-excel` · 2026-12-05 · sesión ES
+- **Qué es:** packs digitales de «52/54 fichas para explorar X» y «100 ejercicios resueltos de X» (contabilidad, costos, biología molecular, ferrocarril…), en MXN; precio no verificado.
+- **Por qué es ganador:** cohorte ≥30/50 de 7+ días (166 activos estimados, 50 devueltos = piso), ads de 11-24 a 12-04 en ≥3 fechas, operador vivo; sin marca personal. Ojo: es fábrica multitema, en contabilidad/costos solo 3/8 el 12-01; mismo molde que Aprende con Guias Profesionales (1791 activos, todos de hoy).
+- **Qué hacer:** modelar el molde por un tema profesional concreto (contabilidad/costos para estudiantes y contadores), no multitema · destino sugerido IT/DE/FR/RO (MX es fuente) · ángulo «N fichas + ejercicios resueltos».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1390929764102651
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 · Decisión: —
+
+Señales del día ES (2026-12-05 tarde):
+- Ebookify (530640753468877): 32/48 de 7+ días (antes 28/38); su tarjeta del 11-30 sigue pendiente de decisión, no va nueva.
+- Cuentas Claras (1471543899379249) ES/USD: «7 cuadernos + 5 regalos · Edición 2027» (IVA/modelo 303, autónomo); 0/11 (todos ≤2 días); re-medir ~12-12.
+- Vip Resources (1449293498258080) PE: «Manual práctico del contador», «Guía práctica de sucesiones», «a S/3»; 1/6 de 7+; no llega.
+- Aprende con Guias Profesionales (1380966491766673): 50 de 50 devueltos creados hoy (1791 activos), cohorte 0: churn extremo; no es ganador.
+- Contabilidad Fácil Colombia (1485870234602161): 5 ads «Descárgalo aquí / Chatea con nosotros» (WA), 2-3 de 7+; no llega.
+
+
 ES 2026-12-05 (mañana): nada que pase la vara; se barrió charlas de seguridad, capacitación seguridad industrial, prevención de riesgos laborales, SG-SST formatos, protección civil, NOM-STPS formatos, matriz IPERC, primeros auxilios (seguridad e higiene, bloque hispano).
 
 Señales del día ES (2026-12-05 mañana):
