@@ -108,6 +108,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-05 tarde: nada que pase la vara; se barrió prescripciones/plantón, residencia médica, farmacología, laboratorio y urgencias (7 kw).
+
+**Señales del día BR (2026-12-05 tarde)**
+- Farmácia Mapeada (105693778467803): pasa la vara de lejos (≥31/50 de 7+, 165 activos, el más viejo ~136 d, «Guia Prático da Dispensação de Controlados 2ª edição 2026», «Portaria 344 esquematizada», mapas EBSERH), pero su molde está en `descartados.md` (FR 🔴, Sin Filtros) → no tarjeta; el dueño decide si reabre el molde para IT/RO/DE (la 344 es normativa solo brasileña). Clon: Exames na Prática 0/6 (≤2 d, «150 remédios que mais saem», mapas).
+- Lucas Bacca Enfermeiro (296098396917443): ≥30/50 de 7+ (132 activos, piso), «Descomplicando medicamentos e diluições», «Acesso Venoso Descomplicado», «Anotação e Evolução Descomplicada» + «Matrículas abertas»; página = persona/curso → marca personal, no tarjeta; verificar en la PC si pesa la cara.
+- Isabelly Martins (904757272722592): guías de prescripción para medicina, 0/10 (el más viejo ~5,5 d) → re-medir ~12-09; página = nombre de persona.
+- Med Ilustrada (1498821439971400, «Resumos Ilustrados» 12x R$ 6,93) 0/7 y Flavia tipo 1 (304623469403651, «Resumos para Residência Médica») 0/10, todos ≤2,5 d → re-medir ~12-12.
+- Isabela Fontana (1064362960097158): «+250 Materiais de Análises Clínicas» 5/5 de ~15 d pero solo 5 ads; Sofia Bellini 1/16; Larissa Rangel 1/2: no llegan.
+
 ### 🎯 Mapas mentais por edital de Guarda Municipal (GCM Santana «416 mapas», Campinas, Marituba) — «Mapas da Guarda» BR · `mapas-guardas-municipais-br` · 2026-12-05 · sesión BR
 - **Qué es:** mapas mentales por convocatoria de Guardas Civis/Municipais: «416 mapas do concurso GCM Santana», «Edital da Guarda de Santana em mapas», «Mapas mentais da Guarda de Marituba» y de Campinas (nuevo hoy). Un SKU por ciudad/edital. Precio no visible (BRL); entregable (PDF vs plataforma) sin verificar.
 - **Por qué es ganador:** cohorte 27 de 7+ días / 45 activos, un solo page_id (conteo completo, 45 < 50; `ALL` da los mismos 45) · el más viejo ~38 días y vivo · ≥15 fechas de creación distintas, 5 ads de Campinas creados hoy (operador vivo) · página temática, títulos sin cara ni persona · longevidad por API, snapshot no verificado desde la nube.

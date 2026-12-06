@@ -69,3 +69,4 @@
 ## [2026-12-05] caza-auto | ES B perforar seguridad-e-higiene-capacitacion → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | EN C agenda → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | EU C agenda → 1 candidato a bandeja (Espacio para Crecer RO 12-18/45)
+## [2026-12-05] caza-auto | BR B perforar guias-prescricao-medicina-br → 0 candidatos a bandeja
