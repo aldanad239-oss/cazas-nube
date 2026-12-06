@@ -191,6 +191,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 (tarde, 18:40) | BR | B perforar (todos los nodos BR tocados <7 d; se perfora el virgen más viejo) | guias-prescricao-medicina-br | en curso | en curso | en curso |
 | 2026-12-05 (mañana, 06:55) | EU | C agenda (sábado; agenda vencida Espacio para Crecer + semana Study Pages/Master Vault + operadores EU) | — | 5 conteos page_id (Espacio RO, Espacio GR+IT, Master Vault/Study Pages RO, ASMEL IT) | 1 tarjeta (Espacio para Crecer RO 12-18/45, antes 4/46); 4 señales (Master Vault 8/24, ASMEL 5/7) | sin cambio; Master Vault re-medir ~12-09; pendientes Digital Books, Martina Rossi, Clear Steps |
 | 2026-12-05 (mañana, 06:50) | EN | C agenda (sábado; agenda del hub sin filas EN, se siguen operadores) | — | 6 conteos page_id (Excelbychris, Small Business Bundle, Digital Accademy, Smarter Guides HQ + PTCE/RRP/CHHA, Maestrías Digitales, Studio Facile `notary exam`) | 0 tarjetas nuevas; 4 señales | sin cambio; Smarter Guides y Maestrías re-medir ~12-08/10 |
 | 2026-12-05 (mañana, 06:45) | ES | B perforar (sábado; virgen más viejo libre) | seguridad-e-higiene-capacitacion | charlas de seguridad, capacitación seguridad industrial, prevención riesgos laborales, SG-SST formatos, protección civil, NOM-STPS (ALL), IPERC (ALL), primeros auxilios + 7 conteos page_id | 0 tarjetas (Higiene y Seguridad Lat. 4/13; Red Aplicada 5/12; Estude.Fy NOM-STPS 5/8); 4 señales | superficial |
