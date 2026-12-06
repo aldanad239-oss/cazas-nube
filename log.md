@@ -76,3 +76,5 @@
 ## [2026-12-05] caza-auto | EU B perforar ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-06] caza-auto | BR lint de la cola → 0 candidatos a bandeja
+
+## [2026-12-06] caza-auto | ES lint de la cola → 0 candidatos a bandeja
