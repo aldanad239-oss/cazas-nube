@@ -197,6 +197,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 (mañana, 06:50) | EN | A huella (jueves) | — | en curso | en curso | en curso |
 | 2026-12-10 (mañana, 06:45) | ES | C operadores (jueves; Maestro del Temario, Mapa Fiscal + re-medir vencidas ~12-09/12-11) | — | 9 conteos page_id (Maestro del Temario, Mapa Fiscal, Academia Contable, Bibliotecadegestion, Derecho en Mapas, Mapas del Derecho, Red Aplicada, Cuentas Claras, ECC Digital) + atlas psicofarmacología, atlas visual psicología, kit original LaOfi | 0 tarjetas nuevas (todo lo que pasa la vara ya tiene tarjeta); 5 señales (SKU Causa Raíz en Mapa Fiscal/Academia Contable; clones de «210 fichas psicopatología» en ES) | sin cambio de estado; ver RAW `2026-12-10-es-operadores` |
 | 2026-12-10 (mañana, 06:40) | BR | B perforar (jueves; todos los nodos BR tocados <7 d; se perfora el virgen más viejo no excluido; guias-visuais-obra-engenharia-br se salta por oficios-de-obra) | mapas-psicopatologia-br | mapas psicopatologia, psicologia resumos ilustrados, neuropsicologia fichas, psicofarmacologia mapas + 14 conteos page_id (+ALL) | 1 tarjeta (Joneson Paz Psicologia 40/40); 5 señales | superficial |
 | 2026-12-06 (mañana, 06:45) | ES | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; sin re-mediciones vencidas (próximas ~12-08 a 12-12); ver RAW `2026-12-06-es-lint-cola` | sin cambios |
