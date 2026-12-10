@@ -122,6 +122,21 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Domine Psicopatologia» — fichas/mapas de psicopatologia — «Joneson Paz Psicologia» BR · `mapas-psicopatologia-br` · 2026-12-10 · sesión BR
+- **Qué es:** material de estudio de psicopatología para estudiantes de psicología (por el título: «Domine Psicopatologia ⭐ 4,9/5,0»); formato probable PDF de mapas/fichas, no confirmado. Precio no visible (BRL; la API no lo trae). La misma familia vende «64 mapas DSM-5-TR × CID-11 R$ 27,90» (Psicopatologia Visual) y «210 fichas visuais» (Mapa Psi).
+- **Por qué es ganador:** cohorte 40 de 7+ días / 40 activos, un solo page_id (conteo completo, 40 < 50; `ALL` da los mismos 40) · el más viejo ~16 días y vivo · 3 fechas de creación distintas (11-24, 11-30, 12-03), todo ≤30 d · ojo: ~34 ads son del mismo día y mismo creativo, y no hay ad nuevo desde 12-03 · tres clones nuevos (Psicopatologia Visual, Mapa Psi, Neurosoma) entraron esta semana con cohorte 0 → nicho caliente · avatar estudiante.
+- **Qué hacer:** modelar «mapas/fichas visuales de psicopatología (DSM-5-TR × CID-11) para estudiantes de psicología» a precio de impulso y llevarlo a IT (psicopatologia / esami di psicologia) y RO, también FR/DE; ojo: el nombre de página es una persona (los ads no muestran cara ni primera persona por API): verificar en la PC que no sea marca personal.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1076193125583247)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar entregable (PDF vs curso), precio y checkout en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-10)**
+- Psicopatologia Visual (1434799856390787): «64 mapas mentais DSM-5-TR × CID-11» R$ 27,90 (de R$ 237), 10 ads, el más viejo ~2 d, cohorte 0 → re-medir ~12-14 (clon directo de la tarjeta).
+- Neurosoma Official (1192168000645352): «Freud em 85 mapas ilustrados», 32 ads todos de ≤1 d, cohorte 0 → re-medir ~12-17.
+- Mapa Psi (1489720017555164): «210 fichas visuais de psicopatologia», 7 ads ≤2 d; Mapas de Psico (1523649780835969) 6 ads ≤1,5 d (USD): cohorte 0.
+- Neuroteca (1198575930001117): «144 Fichas separadas por Domínio Cognitivo» (neuropsicología para clínicos), 7 de 7+ / 16 activos (el más viejo ~72 d): a 3 de la vara → re-medir ~12-17.
+- Psicologia (973348565862825, el origen del nodo): bajó de 20 a 6 ads, 0 de 7+; Psicopordentro 6/15 multitema (psicofármacos + laboral 5x2), Notion Estudos 0/9 (plantilla Notion, ≤5,9 d): no llegan.
+
 BR 2026-12-05 tarde: nada que pase la vara; se barrió prescripciones/plantón, residencia médica, farmacología, laboratorio y urgencias (7 kw).
 
 **Señales del día BR (2026-12-05 tarde)**
