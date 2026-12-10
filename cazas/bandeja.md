@@ -399,6 +399,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-10 (mañana, A huella): nada que pase la vara; se barrió accesso immediato pdf, modelli editabili, checklist stampabile (IT); acces imediat pdf, șabloane editabile, ghid complet descarcă (RO) + 9 conteos page_id.
+
+**Señales del día EU (2026-12-10 mañana):**
+- Giulia Ferri IT (1424687570730566): cohorte 23/43 (antes 0/30 el 12-01), pero «+100 Schede» es el molde OT/Airbnb ya en lista negra → no tarjeta.
+- Atril Estudio RO (1282575998279080): ≥27/46 de 7+ días, mismo creativo en IT/FR/DE/ES/PT; los ads son solo «⭐ 4,9/5» sin oferta ni URL → producto no identificable por API; «atril» sugiere música (excluido): verificar en la PC antes de decidir.
+- Fábricas RO en ráfaga (cohorte 0): Edulabs Resources 0/50 (manuales por profesión + biología, 99 lei), Mia Anderson 0/12 (Manual Clinic psihiatrie/pediatrie, 99 lei), Ready Systems 0/20 (atlas informática, ≤3 d), Avocat în Acțiune 0/5; re-medir ~12-17.
+
 EU 2026-12-05 (tarde, B perforar ventilacion-mecanica-pdf): nada que pase la vara; se barrió emogasanalisi, ECG, terapia intensiva infermieri, pronto soccorso schemi, mappe visive cardiologia (IT/RO), ghid ECG, terapie intensivă, gazometrie (RO) + 3 conteos page_id.
 
 **Señales del día EU (2026-12-05 tarde):**
