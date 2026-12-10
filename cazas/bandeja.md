@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-10 (mañana): nada que pase la vara; se barrió flashcards printable, SOP templates, lesson plan templates, checklist bundle download, template pack download, cheat sheets bundle, tracker spreadsheet y 10 conteos por page_id (modo A).
+Señales del día EN (2026-12-10 mañana):
+- Red «instructor curriculum» (misma plantilla de título «<oficio> Instructor Lesson Plans / 24 Ready-to-Teach Sessions»): Charles Whitmore (1367971366405651) driving instructor 5/14 de 7+ (144 est. multi-SKU), Jonathan Velasco (1368651806334052) 0/95, Olivia Parker (1517867751399044) 0/229, Jennifer Mitchell PhD 0/88; ráfagas de 2-10 d, mezcla con oficios/religión/música (excluidos) → re-medir ~12-14.
+- Skillsbeyondschool.com (370943336753200): 0/25 (≤5,8 d), libros de GCSE Science y life skills para niños (padres) → no escala.
+- PractikLab (1436629926197844) 60 mapas de Chemistry $35: 0/4; Pillustrated «top 200 drugs» 0/2 (≈3,6 d); Rig & Road Supply (camioneros) 0/6 (≈6,7 d) → re-medir ~12-11.
+- Shari-Ann Rosenberg: ~30 ads con plantilla `{{product.name}}` vacía; ignorado.
+
 ### 🎯 Family Handover Kit («8-28-6 System») — My Estate Kit US · `estudio-visual-pdf` · 2026-12-05 tarde · sesión EN
 - **Qué es:** kit descargable para organizar documentos, cuentas y pasos de herencia de la familia («Family Handover Kit», sistema 8-28-6 / 5-28-6); precio no verificado.
 - **Por qué es ganador:** cohorte ≥21 de 7+ días / ≥50 activos (US, un solo page_id; la API devolvió 50 de ~62, es un piso) · lotes de creación de 10-24 a 12-05 (6 fechas) con ráfaga nueva hoy · decenas de variantes de 8 ángulos · operador vivo · nombre de página = producto · reserva: copy en 1ª persona de un profesional («my car park», «my solicitor»), posible marca personal.
