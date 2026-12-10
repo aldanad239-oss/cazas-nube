@@ -265,6 +265,15 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-10 (mañana): nada que pase la vara nuevo; se siguió a los operadores de las tarjetas pendientes (Maestro del Temario, Mapa Fiscal, Academia Contable, Bibliotecadegestion, Derecho en Mapas, Mapas del Derecho) y las re-mediciones vencidas (ECC Digital, Cuentas Claras, Red Aplicada, atlas de psicología/psicofarmacología).
+
+Señales del día ES (2026-12-10 mañana):
+- Mapa Fiscal (1387458961125724) MX ≥16/50 de 7+ (15/40 el 12-03) y Academia Contable (1118542624667712) MX ≥16/50: misma oferta de la tarjeta 12-01 (Academia Contable); no va como nueva. Los dos lanzaron un SKU nuevo, «Guía de Causa Raíz: 5 Porqués, Ishikawa y 8D» (calidad industrial), cohorte 0 (≤5 d); re-medir ~12-15.
+- Derecho en Mapas CO 18/28 (12/39 el 12-01) y Mapas del Derecho CO 18/21 (17/40): suben; tarjeta 12-01 vigente. Maestro del Temario ES 17/26 (tarjeta 12-02 vigente). Bibliotecadegestion AR 16/42 (tarjeta 12-01 vigente), ángulo nuevo «Llegá al parcial».
+- Clones del molde «210 fichas visuales de psicopatología» (tarjeta BR Joneson Paz 12-10) ya en ES: PsychAtlas (1528155877040015) 3 ads de ~2 d y Psyacademy (944317715424068) 4 ads de ~1 d, cohorte 0; señal de ventana cerrándose.
+- Atlas Visual de Psicofarmacología (1380801565124948) 10 ads de ~2 d, cohorte 0; Dra Elena Neuro «ATLAS VISUAL + 9 BONOS» ~24 ads de 2-3 d, persona «Dra.» y cohorte 0; re-medir ~12-14.
+- ECC Digital Solutions (988699721002950) 0/33 (todos de 12-04, cumplen 7 d ~12-11); Cuentas Claras (1471543899379249) 0/15; re-medir ~12-12/13. Red Aplicada 5/11 sin llegar.
+
 ### 🎯 Fichas «54 fichas + 100 ejercicios resueltos» multitema — Aprende Más con Aprendia MX · `kits-contables-pdf-excel` · 2026-12-05 · sesión ES
 - **Qué es:** packs digitales de «52/54 fichas para explorar X» y «100 ejercicios resueltos de X» (contabilidad, costos, biología molecular, ferrocarril…), en MXN; precio no verificado.
 - **Por qué es ganador:** cohorte ≥30/50 de 7+ días (166 activos estimados, 50 devueltos = piso), ads de 11-24 a 12-04 en ≥3 fechas, operador vivo; sin marca personal. Ojo: es fábrica multitema, en contabilidad/costos solo 3/8 el 12-01; mismo molde que Aprende con Guias Profesionales (1791 activos, todos de hoy).

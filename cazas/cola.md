@@ -145,6 +145,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `guia prático pdf` / `material digital` / `mapas mentais` (BR, 12-05) | hoy traen IA («Claude para advogados»), religión, oficinas de natureza para niños, obra/revestimientos, red de páginas spam con dominios `.com` de título y Sandra Betina (62 ads de hoy) | `checklist pdf` y `mapas mentais` + `page_ids` por página; leer nombres, no medir |
 | `prescrições medicina` / `farmacologia mapas mentais` / `residência médica resumos` (BR, 12-05) | médicos con nombre propio, clínicas, SaaS (WeMeds, Memed), cursos de residencia, joyería/ropa («Última unidade»); `ECG guia rápido pdf` da 0 con ACTIVE | `page_ids` por página; leer nombres, no medir; `guia` + `page_ids` para ver los ads viejos de Farmácia Mapeada |
 | `mapas psicopatologia` / `psicologia resumos ilustrados` (BR, 12-10) | arrastra concursos de psicólogo (Arlindo Beloni, Br Concursos), Notion y servicios | `page_ids` por página; `psicofarmacologia mapas` y `neuropsicologia fichas` ven la red de fichas; leer nombres, no medir |
+| `atlas psicofarmacología` / `atlas visual psicología` (ES, 12-10) | clones de «210 fichas de psicopatología» (PsychAtlas, Psyacademy PT), personas «Dra.» y ráfagas de ≤3 d | `page_ids` por página; leer nombres, no medir |
 
 ## Operadores a seguir (modo C)
 
@@ -168,8 +169,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Martina Rossi | 782531528270117 | IT | 17/17 «200 Mappe Concettuali di Infermieristica» el 12-01 (tarjeta); 121 ads, multi-SKU |
 | Vórtice Concursos | 1143429918843214 | BR | 4/14 de 7+ el 12-02; «Resumos <concurso> 2026 · Engenharia» R$ 147 por edital; re-medir ~12-09 |
 | Clube do Cálculo | 1309225238944939 | BR | 0/≥17 el 12-02, creativo único «⭐ 4,9/5,0», ads de ≤3,5 d; re-medir ~12-08 |
-| Maestro del Temario | 1434001323126723 | ES/CO | ≥22/111 de 7+ el 12-02 (tarjeta); oposiciones ES (Guardia Civil, Justicia, Administrativo) + docente CO; re-medir ~12-09 |
-| Mapa Fiscal | 1387458961125724 | MX | 15/40 de 7+ el 12-03 (misma oferta que Academia Contable: «Más de 100 páginas del DOF… o un mapa»); solo MX; re-medir ~12-10 |
+| Maestro del Temario | 1434001323126723 | ES/CO | ≥22/111 de 7+ el 12-02 (tarjeta); oposiciones ES (Guardia Civil, Justicia, Administrativo) + docente CO; 12-10: ES 17/26 de 7+, sigue vivo (ads de hoy); re-medir ~12-24 |
+| Mapa Fiscal | 1387458961125724 | MX | 15/40 de 7+ el 12-03 (misma oferta que Academia Contable: «Más de 100 páginas del DOF… o un mapa»); solo MX; 12-10: ≥16/50 (75 est.), SKU nuevo «Guía de Causa Raíz» (5 Porqués/Ishikawa/8D) cohorte 0, también en Academia Contable; re-medir ~12-15 |
 | Excelbychris | 316333711567922 | US | EN: ≥50/74 de 7+ el 12-02 (tarjeta); «Get 300 Excel Templates (95% OFF)», un solo mensaje, GB/NZ 0, último ad creado 11-24; re-medir ~12-09 · 12-05: ≥50/74 sin cambio, sin lote nuevo desde 11-24 |
 | Mapas da Guarda | 1281225235079752 | BR | 27/45 de 7+ el 12-05 (tarjeta); un SKU por edital de Guarda Municipal (Santana, Marituba, Campinas); re-medir ~12-12 |
 | Farmácia Mapeada | 105693778467803 | BR | ≥31/50 de 7+ el 12-05 (165 activos, el más viejo ~136 d); «Guia Prático da Dispensação de Controlados 2ª ed. 2026», Portaria 344, mapas EBSERH; molde en descartados (FR 🔴): solo vigilar, sin tarjeta; re-medir ~12-19 |
@@ -196,7 +197,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-10 (mañana, 06:45) | ES | C operadores (jueves; Maestro del Temario, Mapa Fiscal + re-medir vencidas ~12-09/12-11) en curso | — | — | en curso | — |
+| 2026-12-10 (mañana, 06:45) | ES | C operadores (jueves; Maestro del Temario, Mapa Fiscal + re-medir vencidas ~12-09/12-11) | — | 9 conteos page_id (Maestro del Temario, Mapa Fiscal, Academia Contable, Bibliotecadegestion, Derecho en Mapas, Mapas del Derecho, Red Aplicada, Cuentas Claras, ECC Digital) + atlas psicofarmacología, atlas visual psicología, kit original LaOfi | 0 tarjetas nuevas (todo lo que pasa la vara ya tiene tarjeta); 5 señales (SKU Causa Raíz en Mapa Fiscal/Academia Contable; clones de «210 fichas psicopatología» en ES) | sin cambio de estado; ver RAW `2026-12-10-es-operadores` |
 | 2026-12-10 (mañana, 06:40) | BR | B perforar (jueves; todos los nodos BR tocados <7 d; se perfora el virgen más viejo no excluido; guias-visuais-obra-engenharia-br se salta por oficios-de-obra) | mapas-psicopatologia-br | mapas psicopatologia, psicologia resumos ilustrados, neuropsicologia fichas, psicofarmacologia mapas + 14 conteos page_id (+ALL) | 1 tarjeta (Joneson Paz Psicologia 40/40); 5 señales | superficial |
 | 2026-12-06 (mañana, 06:45) | ES | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; sin re-mediciones vencidas (próximas ~12-08 a 12-12); ver RAW `2026-12-06-es-lint-cola` | sin cambios |
 | 2026-12-06 (mañana, 06:40) | BR | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; re-medir vencida: Mente Contábil; ver RAW `2026-12-06-br-lint-cola` | sin cambios |
