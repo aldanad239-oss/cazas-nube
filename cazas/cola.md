@@ -194,6 +194,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 (mañana, 06:40) | BR | B perforar (jueves; todos los nodos BR tocados <7 d; se perfora el virgen más viejo no excluido) | mapas-psicopatologia-br | en curso | en curso | en curso |
 | 2026-12-06 (mañana, 06:45) | ES | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; sin re-mediciones vencidas (próximas ~12-08 a 12-12); ver RAW `2026-12-06-es-lint-cola` | sin cambios |
 | 2026-12-06 (mañana, 06:40) | BR | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos >30 d, 0 🟡; re-medir vencida: Mente Contábil; ver RAW `2026-12-06-br-lint-cola` | sin cambios |
 | 2026-12-05 (tarde, 18:50) | EU | B perforar (todos los nodos EU tocados <7 d; Digital Books RO = recetarios 🔴; se perfora ventilacion-mecanica-pdf, otros SKU de UCI) | ventilacion-mecanica-pdf | emogasanalisi guida, ECG schemi pdf, terapia intensiva infermieri, pronto soccorso schemi, mappe visive cardiologia (IT/RO), ghid ECG, terapie intensivă, gazometrie (RO, ALL) + 3 conteos page_id | 0 tarjetas (Impulso Digital 12/21 ya tarjeta; resto <10); 3 señales | superficial |
