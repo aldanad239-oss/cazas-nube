@@ -84,3 +84,4 @@
 ## [2026-12-10] caza-auto | EU A huella → 0 candidatos a bandeja
 ## [2026-12-10] caza-auto | BR B perforar reforma-tributaria-2027-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-10] caza-auto | ES B perforar fichas-visuales-guias-profesionales (tarde) → 0 candidatos a bandeja
+## [2026-12-10] caza-auto | EN B perforar guias-examen-ilustradas (tarde) → 1 candidato a bandeja

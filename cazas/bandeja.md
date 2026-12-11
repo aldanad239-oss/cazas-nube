@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías de examen «drawn» (molde Digital Accademy) — Smarter Guides HQ + Study Pages Co. US · `guias-examen-ilustradas` · 2026-12-10 tarde · sesión EN
+- **Qué es:** guías de estudio dibujadas/ilustradas por examen de licencia o certificación (PTCE, CBLE, CPT flebotomía, CRCST, N10-009, RRT/ventilador, AAT FAPS; en Study Pages: NAPLEX, CFP, MBE/bar, ASWB, Series 65, CPC, MFT, CISSP), «N páginas dibujadas» / «see the pages first»; en CA Study Pages vendía PDF de 102 p. a ancla $59 (señal 12-01). Precio US no visible por API.
+- **Por qué es ganador:** Smarter Guides HQ (1459644813890377) US cohorte **≥29 de 7+ días / 99 activos** (sin contar grúas/oficios; lotes de 5 ads por examen creados 11-28, 11-28/29, 12-03; 12 días el más viejo; 4+ fechas distintas, 50 ads nuevos hoy) · GB 10/20 (AAT FAPS, CCN1 gas) · Study Pages Co. (1385043808036718) US cohorte **≥12 de 7+ / 80 activos con `exam`** (piso: la API devuelve 50 de 80; ads de 12-06 a hoy + CFP/CPC/Series 65/MBE de 7-15 d) · dos fábricas independientes con el mismo molde que Digital Accademy y Studio Facile → molde probado · no es marca personal · reserva: Smarter Guides mezcla oficios (grúa, electrodomésticos, gas; excluidos, no se modelan).
+- **Qué hacer:** modelar la plantilla «examen dibujado» (60 p., «see the pages first») y llevarla a IT y DE (también FR/RO): 2-3 exámenes locales de profesión regulada (sanidad, contabilidad, aduana/logística) + bundle; ángulo «drawn / en escenas»; verificar landing, precio y entregable en la PC antes de decidir. Fenix Library hace lo mismo en IT/US (ver señales).
+- **Ads Library:** [Smarter Guides US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1459644813890377) · [Smarter Guides GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1459644813890377) · [Study Pages US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1385043808036718)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día EN (2026-12-10 tarde):
+- Fenix Library (1455853117614278) US: ~1470 ads estimados, 50 devueltos todos de 12-08 a hoy → cohorte 0 (ráfaga ≤2,5 d; CFP, MBE, Captain's License, Ham Extra, rater, backflow, boiler); mismo molde, ya señal IT 12-05 → re-medir ~12-15.
+- Study Pages Co. (1385043808036718): otros temas (Fire Inspector/investigator, CGRC, NextGen bar) de ≤5 d; en CA 7/27 (señal 12-01).
+- Atril Estudio (1282575998279080) y «Digital Guides» (BS 7671, GB, 8 ads de ~10 d): <10 y electricidad (oficio) → ignorados.
+
 EN 2026-12-10 (mañana): nada que pase la vara; se barrió flashcards printable, SOP templates, lesson plan templates, checklist bundle download, template pack download, cheat sheets bundle, tracker spreadsheet y 10 conteos por page_id (modo A).
 Señales del día EN (2026-12-10 mañana):
 - Red «instructor curriculum» (misma plantilla de título «<oficio> Instructor Lesson Plans / 24 Ready-to-Teach Sessions»): Charles Whitmore (1367971366405651) driving instructor 5/14 de 7+ (144 est. multi-SKU), Jonathan Velasco (1368651806334052) 0/95, Olivia Parker (1517867751399044) 0/229, Jennifer Mitchell PhD 0/88; ráfagas de 2-10 d, mezcla con oficios/religión/música (excluidos) → re-medir ~12-14.
