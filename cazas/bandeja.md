@@ -277,6 +277,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-10 (tarde): nada que pase la vara; se barrió fichas enfermería, fichas visuales farmacología, fichas ejercicios resueltos, fichas ingeniería, farmacología ilustrada (bloque hispano, nodo fichas-visuales-guias-profesionales).
+
+Señales del día ES (2026-12-10 tarde):
+- Adriano Diniz (610570372148734) ≈11/18 de 7+ (ES 17, MX 18), ads de 11-20 a 12-09, título «QUIERO 👉» en BRL: no se ve el producto por API y el nombre de página es de persona; no va como tarjeta. Verificar en la PC qué vende; re-medir ~12-13.
+- Education Center (1513019235218054) «Anestesia en Orden» (plan de estudio 15 min/día, USD): 0/43, el más viejo 6,3 d (9 ads clon de 12-04 cumplen 7 d el 12-11, ≈8 de 7+, no llega a 10); re-medir ~12-13.
+- Red Aprendia «54 FICHAS / 100 EJERCICIOS RESUELTOS» (MXN): 9+ fanpages hermanas (Aprende Profesional, Aprende Hoy, Aprendia Guías profesionales, Aprende Ya, Aprende Fácil con Guías…) con ads de ≤4 d, cohorte 0 en todas; multitema (hidráulica, acero, cimentaciones, MEP, ISR/IVA, JavaScript); churn sin ganador medible.
+- Digi Aprende (PE, «+ de 500 fármacos», ≥10 ads de hoy), Educación Online (GT, «Farmacología Ilustrada», ≥12 ads ≤3 d), Atlas Clínico (0/7) y Educa Digital Perú: ráfagas de farmacología sin cohorte; re-medir ~12-14.
+
 ES 2026-12-10 (mañana): nada que pase la vara nuevo; se siguió a los operadores de las tarjetas pendientes (Maestro del Temario, Mapa Fiscal, Academia Contable, Bibliotecadegestion, Derecho en Mapas, Mapas del Derecho) y las re-mediciones vencidas (ECC Digital, Cuentas Claras, Red Aplicada, atlas de psicología/psicofarmacología).
 
 Señales del día ES (2026-12-10 mañana):
