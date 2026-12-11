@@ -151,6 +151,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Clube do Cálculo» — cálculo para ingeniería, material de estudio — «Clube do Cálculo» BR · `ingenieria-calculo-br` · 2026-12-11 · sesión BR
+- **Qué es:** material de cálculo para estudiantes de ingeniería (por el nombre de página); formato (PDF, planilha, curso grabado) y precio **desconocidos**: un solo creativo «⭐⭐⭐⭐⭐ (4,9/5,0)» sin copy ni título de producto por API.
+- **Por qué es ganador:** cohorte 12 de 7+ días / 13 activos, un solo page_id (conteo completo, 13 < 50) · el más viejo ~33 d y vivo · 12 fechas de creación distintas (11-08 → 12-07), último ad de hace ~4 d (operador vivo) · avatar estudiante/profesional. Ojo: la lectura del 12-02 decía «0/≥17, ≤3,5 d» y no cuadra con estas fechas (antes 4/8 con el más viejo ~23 d el 11-30): lo que vale es el conteo de hoy.
+- **Qué hacer:** NO modelar todavía: verificar en la PC qué vende (entregable, precio, checkout) y si es marca personal o «clube» con membresía/back-end; si es PDF/planilla de cálculo y fórmulas para ingeniería, llevarlo a IT (analisi matematica / ingegneria) y DE; RO y FR según el entregable.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1309225238944939)
+- **Landing:** no disponible (la API no trae URL ni copy); embudo no verificado desde la nube: verificar entregable, precio y tipo de embudo en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (producto sin identificar) · Decisión: —
+
+**Señales del día BR (2026-12-11)**
+- Atlas Medicina (1069260019608321): 7 de 7+ / 10 activos (el más viejo ~28 d), tanda nueva de 3 ads el 12-10 «Atlas Visual de Ultrassonografia +157 Fichas»; a 3 de la vara → re-medir ~12-15.
+- Atlas da Radiografia (1533337169854239): 8 de 7+ / 20 activos (el más viejo ~7,6 d, «Domine a Radiografia»), cohorte creciendo → a 2 de la vara, re-medir ~12-13 (misma red «Atlas»).
+- Resumos Animados (1454128997777436): 18 de 7+ / 41 activos, SKUs nuevos CETESB (148 mapas, 11 ads de hoy) y Câmara de São Francisco do Sul; ya tiene tarjeta, sigue vivo.
+- Mapas Visuais & ilustrados (1316538911539485): ≥47 de 7+ / 50 devueltos (143 activos, piso), SKU nuevo «100 Mapas Mentais de Java» (12-10); ya tiene tarjeta.
+- Tutoria EAD (113895654244531): 71 activos, los 50 devueltos son de ≤1,5 d (lotes nuevos Tacuru-MS, Jandira-SP, Saquarema-RJ…): la cohorte de 7+ queda fuera de la ventana de 50, no medible; ya tiene tarjeta.
+- Vórtice Concursos (1143429918843214): 5 de 7+ / 14 (resumos Engenharia por edital, SP Águas/Contagem/Câmara), sin cambio relevante; Felipe Resumão (759042973953984): 1164 ads, ráfaga de ≤1,5 d (Extrema/MG, Itu/SP), cohorte 0 en los 50 devueltos.
+
 BR 2026-12-10 (tarde): nada que pase la vara; se barrió `reforma tributária mapas`, `reforma tributária ebook` y 8 conteos por page_id.
 - Nvs Concursos (1325892640612976): 164 ads «80 Mapas LC 214/2025» + «100 Guias Visuais ANPD» (USD), el más viejo ~3,5 d (desde 12-07), cohorte 7+ = 0 → re-medir ~12-14; candidata si cruza 7 d.
 - Marcia Ribeiro, Reforma Tributária Descomplicada, Flash Resumos, Mapas Práticos, Rafaela Silva: cohorte 0 (≤4 d); Mente Contábil desaparecida (0 con ALL).
