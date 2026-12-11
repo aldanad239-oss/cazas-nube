@@ -86,3 +86,4 @@
 ## [2026-12-10] caza-auto | ES B perforar fichas-visuales-guias-profesionales (tarde) → 0 candidatos a bandeja
 ## [2026-12-10] caza-auto | EN B perforar guias-examen-ilustradas (tarde) → 1 candidato a bandeja
 ## [2026-12-10] caza-auto | EU B perforar biblioteca-schede-illustrate-it (tarde) → 1 candidato a bandeja
+## [2026-12-11] caza-auto | EN B mapas-mentales-pdf → 0 candidatos a bandeja

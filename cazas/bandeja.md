@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-11 (mañana): nada que pase la vara; se barrió mind maps pdf, concept maps nursing, visual maps study, one-page maps students, flowcharts exam download y 13 conteos por page_id (modo B, mapas-mentales-pdf).
+Señales del día EN (2026-12-11 mañana):
+- Maestrías Digitales (1242730725591726) US/GB/NZ: 0/268 (50 devueltos, todos ≤4 d); ahora «ALL OF NURSING SCHOOL / GCSE MATHS / US HISTORY IN 100-120 MAPS», mezcla con sermones (excluido) → re-medir ~12-16.
+- Red de «mapas visuales» con nombre de persona, todas en ráfaga ≤2,5 d y cohorte 0: PsiOS (111707335304926) 0/78 (psicología/trauma, ES/IT/EN), Amy Callahan (1385692727964971, clon GB de Maestrías), Diagnomap (1440192019174269) 0/22 (ingeniería, EUR), Gearline Engineering Lab 0/5, Amy Thompson (1195966076944473) 0/20 (patología/vet/piel), The Tech Helper (1255185434341962) 0/8 (audiología, PDF $17.90/$27.90 completo), Hannah Brooks 0/5, Nebula Shop 0/5 → re-medir ~12-16.
+- Clara Bennett (1265546766631400): cohorte 10/24 de 7+ (300 est. con ALL, lotes de 8 fechas desde hace ~7 semanas, creación hoy), pero todos los ads dicen solo «4.9 of 5»: producto no identificable por API → verificar en la PC; mismo formato que Atril Estudio (1282575998279080).
+- Daniel Carter «The Visual Instrumentation Library» (1446209568566799): 6/22 de 7+ (80 mapas de instrumentación, ads desde hace ~8 semanas); <10 y técnico/oficio → re-medir ~12-16.
+- Magistium (201532649717913): 322 est., kits «3 guides in one kit» de oficios (agua, incendio, motor, auto, electrodomésticos, barbero), cobro en MXN, ráfaga ≤5 d; oficios excluidos → ignorado.
+
 ### 🎯 Guías de examen «drawn» (molde Digital Accademy) — Smarter Guides HQ + Study Pages Co. US · `guias-examen-ilustradas` · 2026-12-10 tarde · sesión EN
 - **Qué es:** guías de estudio dibujadas/ilustradas por examen de licencia o certificación (PTCE, CBLE, CPT flebotomía, CRCST, N10-009, RRT/ventilador, AAT FAPS; en Study Pages: NAPLEX, CFP, MBE/bar, ASWB, Series 65, CPC, MFT, CISSP), «N páginas dibujadas» / «see the pages first»; en CA Study Pages vendía PDF de 102 p. a ancla $59 (señal 12-01). Precio US no visible por API.
 - **Por qué es ganador:** Smarter Guides HQ (1459644813890377) US cohorte **≥29 de 7+ días / 99 activos** (sin contar grúas/oficios; lotes de 5 ads por examen creados 11-28, 11-28/29, 12-03; 12 días el más viejo; 4+ fechas distintas, 50 ads nuevos hoy) · GB 10/20 (AAT FAPS, CCN1 gas) · Study Pages Co. (1385043808036718) US cohorte **≥12 de 7+ / 80 activos con `exam`** (piso: la API devuelve 50 de 80; ads de 12-06 a hoy + CFP/CPC/Series 65/MBE de 7-15 d) · dos fábricas independientes con el mismo molde que Digital Accademy y Studio Facile → molde probado · no es marca personal · reserva: Smarter Guides mezcla oficios (grúa, electrodomésticos, gas; excluidos, no se modelan).
