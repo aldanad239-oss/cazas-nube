@@ -466,6 +466,32 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Die Labordiagnostik-Bibliothek (PDF de diagnóstico de laboratorio) — Sabine Hoffmann DE · `mapas-enfermeria-it` (rama salud, clones DE) · 2026-12-11 · sesión EU
+- **Qué es:** biblioteca digital de laboratorio clínico («Labordiagnostik-Bibliothek») para estudiantes y personal de salud/Pflege, en alemán, USD; formato y precio no visibles por API.
+- **Por qué es ganador:** cohorte **24 / 24** activos de 7+ días (conteo completo, 24 < 50; el más joven ~20 d, el más viejo ~41 d), un solo page_id; la página corre además 26 ads «JETZT HERUNTERLADEN» (producto sin identificar) de 20 d, «Kunst-Komplettpaket» (tarjeta 2) y lotes de 12-07 → operador vivo (≥3 fechas de creación, ≥1 en los últimos 30 d). Solo DE: IT/RO/FR = 0.
+- **Qué hacer:** modelar una biblioteca visual de laboratorio/valores clínicos para enfermería; **DE ya lo corre el operador**, así que el destino abierto es **IT / RO / FR** (RO y IT sin competidor digital en laboratorio según los barridos de enfermería). ⚠️ Nombre de página = persona: verificar en la PC que no haya cara.
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1332570783280099
+- **Landing:** no disponible por API; embudo no verificado desde la nube: verificar en la PC (¿PDF?, precio, upsells) antes de decidir.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+### 🎯 Das Kunst-Komplettpaket für Lehrkräfte (kit anual para profesores de arte) — Sabine Hoffmann DE · `mapas-enfermeria-it` (misma página) · 2026-12-11 · sesión EU
+- **Qué es:** paquete completo de planificación y material para docentes de arte, en alemán, USD; mismo molde de «kit de año completo para el profesor» que Edulabs RO («Research Methods Teacher Kit», «Your Theatre Year — Already Planned»).
+- **Por qué es ganador:** **18 / 18** activos de 7+ días (≥ ~16 d, hasta ~28 d) de un solo page_id, conteo del SKU dentro de los 50 devueltos (la página tiene 90 est., así que es un piso). Avatar = profesor que trabaja de eso (no hobby).
+- **Qué hacer:** modelar el kit anual por materia para docentes; destino **RO/IT** (RO ya tiene Edulabs en ráfaga 0/31 con historia/geografía, así que probar IT o FR). ⚠️ Verificar en la PC que «arte» no cae en manualidades/artesanía excluidos (es planificación docente, no craft) y que la página no tiene cara.
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1332570783280099
+- **Landing:** no disponible por API; embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día EU (2026-12-11 mañana):**
+- Martina Rossi IT (782531528270117): 66 est. / 50 devueltos, 49 de 7+ (piso) pero ahora son lotes genéricos «Ultima occasione» (33) y «SCARICA ORA» (17); el SKU «200 Mappe Concettuali di Infermieristica» bajó a 5 ads → la tarjeta del 12-01 ya no se sostiene por ese SKU.
+- Impulso Digital RO (1339782509218557): «300 hărți mentale de asistent medical» 4 / 8 de 7+; sigue sin llegar a 10.
+- Edulabs Resources RO (1057793390758198): 31 ads, 12 de ~12-04 en adelante (≤6 d) y el resto ráfaga ≤7,5 d; cohorte 7+ ≈ 0; ahora también en EN (Research Methods, Theatre, Music) → re-medir ~12-17.
+- Digi Universo RO (1429099846951427): «Hărți Terapeutice» 9 ads, todos ≤6 d, cohorte 0 (psicología/terapia).
+- VM Digital Publishing IT (1192332997305654): 3 ads de hoy («La contabilità illustrata», «Abilitazione agente immobiliare 2027», «Misure cautelari»); molde ilustrado nuevo, cohorte 0 → re-medir ~12-18.
+- FR enfermería: solo Simone Longo Infirmière 1 ad («La pharmacologie, enfin claire»); hueco digital FR.
+
 ### 🎯 Schede visive ECG / OSS / contabilità (PDF ilustrado por tema) — Kapidea IT · `biblioteca-schede-illustrate-it` · 2026-12-10 · sesión EU
 - **Qué es:** fábrica de PDF ilustrados «a disegni» para estudiantes y profesionales de salud (ECG «in 2 pagine per tema», OSS prova pratica/concorso, también contabilidad y HACCP en SKUs apagados); formato «sfoglia le pagine vere», EUR, precio no visible; las ramas de elettricista/impianti/fotovoltaico son oficios y se ignoran.
 - **Por qué es ganador:** cohorte **13 / 28** activos de un solo page_id (conteo completo, 28 < 50), el más viejo ~16 d; ≥5 tandas de creación (~11-24 a 12-09) y ads de hoy → operador vivo; 33 ads apagados = rota SKU; solo IT (RO/FR/DE = 0); página de marca, sin cara. Ojo: la cohorte se reparte entre varios SKU (ECG 5, OSS 3, oficios 4).
