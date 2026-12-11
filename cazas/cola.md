@@ -199,6 +199,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 (tarde, 18:45) | ES | B perforar (en curso; virgen ES más viejo libre; ramas profesionales de la red Aprende con Guias Profesionales) | fichas-visuales-guias-profesionales | en curso | en curso | — |
 | 2026-12-10 (tarde, 18:40) | BR | B perforar (se perfora el superficial más viejo con re-medir vencida) | reforma-tributaria-2027-br | reforma tributária mapas, reforma tributária ebook, Cebraspe (partición) + 8 conteos page_id (+ALL) | 0 tarjetas (Nvs Concursos 164 ads cohorte 0; resto <10, ≤4 d); 3 señales | superficial |
 | 2026-12-10 (mañana, 06:50) | EN | A huella (jueves) | — | flashcards printable, SOP templates, lesson plan templates, checklist bundle download, template pack download, cheat sheets bundle, tracker spreadsheet + 10 conteos page_id | 0 tarjetas (Charles Whitmore driving instructor 5/14; Velasco 0/95, Olivia Parker 0/229, Mitchell 0/88); 4 señales | red «instructor curriculum» en seguimiento; ver RAW `2026-12-10-en-A-huella` |
 | 2026-12-10 (mañana, 06:50) | EU | A huella (jueves) | — | accesso immediato pdf, modelli editabili, checklist stampabile (IT); acces imediat pdf, șabloane editabile, ghid complet descarcă (RO) + 9 conteos page_id | 0 tarjetas (Giulia Ferri IT 23/43 = molde OT en lista negra; Atril Estudio RO ≥27/46 sin producto identificable); 4 señales; ver RAW `2026-12-10-eu-A-huella` | sin cambio de estado; re-medir fábricas RO en ráfaga ~12-17 |
