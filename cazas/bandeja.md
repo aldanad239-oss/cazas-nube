@@ -426,6 +426,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Schede visive ECG / OSS / contabilità (PDF ilustrado por tema) — Kapidea IT · `biblioteca-schede-illustrate-it` · 2026-12-10 · sesión EU
+- **Qué es:** fábrica de PDF ilustrados «a disegni» para estudiantes y profesionales de salud (ECG «in 2 pagine per tema», OSS prova pratica/concorso, también contabilidad y HACCP en SKUs apagados); formato «sfoglia le pagine vere», EUR, precio no visible; las ramas de elettricista/impianti/fotovoltaico son oficios y se ignoran.
+- **Por qué es ganador:** cohorte **13 / 28** activos de un solo page_id (conteo completo, 28 < 50), el más viejo ~16 d; ≥5 tandas de creación (~11-24 a 12-09) y ads de hoy → operador vivo; 33 ads apagados = rota SKU; solo IT (RO/FR/DE = 0); página de marca, sin cara. Ojo: la cohorte se reparte entre varios SKU (ECG 5, OSS 3, oficios 4).
+- **Qué hacer:** modelar el PDF ilustrado de ECG o de la prueba práctica OSS; destino sugerido **RO** (asistenți medicali: sin competidor digital, solo físicos) y luego FR/DE; ángulo «pagini reale, desene, 2 pagini pe temă».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1520707171119936
+- **Landing:** no disponible por API; embudo no verificado desde la nube: verificar en la PC (¿PDF o físico? precio, upsells) antes de decidir.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día EU (2026-12-10 tarde):**
+- Margot Sinclair IT (tarjeta 12-03): 0 activos hoy (38 en ALL) → apagó el lote en <10 d; cementerio, bajar la confianza en esa tarjeta.
+- FemBooks IT (1428908536975654): 338 activos, ráfaga de hoy (≤2,4 d; masaje canino, osteopatía equina = mascotas/hobby); cohorte 0.
+- Nara Costa IT (1403124126208097): «150 mappe di assistenza» 4 ads de hoy (BRL); Futuri OSS 5/7 de 7+, PrepMaster 1 ad; ninguno llega a 10.
+- RO enfermería: solo físicos (Tehnici De Nursing, Pagina de Nursing); hueco digital.
+
 EU 2026-12-10 (mañana, A huella): nada que pase la vara; se barrió accesso immediato pdf, modelli editabili, checklist stampabile (IT); acces imediat pdf, șabloane editabile, ghid complet descarcă (RO) + 9 conteos page_id.
 
 **Señales del día EU (2026-12-10 mañana):**
