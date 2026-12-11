@@ -129,6 +129,11 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-10 (tarde): nada que pase la vara; se barrió `reforma tributária mapas`, `reforma tributária ebook` y 8 conteos por page_id.
+- Nvs Concursos (1325892640612976): 164 ads «80 Mapas LC 214/2025» + «100 Guias Visuais ANPD» (USD), el más viejo ~3,5 d (desde 12-07), cohorte 7+ = 0 → re-medir ~12-14; candidata si cruza 7 d.
+- Marcia Ribeiro, Reforma Tributária Descomplicada, Flash Resumos, Mapas Práticos, Rafaela Silva: cohorte 0 (≤4 d); Mente Contábil desaparecida (0 con ALL).
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 ### 🎯 «Domine Psicopatologia» — fichas/mapas de psicopatologia — «Joneson Paz Psicologia» BR · `mapas-psicopatologia-br` · 2026-12-10 · sesión BR
 - **Qué es:** material de estudio de psicopatología para estudiantes de psicología (por el título: «Domine Psicopatologia ⭐ 4,9/5,0»); formato probable PDF de mapas/fichas, no confirmado. Precio no visible (BRL; la API no lo trae). La misma familia vende «64 mapas DSM-5-TR × CID-11 R$ 27,90» (Psicopatologia Visual) y «210 fichas visuais» (Mapa Psi).
 - **Por qué es ganador:** cohorte 40 de 7+ días / 40 activos, un solo page_id (conteo completo, 40 < 50; `ALL` da los mismos 40) · el más viejo ~16 días y vivo · 3 fechas de creación distintas (11-24, 11-30, 12-03), todo ≤30 d · ojo: ~34 ads son del mismo día y mismo creativo, y no hay ad nuevo desde 12-03 · tres clones nuevos (Psicopatologia Visual, Mapa Psi, Neurosoma) entraron esta semana con cohorte 0 → nicho caliente · avatar estudiante.
