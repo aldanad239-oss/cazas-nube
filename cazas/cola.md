@@ -201,6 +201,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 (tarde, 18:50) | EN | B perforar (en curso; virgen EN más viejo; Smarter Guides HQ re-medir ~12-10/12) | guias-examen-ilustradas | — | — | virgen |
 | 2026-12-10 (tarde, 18:45) | ES | B perforar (en curso; virgen ES más viejo libre; ramas profesionales de la red Aprende con Guias Profesionales) | fichas-visuales-guias-profesionales | fichas enfermería, fichas visuales farmacología, fichas ejercicios resueltos, fichas ingeniería, farmacología ilustrada + 5 conteos page_id | 0 tarjetas (red Aprendia 9+ fanpages cohorte 0, ≤4 d; Adriano Diniz ≈11/18 pero producto no visible y nombre de persona; Education Center 0/43); 4 señales | superficial |
 | 2026-12-10 (tarde, 18:40) | BR | B perforar (se perfora el superficial más viejo con re-medir vencida) | reforma-tributaria-2027-br | reforma tributária mapas, reforma tributária ebook, Cebraspe (partición) + 8 conteos page_id (+ALL) | 0 tarjetas (Nvs Concursos 164 ads cohorte 0; resto <10, ≤4 d); 3 señales | superficial |
 | 2026-12-10 (mañana, 06:50) | EN | A huella (jueves) | — | flashcards printable, SOP templates, lesson plan templates, checklist bundle download, template pack download, cheat sheets bundle, tracker spreadsheet + 10 conteos page_id | 0 tarjetas (Charles Whitmore driving instructor 5/14; Velasco 0/95, Olivia Parker 0/229, Mitchell 0/88); 4 señales | red «instructor curriculum» en seguimiento; ver RAW `2026-12-10-en-A-huella` |
