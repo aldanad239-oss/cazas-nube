@@ -89,3 +89,4 @@
 ## [2026-12-11] caza-auto | EN B mapas-mentales-pdf → 0 candidatos a bandeja
 
 ## [2026-12-11] caza-auto | BR C operadores → 1 candidato a bandeja
+## [2026-12-11] caza-auto | ES A huella → 1 candidato a bandeja (Material Premium 11/22)

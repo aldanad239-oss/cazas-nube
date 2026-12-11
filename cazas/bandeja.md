@@ -315,6 +315,22 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 +160 recursos para tu consulta infantil — Material Premium ES-bloque (ads en USD) · `recursos-consultorio-es` · 2026-12-11 · sesión ES
+- **Qué es:** pack digital de «+160 recursos para tu consulta infantil» (material para profesionales que atienden niños; formato exacto y precio no visibles por API, USD). La misma página corre «Matemática Divertida +30 juegos para imprimir» (no se trae: padres/docentes).
+- **Por qué es ganador:** cohorte 11 de 7+ días / 22 activos (ALL = 22, no es piso), un solo page_id · el más viejo ~17 días · creados en 5 fechas (11-24, 12-03/04, 12-09, 12-10, 6 nuevos hoy: sigue invirtiendo) · página temática, sin cara · misma familia «consultorio» en 4 páginas más (ver señales).
+- **Qué hacer:** modelar el pack de recursos imprimibles/editables por especialidad de consultorio (infantil primero) y llevarlo a IT y DE (también FR/RO). Antes, mirar en la PC el embudo, el precio y confirmar que no es neurokids (excluido) ni lleva cara.
+- **Ads Library:** [ES-bloque: MX/CO/AR/PE/CL/BO/EC/GT/ES](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1244160118784645)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2026-12-11 mañana)**
+- Teórico sin Trampas (1423425950857524) CL/AR: «Las 49/60 trampas del teórico» (examen de manejo), 0/47, el más viejo 2,8 d → re-medir ~12-14.
+- Listo para Usar (1515025068353280): mapas/fichas ilustradas de psicología («Lacan en 85 mapas», técnicas proyectivas), «lo que te pide el inspector», primeros auxilios mascotas; 0/≥50 (piso), el más viejo ~4,9 d → re-medir ~12-13.
+- Pack Express Digital (1213907365135584): «Anatomía Aplicada al Masaje · 4 bonos», ≥30 ads todos de hoy, cohorte 0.
+- Familia «consultorio» (molde de Material Premium): Maestría del Terapeuta (5, de hoy), Consultorio Nutri Listo (3, de hoy), Consultorio Visible (7, de hoy; contenido para redes, se ignora).
+- TeAyudo.Civil (974473182419494): 20-33 plantillas de ingeniería civil por S/29.90, 0/12, el más viejo 3,4 d; ojo `oficios-de-obra`.
+- Huellas `pdf por WhatsApp` y `te lo envío pdf` traen ecommerce/manualidades: no rinden.
+
 ES 2026-12-10 (tarde): nada que pase la vara; se barrió fichas enfermería, fichas visuales farmacología, fichas ejercicios resueltos, fichas ingeniería, farmacología ilustrada (bloque hispano, nodo fichas-visuales-guias-profesionales).
 
 Señales del día ES (2026-12-10 tarde):
