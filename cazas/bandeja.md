@@ -546,6 +546,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-12: nada que pase la vara (nuevo); se midió Espacio para Crecer RO 34/34 (ya con tarjeta), Digital Books RO 10/31 (guía CAN/OBD de taller = oficios excluido), Martina Rossi IT 50/50 (sin cambio), ASMEL IT 0/14, Edulabs RO 0/45, Master Vault RO 4/4.
+
 EU 2026-12-11 tarde: nada que pase la vara; se barrió partita IVA, busta paga, fatturazione, contabilità illustrata (IT) y contabilitate (RO). Señales: clones «contabilità illustrata» (George Windsor IT 0/8, VM Digital 0/1, Lyceon RO 0/1) son ráfagas ≤5 d; Smarter Guides HQ IT 0/≥50 (lote 12-10, multitema); Rowan House Press IT 10/15 pero partido en 2 ofertas (Anatomia 5 + sesiones terapéuticas 5).
 
 ### 🎯 Die Labordiagnostik-Bibliothek (PDF de diagnóstico de laboratorio) — Sabine Hoffmann DE · `mapas-enfermeria-it` (rama salud, clones DE) · 2026-12-11 · sesión EU

@@ -100,3 +100,5 @@
 ## [2026-12-12] caza-auto | EN C agenda operadores → 0 candidatos a bandeja
 ## [2026-12-12] caza-auto | BR A huella → 0 candidatos a bandeja
 ## [2026-12-12] caza-auto | ES B perforar kits-oficina-laofi-es → 0 candidatos a bandeja
+
+## [2026-12-12] caza-auto | EU C agenda → 0 candidatos a bandeja
