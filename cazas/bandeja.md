@@ -353,6 +353,22 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 120 mapas visuales de psicología del trauma — Traumas AR (AR, ads en USD) · `psicofarmacologia-visual-es` · 2026-12-11 tarde · sesión ES
+- **Qué es:** pack digital «120 mapas visuales» de psicología del trauma (mapas/fichas ilustradas para estudiantes y profesionales de salud mental), voseo argentino, «Accedé ahora»; precio y formato exacto no visibles por API (USD).
+- **Por qué es ganador:** cohorte 25 de 7+ días / 33 activos (ALL = 33, no es piso), un solo page_id · el más viejo ~12,6 d · creados en 6 tandas (11-29, 12-01, 12-03, 12-04, 12-07, 12-08): sigue sumando ads · página temática, sin cara · mismo producto que PsiOS (trauma, cohorte 0) y familia de Psicología en Mapas/Atril, que ya conocés (RAW 2026-11-30)
+- **Qué hacer:** si el molde «mapas visuales de psicología» sigue en carrera, esta es la versión de tema angosto (trauma) con cohorte sostenida: modelar el pack por subtema clínico y llevarlo a IT/RO/DE/FR (PsiOS ya lo corre en IT: mirar su ventana). Antes, verificar en la PC embudo, precio y que no lleve cara.
+- **Ads Library:** [AR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1452121647982305)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2026-12-11 tarde)**
+- Atlas Visual de Psicofarmacología (1380801565124948): 10/10 activos, todos de 12-08 (≤3,4 d), cohorte 0 → re-medir ~12-15.
+- Atril Estudio (1282575998279080): ≥50 (piso; 1379 est.), ráfaga ≤3,8 d, cohorte 0; ya conocido (RAW 11-30).
+- Psicología en Mapas (1557261604139706): 13 activos, todos ~5,4 d; los 11 de 7+ ya inactivos → cohorte 0.
+- La Clase de Juli (888079407731299): 15 activos; cohorte 4 solo con «55 Mapas de Lengua» (docentes), psicopatología ≤3 d.
+- Guías Prácticas PRO (1463480080173703): kit psicología perinatal ≤3 d + «Guía de Pequeños Inventores» (neurokids/infantil, excluido); cohorte 0.
+- Psicóloga Charito Olivera y Psicóloga Daniela Batistoni: personas, se ignoran.
+
 ### 🎯 +160 recursos para tu consulta infantil — Material Premium ES-bloque (ads en USD) · `recursos-consultorio-es` · 2026-12-11 · sesión ES
 - **Qué es:** pack digital de «+160 recursos para tu consulta infantil» (material para profesionales que atienden niños; formato exacto y precio no visibles por API, USD). La misma página corre «Matemática Divertida +30 juegos para imprimir» (no se trae: padres/docentes).
 - **Por qué es ganador:** cohorte 11 de 7+ días / 22 activos (ALL = 22, no es piso), un solo page_id · el más viejo ~17 días · creados en 5 fechas (11-24, 12-03/04, 12-09, 12-10, 6 nuevos hoy: sigue invirtiendo) · página temática, sin cara · misma familia «consultorio» en 4 páginas más (ver señales).

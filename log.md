@@ -94,3 +94,4 @@
 
 ## [2026-12-11] caza-auto | EN B perforar plantillas-excel-us (tarde) → 1 candidato a bandeja
 ## [2026-12-11] caza-auto | BR B-perforar concursos-resumos-y-mapas-br (tarde) → 2 candidatos a bandeja
+## [2026-12-11] caza-auto | ES B psicofarmacologia-visual-es → 1 candidato a bandeja
