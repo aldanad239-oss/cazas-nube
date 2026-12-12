@@ -166,6 +166,29 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Maria» — 1.000 questões comentadas de enfermagem por R$ 10 — «Maria» BR · `concursos-resumos-y-mapas-br` · 2026-12-11 (tarde) · sesión BR
+- **Qué es:** banco de «1.000 Questões Comentadas + Bônus» para estudiantes/profesionales de enfermería (concursos), a R$ 10 (≈ 1,7 €) según el título del ad; formato probable PDF. Nombre de página genérico («Maria»): sin señal de cara/marca personal en los títulos, pero no se vio el creativo.
+- **Por qué es ganador:** cohorte 22 de 7+ días / 32 activos, un solo page_id (conteo completo, 32 < 50) · el más viejo ~54 d y vivo · 10+ fechas de creación distintas (09-14 → 12-09), último ad de hace ~2 d (operador vivo) · mismo título en todos los ads: oferta única de precio piso.
+- **Qué hacer:** NO modelar todavía: verificar en la PC entregable, checkout y que no haya cara. Si es PDF/banco de preguntas comentadas, llevarlo a IT (quiz per concorsi infermieri / OSS) y RO (asistent medical); FR y DE según el entregable. Ojo: Prof Fabio Zouain y Edital Master son moldes parecidos pero por edital.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1303528502850034)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar entregable, precio y tipo de embudo en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+### 🎯 «Prepara Enfermagem» — preparación Cofen/EBSERH para enfermería, guía + preguntas — «Prepara Enfermagem» BR · `concursos-resumos-y-mapas-br` · 2026-12-11 (tarde) · sesión BR
+- **Qué es:** material de estudio para concursos de enfermería (Cofen, EBSERH): «Guia grátis: Resoluções do Cofen» (lead magnet), «294 questões de Urgência na EBSERH», plan de estudio «que cabe entre los plantões». Qué se vende de pago y a qué precio: **desconocido**.
+- **Por qué es ganador:** cohorte 30 de 7+ días / 30 activos, un solo page_id (conteo completo) · el más viejo ~170 d y vivo (lote de jun-2026) · 6+ fechas de creación distintas, último ad de hace ~11 d (operador vivo, pero sin ads nuevos en la última semana) · avatar profesional que estudia para un concurso.
+- **Qué hacer:** NO modelar todavía: el «guía grátis» puede ser carnada de un back-end (curso/mentoría = Filtro C); verificar en la PC qué se vende después del lead magnet. Si el pago es banco de preguntas/plan en PDF, llevarlo a IT (concorsi infermieristica) o RO.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=393020820825898)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-11 tarde)**
+- Enfermagem em Foco (1330037696859354): 35 ads, 35 de 7+ pero todos del mismo lote (12-04) → sin 3 fechas, «200+ Mapas Mentais Enfermagem»; re-medir ~12-16.
+- TESTE (332924783241859): «350 Mapas Mentais de Enfermagem R$ 17,90», 9 ads ≤2 d, cohorte 0; re-medir ~12-16.
+- Enfermagem Resumida (101093207914538): ~37 ads «Estude Apenas 1 Hora Por Dia» (USD), ráfaga ≤5 d, cohorte ~2.
+- Bizu de Enfermagem (1261808887018652) «Combo SUS em Quadrinhos R$ 27,90» ~5 ads ≤3 d; Edital Master (125481670646964) apostilas EBSERH R$ 67 por edital: fábrica por edital, no se midió.
+- Br Concursos (1504244422762055) 11 ads / cohorte 3 y Mapa Concursos (113788658419021) cohorte 3-4: multi-SKU de ilustrados, <10.
+
 ### 🎯 «Clube do Cálculo» — cálculo para ingeniería, material de estudio — «Clube do Cálculo» BR · `ingenieria-calculo-br` · 2026-12-11 · sesión BR
 - **Qué es:** material de cálculo para estudiantes de ingeniería (por el nombre de página); formato (PDF, planilha, curso grabado) y precio **desconocidos**: un solo creativo «⭐⭐⭐⭐⭐ (4,9/5,0)» sin copy ni título de producto por API.
 - **Por qué es ganador:** cohorte 12 de 7+ días / 13 activos, un solo page_id (conteo completo, 13 < 50) · el más viejo ~33 d y vivo · 12 fechas de creación distintas (11-08 → 12-07), último ad de hace ~4 d (operador vivo) · avatar estudiante/profesional. Ojo: la lectura del 12-02 decía «0/≥17, ≤3,5 d» y no cuadra con estas fechas (antes 4/8 con el más viejo ~23 d el 11-30): lo que vale es el conteo de hoy.
