@@ -91,3 +91,5 @@
 ## [2026-12-11] caza-auto | BR C operadores → 1 candidato a bandeja
 ## [2026-12-11] caza-auto | ES A huella → 1 candidato a bandeja (Material Premium 11/22)
 ## [2026-12-11] caza-auto | EU B perforar mapas-enfermeria-it → 2 candidatos a bandeja
+
+## [2026-12-11] caza-auto | EN B perforar plantillas-excel-us (tarde) → 1 candidato a bandeja
