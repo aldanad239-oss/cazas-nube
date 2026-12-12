@@ -152,6 +152,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 
 | `fichas enfermería` (ES, 12-10) | 426 resultados: short-dramas y novelas («Divorce While I'm Pregnant», «Novel Nook3») ocupan los 50 | `fichas visuales farmacología`, `fichas ejercicios resueltos` rinden para ver páginas |
 
+- **Cohorte de páginas >50 activos (12-12):** sin `search_terms` la API devuelve los 50 más nuevos y da 0/50 aunque haya decenas de 7+ (Smarter Guides HQ 0/50 sin filtro vs 30/33 con `exam`). Filtrar con el tema/examen para llegar a los viejos.
+
 ## Operadores a seguir (modo C)
 
 Fábricas multi-SKU y whales que muestran el próximo producto antes de que aparezca por keyword. Se
@@ -159,7 +161,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
-| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 · 12-05: 0/310 (50 devueltos ≤1,2 d; ALL OF MATH IN 120 MAPS, Texas History, Chemistry); re-medir ~12-08 |
+| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 12-12: 0/50 de 283 (≤2,3 d), país nuevo GB (GCSE Maths/KS3 History); re-medir ~12-16 · 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 · 12-05: 0/310 (50 devueltos ≤1,2 d; ALL OF MATH IN 120 MAPS, Texas History, Chemistry); re-medir ~12-08 |
 | The Ascent Club | 102421131594782 | US/GB/NZ | EN: 0/432 el 12-02; planes de práctica deportiva + guías de diagnóstico (mucho hobby/oficio); re-medir ~12-07 |
 | Smarter Guides HQ | 1459644813890377 | US/GB/NZ | EN: 0/55 el 12-02, los más viejos del 11-28; guías «drawn» de examen (RRP, CHHA, CPT, PTCE, dental nurse GB, AAT FAPS); re-medir ~12-06 · 12-05: 0/90 (≤1,6 d; PTCE 5 ads de ~5,9 d); lotes 12-03/04 cumplen 7 d ~12-10 |
 | Digital Accademy | 304351576094657 | US | EN: 39/45 con `exam` el 12-02 (tarjeta); tanda nueva de 6 ads (SAFE MLO, EA, CFP) · 12-05: ≥24/92 de 7+ d, 8 ads de hoy; pivota a VA benefits/familia (tarjeta 12-01 sigue vigente) |
@@ -180,6 +182,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Mapas da Guarda | 1281225235079752 | BR | 27/45 de 7+ el 12-05 (tarjeta); un SKU por edital de Guarda Municipal (Santana, Marituba, Campinas); re-medir ~12-12 |
 | Farmácia Mapeada | 105693778467803 | BR | ≥31/50 de 7+ el 12-05 (165 activos, el más viejo ~136 d); «Guia Prático da Dispensação de Controlados 2ª ed. 2026», Portaria 344, mapas EBSERH; molde en descartados (FR 🔴): solo vigilar, sin tarjeta; re-medir ~12-19 |
 | Joneson Paz Psicologia | 1076193125583247 | BR | 40/40 de 7+ el 12-10 (tarjeta); «Domine Psicopatologia ⭐ 4,9»; sin ads nuevos desde 12-03; re-medir ~12-17 |
+| Planuppro | 101376582798836 | US/GB/NZ | EN: 30/36 de 7+ el 12-12 (tarjeta 12-11); bundle gestión de obra; re-medir ~12-19 |
+| Study Pages Co. | 1385043808036718 | US/GB/NZ | EN: 87 activos el 12-12, ≥12 de 7+ con `exam` el 12-10 (tarjeta); filtrar con `search_terms: exam`; re-medir ~12-16 |
 
 ## Rotación vigente
 
@@ -202,7 +206,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-12 (mañana, 06:35) | EN | C operadores/agenda (sábado) | operadores EN + agenda vencida | en curso | en curso | — |
+| 2026-12-12 (mañana, 06:35) | EN | C operadores/agenda (sábado) | operadores EN + agenda vencida | 9 conteos page_id (Maestrías, Smarter Guides ×2 con `exam`, Digital Accademy/Notex, Studio Facile, Excelbychris, Ascent Club, Planuppro, Study Pages/Master Vault) | 0 tarjetas; Smarter Guides 30/33 con `exam`, Excelbychris ≥34/50, Planuppro 30/36 (todas ya con tarjeta); Notex bajó a 12 ads VA; Maestrías país nuevo GB | tabla de operadores actualizada |
 | 2026-12-11 (tarde, 18:50) | EU | B perforar (viernes tarde; superficial EU más viejo libre: kits-contables-pdf-excel, última toca EU 11-30) | kits-contables-pdf-excel | partita IVA forfettaria, busta paga excel, fatturazione elettronica, contabilità pdf/illustrata (IT); contabilitate șabloane/pdf (RO); kit contabile quaderni + 7 conteos page_id | 0 tarjetas; clones «contabilità illustrata» cohorte 0 (George Windsor 0/8, VM Digital 0/1, Lyceon RO 0/1, Michelle Querétaro RO 0/5); Lucciano Meyera 0 activos; Rowan House IT 10/15 partido en 2 ofertas (5+5) | superficial; re-medir George Windsor ~12-18; Giulia Ferraresi sigue ≥20/50 |
 | 2026-12-11 (tarde, 18:45) | ES | B perforar (virgen ES más viejo libre, psicofarmacología/psicología visual) | psicofarmacologia-visual-es | psicofarmacología pdf, fichas psicología, psiquiatría resumen, psicopatología fichas, test psicológicos plantillas, 120 mapas visuales trauma + 12 conteos page_id | 1 tarjeta (Traumas AR 25/33, trauma); 6 señales; ver RAW `2026-12-11-es-B-psicofarmacologia-visual-es-tarde` | superficial |
 | 2026-12-11 (tarde, 18:40) | BR | B perforar (superficial BR más viejo libre, última toca 12-01; rama enfermería) | concursos-resumos-y-mapas-br | resumos enfermagem pdf, mapas mentais enfermagem, resumos engenharia elétrica pdf (1 ad), questões comentadas enfermagem pdf + 10 conteos page_id | 2 tarjetas (Maria 22/32; Prepara Enfermagem 30/30); 5 señales; ver RAW `2026-12-11-br-B-concursos-resumos-y-mapas-br-tarde` | superficial |

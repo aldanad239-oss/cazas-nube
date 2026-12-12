@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-12 (mañana, C agenda): nada que pase la vara; se siguieron por page_id Maestrías Digitales, Smarter Guides HQ, Digital Accademy, Studio Facile, Excelbychris, The Ascent Club, Planuppro y Study Pages Co.
+
+Señales del día EN (2026-12-12 mañana):
+- Smarter Guides HQ (1459644813890377): 30/33 de 7+ con `exam` (sin filtro 0/50 de 124 porque la API devuelve los más nuevos); ya tiene tarjeta del 12-10, sin cambios.
+- Excelbychris (316333711567922) ≥34/50 de 7+ (89 activos), mismo mensaje; Planuppro (101376582798836) 30/36 sin cambio; ambos con tarjeta vigente.
+- Digital Accademy ahora «Notex» (304351576094657): bajó de 92 a 12 activos, todos de 12-10 sobre VA benefits (viudas de veteranos, ratings math); apagó los ads de examen. Re-medir ~12-19.
+- Maestrías Digitales (1242730725591726): 0/50 de 283 (ads de ≤2,3 d), país nuevo GB (GCSE Maths/KS3 History); re-medir ~12-16.
+- Study Pages Co. (1385043808036718): 87 activos, lotes NCE/CFP/NAPLEX de 12-10/11; cohorte 7+ crece cuando cumplan 7 d los de 12-08/09 → re-medir ~12-16 con `exam`.
+- Studio Facile: 407 activos, SKUs nuevos casi todos de oficio/hobby (sprinkler, ascensor, soldadura, ham radio, RV); sin tarjeta.
+
 ### 🎯 Construction Project Management Bundle — Planuppro US/GB/NZ · `plantillas-excel-us` · 2026-12-11 tarde · sesión EN
 - **Qué es:** bundle de plantillas y guías de gestión de proyectos de construcción («Construction Project Management Bundle», «Master Construction Project Management», «Construction Bid Estimate Handbook with Template»); precio y entregable no visibles por API (cobro en EUR).
 - **Por qué es ganador:** Planuppro (101376582798836) cohorte **30 de 7+ días / 36 activos** (US+GB+NZ, no es piso; la API devolvió los 36) · lotes de creación desde ~16 d (12-04 a 11-23: 11-23, 11-25, 12-01) + 6 ads nuevos del 12-09 → ≥3 fechas y operador vivo · tres creativos/ofertas distintos que rotan (bundle, handbook de presupuestos, «80 % OFF») · nombre de página = marca, sin persona.
