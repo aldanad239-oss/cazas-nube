@@ -520,6 +520,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-11 tarde: nada que pase la vara; se barrió partita IVA, busta paga, fatturazione, contabilità illustrata (IT) y contabilitate (RO). Señales: clones «contabilità illustrata» (George Windsor IT 0/8, VM Digital 0/1, Lyceon RO 0/1) son ráfagas ≤5 d; Smarter Guides HQ IT 0/≥50 (lote 12-10, multitema); Rowan House Press IT 10/15 pero partido en 2 ofertas (Anatomia 5 + sesiones terapéuticas 5).
+
 ### 🎯 Die Labordiagnostik-Bibliothek (PDF de diagnóstico de laboratorio) — Sabine Hoffmann DE · `mapas-enfermeria-it` (rama salud, clones DE) · 2026-12-11 · sesión EU
 - **Qué es:** biblioteca digital de laboratorio clínico («Labordiagnostik-Bibliothek») para estudiantes y personal de salud/Pflege, en alemán, USD; formato y precio no visibles por API.
 - **Por qué es ganador:** cohorte **24 / 24** activos de 7+ días (conteo completo, 24 < 50; el más joven ~20 d, el más viejo ~41 d), un solo page_id; la página corre además 26 ads «JETZT HERUNTERLADEN» (producto sin identificar) de 20 d, «Kunst-Komplettpaket» (tarjeta 2) y lotes de 12-07 → operador vivo (≥3 fechas de creación, ≥1 en los últimos 30 d). Solo DE: IT/RO/FR = 0.
