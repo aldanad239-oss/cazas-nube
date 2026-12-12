@@ -99,3 +99,4 @@
 ## [2026-12-11] caza-auto | EU B perforar kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
 ## [2026-12-12] caza-auto | EN C agenda operadores → 0 candidatos a bandeja
 ## [2026-12-12] caza-auto | BR A huella → 0 candidatos a bandeja
+## [2026-12-12] caza-auto | ES B perforar kits-oficina-laofi-es → 0 candidatos a bandeja

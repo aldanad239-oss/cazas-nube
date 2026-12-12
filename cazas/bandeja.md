@@ -372,6 +372,13 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-12 mañana: nada que pase la vara; se barrió kits-oficina (LaOfi, OMNIA, Descarga Aqui, Aventuras Educativas, Donatella Estudio) con 9 keywords + 4 conteos por page_id.
+
+**Señales del día ES (2026-12-12 mañana)**
+- LaOfi (101087078492489) «Método LAOFI + Brand Universe» / kit de mockups para diseñadoras: 437 ads, 0/50 (≤3,4 d, USD); re-medir ~12-16; verificar en la PC si es curso o PDF.
+- OMNIA (1436861146180254) 1/20, «Oferta por tiempo limitado» sin copy (probable pack WA): re-medir ~12-16.
+- Descarga Aqui (PEN, «4.9/5») 3/10 y Aventuras Educativas (WA «Enviar Mensaje») 0/17: producto no visible, sin cohorte.
+
 ### 🎯 120 mapas visuales de psicología del trauma — Traumas AR (AR, ads en USD) · `psicofarmacologia-visual-es` · 2026-12-11 tarde · sesión ES
 - **Qué es:** pack digital «120 mapas visuales» de psicología del trauma (mapas/fichas ilustradas para estudiantes y profesionales de salud mental), voseo argentino, «Accedé ahora»; precio y formato exacto no visibles por API (USD).
 - **Por qué es ganador:** cohorte 25 de 7+ días / 33 activos (ALL = 33, no es piso), un solo page_id · el más viejo ~12,6 d · creados en 6 tandas (11-29, 12-01, 12-03, 12-04, 12-07, 12-08): sigue sumando ads · página temática, sin cara · mismo producto que PsiOS (trauma, cohorte 0) y familia de Psicología en Mapas/Atril, que ya conocés (RAW 2026-11-30)
