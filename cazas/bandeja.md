@@ -176,6 +176,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-12: nada que pase la vara; se barrió `guia prático pdf`, `ebook completo`, `material digital`, `acesso vitalício`, `mapas mentais` y 11 conteos por page_id (todo ≤5 d, cohorte 7+ = 0).
+
+**Señales del día BR (2026-12-12)**
+- Portal Educa Digital (1089067174298077): 69 ads de radiografía/tomografía/resonancia «comentados» (USD), todos ≤2 d, cohorte 0 → re-medir ~12-17 (misma familia Atlas/Radiografía).
+- Central do Engenheiro (1298370546694965): 13 ads, mapas/proyectos náuticos R$ 10, el más viejo ~4,6 d → re-medir ~12-17.
+- Jeito Prático (1481349041735505): «Mapa do Corte R$ 27» (cortes de carne), 9 ads, el más viejo ~3,6 d, cohorte 0.
+- Estude em Mapas (1188220097719136): ≥12 ads «PETROBRAS 2027» de 1 d (USD), cohorte 0 → re-medir ~12-17.
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 ### 🎯 «Maria» — 1.000 questões comentadas de enfermagem por R$ 10 — «Maria» BR · `concursos-resumos-y-mapas-br` · 2026-12-11 (tarde) · sesión BR
 - **Qué es:** banco de «1.000 Questões Comentadas + Bônus» para estudiantes/profesionales de enfermería (concursos), a R$ 10 (≈ 1,7 €) según el título del ad; formato probable PDF. Nombre de página genérico («Maria»): sin señal de cara/marca personal en los títulos, pero no se vio el creativo.
 - **Por qué es ganador:** cohorte 22 de 7+ días / 32 activos, un solo page_id (conteo completo, 32 < 50) · el más viejo ~54 d y vivo · 10+ fechas de creación distintas (09-14 → 12-09), último ad de hace ~2 d (operador vivo) · mismo título en todos los ads: oferta única de precio piso.
