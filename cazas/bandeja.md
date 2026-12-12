@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Construction Project Management Bundle — Planuppro US/GB/NZ · `plantillas-excel-us` · 2026-12-11 tarde · sesión EN
+- **Qué es:** bundle de plantillas y guías de gestión de proyectos de construcción («Construction Project Management Bundle», «Master Construction Project Management», «Construction Bid Estimate Handbook with Template»); precio y entregable no visibles por API (cobro en EUR).
+- **Por qué es ganador:** Planuppro (101376582798836) cohorte **30 de 7+ días / 36 activos** (US+GB+NZ, no es piso; la API devolvió los 36) · lotes de creación desde ~16 d (12-04 a 11-23: 11-23, 11-25, 12-01) + 6 ads nuevos del 12-09 → ≥3 fechas y operador vivo · tres creativos/ofertas distintos que rotan (bundle, handbook de presupuestos, «80 % OFF») · nombre de página = marca, sin persona.
+- **Qué hacer:** modelar el bundle de plantillas (programación, presupuestos/licitaciones, control de costes) para gestores de obra y llevarlo a DE e IT (también FR/RO); antes, en la PC: confirmar landing, precio y entregable. **Reserva de gate:** verificar que no caiga en `oficios-de-obra-y-taller` (el avatar es el gestor/contratista, no el oficio manual); si el dueño lo considera obra, tirar.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&view_all_page_id=101376582798836&country=US) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&view_all_page_id=101376582798836&country=GB) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&view_all_page_id=101376582798836&country=NZ)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día EN (2026-12-11 tarde):
+- Excelbychris (316333711567922) US: nueva tanda de 15 ads creados hoy («Get 300 Excel Templates (95 % OFF)»), sigue vivo; re-medir cohorte (última 12-02 ≥50/74).
+- Ultimate Budget Planner (485276957995076) 3 ads de ~14 d (debt payoff planner, «Avalanche/Smallest balance»), Oak & Scroll «Debt Payoff Tracker $19» 1 ad, SheetSmart Template Co 3 ads, Digital Systems Studio 1 ad, MAX SHEETS 1 ad (HR toolkit): todos <10.
+- Boulevard (995107887233488) «Free P&L Kit» 7 ads de 9-14 sem; Your CFO Guy (482976464889293) reportes de directorio, 5-6 ads: <10, lead magnet/servicio → ignorados.
+- GB/NZ `google sheets template small business owners`: 1 ad (Foodie Coaches, servicio); `payroll employee tracker excel template`: 1 ad → vacío.
+
 EN 2026-12-11 (mañana): nada que pase la vara; se barrió mind maps pdf, concept maps nursing, visual maps study, one-page maps students, flowcharts exam download y 13 conteos por page_id (modo B, mapas-mentales-pdf).
 Señales del día EN (2026-12-11 mañana):
 - Maestrías Digitales (1242730725591726) US/GB/NZ: 0/268 (50 devueltos, todos ≤4 d); ahora «ALL OF NURSING SCHOOL / GCSE MATHS / US HISTORY IN 100-120 MAPS», mezcla con sermones (excluido) → re-medir ~12-16.
