@@ -206,6 +206,21 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack de juegos imprimibles de lectura/alfabetización a R$ 10 — Brincar e Aprender BR · `huella-material-digital` · 2026-12-16 · sesión BR
+- **Qué es:** pack PDF imprimible («chega no e-mail, você imprime») de juegos de cartas/lectura para alfabetizar (detective das palavras, «uma carta por dia»), precio en el creativo R$ 10 y R$ 14,90 (dos escalones de precio en los ads); embudo no visto.
+- **Por qué es ganador:** cohorte 10/50 de 7+ días (piso: la API corta en 50; est. 58 activos), un solo page_id; más viejo ~10,4 d; lotes creados en 4 fechas distintas (12-05, 12-08, 12-10, hoy) y 1 ad nuevo hoy (operador vivo) · 30+ creativos con ángulos distintos testeados sobre la misma oferta (A/B de hooks) · red vecina del mismo molde: Tesouros da Educação (7 ads, ≤1 d, «De R$ 197 por R$ 27», alfabetización) · longevidad por API, snapshot no verificado desde la nube. Ojo: 36 ads más cumplen 7 días entre hoy y mañana, pero hoy el piso es justo 10.
+- **Qué hacer:** modelar el pack «juegos imprimibles de lectura» a precio piso y llevarlo a IT (giochi stampabili per imparare a leggere, scuola primaria) y RO (jocuri printabile citire clasa pregătitoare); FR/DE también (jeux à imprimer lecture CP / Leselernspiele zum Ausdrucken). Alerta de avatar: mezcla padres («Seu filho descobre?») y docentes («Pronto para a sua turma»); si el dueño aplica la regla «padres no escalan», apuntar solo al ángulo docente.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1431150176749977)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Marca personal: página de marca («Brincar e Aprender»), sin persona en el nombre · Decisión: —
+
+**Señales del día BR (2026-12-16 mañana)**
+- Escala Certa: 5x2 (1539470362573767) 3/18 de 7+ (más viejo 10,4 d, 5 fechas): plantillas de «escala» tras el fin de la 6x1, producto no visible; Escala Nova Pequenos Negócios 0/3 (ráfaga hoy, «7 escalas prontas + conferidor»): tema de ventana laboral BR, re-medir ~12-20.
+- Academia Contable 5/13 de 7+ (planilla «folha 42 h pronta em Excel», USD): ya tiene tarjeta en ES (mapas-fiscales); sube el tema jornada 6x1/42 h.
+- Estudo Facilitado (830922636759577) 2/13 de 7+ («50 Passos Ilustrados de Forró», CapCut, magia; hobby): sin cohorte, hobby.
+- Lara Cabeleireira 0/15 (≤5,4 d, «Colorimetria 106 fórmulas R$ 15», 6 fechas): re-medir ~12-19; Elem Andrade 0/5 (calculadora de precificação, hoy); Tesouros da Educação 0/7 (hoy); UP Money 0/10 (hoy); Exames Laboratoriais Decodificados 0/4 (hoy).
+- Nexo Educação Digital y Evolua Digital (red «⭐4.9/5», creativo sin texto): ≥50 y 5 ads, cohorte 0 en los devueltos; Dicas Necessárias (WhatsApp «Receba no Whatsapp») ≥50, cohorte 0 en los devueltos.
+
 ### 🎯 150 mapas mentais para la prueba PRF 2027 — Léo Lima BR · `mapas-revision-por-concurso-br` · 2026-12-15 · sesión BR
 - **Qué es:** pack PDF de «150 mapas pra revisão do concurso da PRF 2027» (policía de carreteras), un solo creativo repetido; precio no visible (los ads salen en USD; vecinos del molde: Trilha da Aprovação «200 mapas PRF R$ 19,90»).
 - **Por qué es ganador:** cohorte 14/20 de 7+ días, un solo page_id (el más viejo ~16 d, 11-nov→hoy sin apagarse) · lote nuevo de 2 ads hoy y 6 de hace ~2 d (operador vivo, ≥3 fechas) · molde confirmado por otros operadores (Trilha da Aprovação 7 ads/2 de 7+, Take Estudos 6, Laura Amorim «Mapas da Lulu» 9/41 con persona) · longevidad por API, snapshot no verificado desde la nube.
