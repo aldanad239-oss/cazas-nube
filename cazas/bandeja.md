@@ -627,6 +627,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-16: nada que pase la vara (nuevo); se midieron 12 operadores EU por page_id. Señales: Giulia Ferraresi IT bajó a 8/34 de 7+ (antes ≥20/50; lote nuevo desde 12-09); Digital Books RO 0 activos (antes 10/31), Impulso Digital IT 0, La Mappa dell'Allegato A IT 1 ad; Espacio para Crecer RO 27/38 de 7+ (lote nuevo de 11 ads, ya con tarjeta); Kapidea IT 21/21 de 7+ (ECG/OSS + electricista = oficios, ya con tarjeta); Study Pages Co. sin ads en RO/IT/DE y FR 3 activos (1 de 7+); PrepMaster Digital Italia IT 932 est. ráfaga ≤2,5 d cohorte 0 (re-medir ~12-22); Studio Facile IT 503 est. «48 tavole illustrate» multitema (misma oferta de la tarjeta EN). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 EU 2026-12-15 tarde: nada que pase la vara; se barrió enti locali, polizia/carabinieri, ATA/docenti, concorsi RO, clones DE/FR y 8 conteos page_id. Señales: PrepMaster Digital Italia IT ráfaga multitema ≤14 h (2412 est., cohorte 0, molde Maestrías Digitales); La Mappa Assistente ASL 2027 IT 0/17 (≤5 d); Accademia Docenti IT 5 activos (≤2 de 7+, 9,90–24,90 €); Patente Semplice IT 6 ads «teoria in 40 pagine» (~9 d, <10); TeachCorner Concorsi = webinars (servicio); RO sin competidor digital de concursos.
 
 EU 2026-12-12: nada que pase la vara (nuevo); se midió Espacio para Crecer RO 34/34 (ya con tarjeta), Digital Books RO 10/31 (guía CAN/OBD de taller = oficios excluido), Martina Rossi IT 50/50 (sin cambio), ASMEL IT 0/14, Edulabs RO 0/45, Master Vault RO 4/4.
