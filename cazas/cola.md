@@ -163,7 +163,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
-| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 12-12: 0/50 de 283 (≤2,3 d), país nuevo GB (GCSE Maths/KS3 History); re-medir ~12-16 · 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 · 12-05: 0/310 (50 devueltos ≤1,2 d; ALL OF MATH IN 120 MAPS, Texas History, Chemistry); re-medir ~12-08 |
+| Maestrías Digitales | 1242730725591726 | US/GB/NZ | EN: 12-16: ≥44 de 7+ (tarjeta; partiendo por `math` 36/50 y `personal finance` 8/10; más viejo ~20 d; 117 activos); re-medir ~12-23 · 12-12: 0/50 de 283 (≤2,3 d), país nuevo GB (GCSE Maths/KS3 History); re-medir ~12-16 · 0/279 el 12-02 (ads de 11-30, ~2 d); «ALL OF <materia> IN 100 MAPS»; re-medir ~12-07 · 12-05: 0/310 (50 devueltos ≤1,2 d; ALL OF MATH IN 120 MAPS, Texas History, Chemistry); re-medir ~12-08 |
 | The Ascent Club | 102421131594782 | US/GB/NZ | EN: 0/432 el 12-02; planes de práctica deportiva + guías de diagnóstico (mucho hobby/oficio); re-medir ~12-07 |
 | Smarter Guides HQ | 1459644813890377 | US/GB/NZ | EN: 0/55 el 12-02, los más viejos del 11-28; guías «drawn» de examen (RRP, CHHA, CPT, PTCE, dental nurse GB, AAT FAPS); re-medir ~12-06 · 12-05: 0/90 (≤1,6 d; PTCE 5 ads de ~5,9 d); lotes 12-03/04 cumplen 7 d ~12-10 |
 | Digital Accademy | 304351576094657 | US | EN: 39/45 con `exam` el 12-02 (tarjeta); tanda nueva de 6 ads (SAFE MLO, EA, CFP) · 12-05: ≥24/92 de 7+ d, 8 ads de hoy; pivota a VA benefits/familia (tarjeta 12-01 sigue vigente) |
@@ -186,7 +186,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Farmácia Mapeada | 105693778467803 | BR | ≥31/50 de 7+ el 12-05 (165 activos, el más viejo ~136 d); «Guia Prático da Dispensação de Controlados 2ª ed. 2026», Portaria 344, mapas EBSERH; molde en descartados (FR 🔴): solo vigilar, sin tarjeta; re-medir ~12-19 |
 | Joneson Paz Psicologia | 1076193125583247 | BR | 40/40 de 7+ el 12-10 (tarjeta); «Domine Psicopatologia ⭐ 4,9»; sin ads nuevos desde 12-03; re-medir ~12-17 |
 | Planuppro | 101376582798836 | US/GB/NZ | EN: 30/36 de 7+ el 12-12 (tarjeta 12-11); bundle gestión de obra; re-medir ~12-19 |
-| Study Pages Co. | 1385043808036718 | US/GB/NZ | EN: 87 activos el 12-12, ≥12 de 7+ con `exam` el 12-10 (tarjeta); filtrar con `search_terms: exam`; re-medir ~12-16 |
+| Study Pages Co. | 1385043808036718 | US/GB/NZ | EN: 12-16: ≈29/49 de 7+ con `exam` (más viejo ~25 d); re-medir ~12-30 · 87 activos el 12-12, ≥12 de 7+ con `exam` el 12-10 (tarjeta); filtrar con `search_terms: exam`; re-medir ~12-16 |
 
 ## Rotación vigente
 
@@ -209,7 +209,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-16 (mañana, 06:40) | EN | C operadores (miércoles; re-medir vencidas Maestrías, Study Pages Co., Smarter Guides) | — | en curso | en curso | sin cambio |
+| 2026-12-16 (mañana, 06:40) | EN | C operadores (miércoles; re-medir vencidas Maestrías, Study Pages Co., Smarter Guides) | — | 7 conteos page_id (Maestrías ×3 con `math`/`personal finance`, Study Pages Co. `exam`, Smarter Guides `exam`, LifeTrove `binder` y `Black Friday`) | 1 tarjeta (Maestrías Digitales ≥44 de 7+, antes 0/50); 3 señales (Study Pages ≈29/49, LifeTrove ≥16 posible físico, Smarter Guides 0/50 ≤1,4 d); ver RAW `2026-12-16-en-C-operadores` | sin cambio de estado |
 | 2026-12-15 (tarde, 18:50) | EU | B perforar (martes tarde; superficial EU más viejo libre: mapas-concursos-publicos-it, última toca EU 12-04) | mapas-concursos-publicos-it | mappe concettuali concorso enti locali, schemi concorso polizia carabinieri pdf, concorso scuola ATA mappe, hărți mentale concurs (RO), Mind Maps/Concours (DE+FR) = 0; concorso, mappe concettuali, quiz concorso, concurs (RO), riassunti schemi pdf, teoria patente + 8 conteos page_id | 0 tarjetas; 6 señales; ver RAW `2026-12-15-eu-B-mapas-concursos-publicos-it-tarde` | superficial |
 | 2026-12-15 (tarde, 18:45) | ES | B perforar (todos los nodos ES tocados o sin acción; se perfora el superficial más viejo con acción B: Chile/Perú prevención, NOM-035) | seguridad-e-higiene-capacitacion | prevención riesgos laborales pdf, NOM-035 formatos, matriz IPERC (0), SG-SST plantillas, seguridad industrial formatos, reglamento interno formatos, ISO 45001 (ALL) + 4 conteos page_id | 0 tarjetas (RH en Regla MX 20/30 de 7+ pero oferta no visible por API; Media Center México packs $99 6/50; Inspección Lista 3/9); 3 señales; ver RAW `2026-12-15-es-B-seguridad-e-higiene-capacitacion-tarde` | superficial |
 | 2026-12-15 (tarde, 18:35) | EN | B perforar (martes tarde; virgen EN más viejo libre; guias-visuales-oficios-us se salta por oficios-de-obra) | kits-herencia-familia-us | estate planning checklist, if I die binder, emergency binder, family organizer printable + 9 conteos page_id (Family Folder US/GB+NZ, My Estate Kit, LifeTrove ×2, In Good Order, Living Trust Guide, MCA Academy) | 1 tarjeta (The Family Folder 24/44 US); 5 señales; ver RAW `2026-12-15-en-B-kits-herencia-familia-us-tarde` | superficial |

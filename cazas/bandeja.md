@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «ALL OF MATH IN 120 MAPS» (+ GCSE/US History/Personal Finance) — Maestrías Digitales US/GB/NZ · `mapas-mentales-pdf` · 2026-12-16 mañana · sesión EN
+- **Qué es:** biblioteca de mapas mentales visuales por materia para estudiantes («ALL OF GCSE MATHS IN 120 MAPS», «KS3 & GCSE History in 100 maps», «ALL OF PERSONAL FINANCE IN 80 MAPS», «ALL OF GRAMMAR IN 55 MAPS»); oferta vista en el copy: «$27 Today Instead of $135»; formato de entrega no visible por API.
+- **Por qué es ganador:** cohorte ≥44 de 7+ días activos (US+GB+NZ combinados, un solo page_id; piso: 117 activos, la API devuelve los 50 más nuevos, se contó partiendo por `math` 36/50 y `personal finance` 8/10) · creados en ≥6 fechas distintas del 11-26 al 12-05, más ads nuevos de hoy (operador vivo) · el 12-12 medía 0/50 (ráfaga ≤2,3 d): la ráfaga maduró · nombre de página = marca, sin cara en los títulos · un solo molde repetido por materia («ALL OF <materia> IN N MAPS»).
+- **Qué hacer:** modelar el molde «todo <materia> en N mapas» (PDF de mapas ilustrados, precio ancla $135 → $27) con materias de examen escolar; llevar a DE (Abitur/Realschule: Mathe, Geschichte) y FR (brevet/bac: maths, histoire), IT como segunda opción; la rama «Personal Finance» sirve como producto de adulto. Ignorar «Sermon PowerPoints» (religión) y «200 PVC Pipe Projects» (oficios), que están en la misma página.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1242730725591726) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1242730725591726) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1242730725591726) (desglose por país no medido: conteo combinado)
+- **Landing:** no verificado desde la nube: verificar en la PC (qué se entrega, precio real, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT por probar; RO sin medir).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-16 mañana):
+- Study Pages Co. (1385043808036718): con `exam` ≈29/49 de 7+ (más viejo ~25 d; Series 65, CFP, ASWB, MBE, SIE, PMHNP, CPC, CISSP, OTR), 20 ads nuevos de 12-14/15; refuerza la tarjeta del 12-10, sin tarjeta nueva.
+- LifeTrove (412976791897772): partiendo por `Black Friday`/`Peace of Mind` salen ≥16 ads de 7+ (más viejo ~8,1 d, 20 en la partición); cohorte real ≥16, pero el producto («The LifeTrove», «If I Die Binder») puede ser un libro/carpeta físico: verificar en la PC antes de tarjeta; mismo molde que Family Folder y My Estate Kit.
+- Smarter Guides HQ (1459644813890377): `exam` devuelve 0/50 de 7+ (los 50 más nuevos, ≤1,4 d: CBLE, Welder to Inspector, Ventilator Logic, N10-009, Drone rules UK, Flyer ID); ya tiene tarjeta, sin cambio.
+
 ### 🎯 Family Folder («If I go first, would she know where anything is?») — The Family Folder US · `kits-herencia-familia-us` · 2026-12-15 tarde · sesión EN
 - **Qué es:** kit/carpeta descargable para que la familia sepa dónde están documentos, cuentas y claves si falta uno de los dos («Would your kids know where anything is?», «She found all 26 in 17 minutes»); precio y entregable no visibles por API.
 - **Por qué es ganador:** cohorte 24 de 7+ días / 44 activos (US, un solo page_id; GB/NZ: 0) · creados en 9 fechas distintas del 11-30 al 12-14 (20 nuevos de 12-14, operador vivo) · 8-10 ángulos de copy repetidos en variantes · nombre de página = producto, sin cara en los títulos · antes (12-05) medía 0-2 de 7+: la ráfaga maduró.

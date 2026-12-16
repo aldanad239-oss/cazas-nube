@@ -108,3 +108,5 @@
 
 ## [2026-12-15] caza-auto | ES B perforar seguridad-e-higiene-capacitacion (tarde) → 0 candidatos a bandeja
 ## [2026-12-15] caza-auto | EU B perforar mapas-concursos-publicos-it (tarde) → 0 candidatos a bandeja
+
+## [2026-12-16] caza-auto | EN C operadores → 1 candidatos a bandeja
