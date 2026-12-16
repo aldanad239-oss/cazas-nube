@@ -430,6 +430,22 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit TCC «Listo para la Sesión» (fichas para psicólogos) — Consulta Clara CO/ES-bloque · `fichas-psicologia-visual-es` · 2026-12-16 mañana · sesión ES
+- **Qué es:** kit de fichas de TCC (terapia cognitivo-conductual) imprimibles/PDF para que el psicólogo clínico llegue con la sesión armada; creativos «Kit TCC Listo para la Sesión» y «De lo que dice el paciente a la ficha justa». Precio y formato exacto: no visibles por API.
+- **Por qué es ganador:** cohorte ≥49/50 ads con 7+ días activos de un solo page_id (374 activos estimados en el bloque, 166 solo CO con «kit TCC»; el más viejo ~11,5 d, lotes creados 12-02, 12-04, 12-06 y 12-08, o sea operador vivo y escalando) · página con nombre de marca, sin cara de persona · **red de clones nueva en 48-72 h** (Edith García 9, Consultorio Pro App 14, Sesión Lista 8, Download Studio 6, Educa Mentes 3, Bioma Lívido 4, Brújula TCC 10, Mentalimon 10 PEN, Edu market digital ≥40: todos cohorte 0) = la demanda se está copiando ya.
+- **Qué hacer:** modelar tal cual: pack de 90-250 fichas TCC por problema (ansiedad, depresión, adolescentes, infantil) + bonos, ticket bajo; ángulo «de la frase del paciente a la ficha justa». Par fuente ES → destino **RO / FR / DE** (psicólogos clínicos sin kit digital nativo); en IT con cautela: molde «Sedute Pronte» (fichas para sesión) ya está en lista negra por muchos IC y pocas ventas.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1480969478433137
+- **Landing:** embudo no verificado desde la nube (la API no trae URL de destino): verificar en la PC qué vende, a qué precio y si es checkout/VSL/WhatsApp antes de decidir. Moneda de los ads BRL (la moneda no dice el país).
+- Score n/4 (sin embudo verificado, provisional) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API: 49 de 50 con 7+ d; ≥3 fechas de creación distintas; ≥1 creado en los últimos 30 d).
+
+ES 2026-12-16 mañana — **Señales del día ES**
+- Dra Elena Neuro (1470812336112728): «ATLAS VISUAL + 9 BONOS» (neurociencia/psicología), 13/26 de 7+ (más viejo ~9 d), pero nombre de persona «Dra» → posible marca personal; misma oferta que Bianca Ferrer (PEN). Verificar en la PC si hay cara; sin tarjeta.
+- Psicoideas Recursos Digitales (1497714856754943, COP): kits psicología clínica/neuropsicología/test/trabajo social, 6/13 de 7+; hermana Psicologia & Recursos 2025 (469568772899568) 6/6 de 7+ (40-60 d). Ninguna llega a 10; re-medir ~12-23.
+- Ráfagas con cohorte 0 (≤4 d): Fenix Library «Psiquiatría MIR y EIR dibujada» (48 ads, creados 12-15), Psicología en Fichas «220 fichas DSM-5-TR» (11, ayer), Zatori «Fichas DSM-5-TR y CIE-11», Psicología en Mapas «182 trastornos» (3), Roberta Lima «207 Tarjetas Visuales de Neurociencia» (2/13), Tu Vida Organizada «250 fichas de salud mental».
+- Profe Mariel Rodriguez (1356242177579570): «Psicoanálisis Esquematizado», 5/10 de 7+, persona con nombre → sin tarjeta.
+- Listo para Usar (Lacan en 85 mapas) y Atlas Digital/Megapack Digital siguen sin cohorte; re-medir ~12-22.
+
 ES 2026-12-15 tarde: nada que pase la vara; se barrió seguridad-e-higiene (prevención riesgos laborales, NOM-035 formatos, IPERC, SG-SST, reglamento interno, ISO 45001).
 
 **Señales del día ES (2026-12-15 tarde)**
