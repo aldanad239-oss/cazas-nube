@@ -102,3 +102,4 @@
 ## [2026-12-12] caza-auto | ES B perforar kits-oficina-laofi-es → 0 candidatos a bandeja
 
 ## [2026-12-12] caza-auto | EU C agenda → 0 candidatos a bandeja
+## [2026-12-15] caza-auto | EN B perforar kits-herencia-familia-us (tarde) → 1 candidato a bandeja

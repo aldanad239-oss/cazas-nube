@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Family Folder («If I go first, would she know where anything is?») — The Family Folder US · `kits-herencia-familia-us` · 2026-12-15 tarde · sesión EN
+- **Qué es:** kit/carpeta descargable para que la familia sepa dónde están documentos, cuentas y claves si falta uno de los dos («Would your kids know where anything is?», «She found all 26 in 17 minutes»); precio y entregable no visibles por API.
+- **Por qué es ganador:** cohorte 24 de 7+ días / 44 activos (US, un solo page_id; GB/NZ: 0) · creados en 9 fechas distintas del 11-30 al 12-14 (20 nuevos de 12-14, operador vivo) · 8-10 ángulos de copy repetidos en variantes · nombre de página = producto, sin cara en los títulos · antes (12-05) medía 0-2 de 7+: la ráfaga maduró.
+- **Qué hacer:** modelar la «carpeta de la familia» (qué papeles, cuentas y claves reunir y dónde) como PDF/plantilla; llevar a IT/FR/DE como organizador de documentos del hogar (no asesoría legal); gemelo de My Estate Kit (tarjeta del 12-05), mismo molde, otro operador.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=487465484456721) · GB: 0 · NZ: 0
+- **Landing:** no verificado desde la nube: verificar en la PC (producto, precio, si hay cara) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a IT y FR (RO/DE por probar).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-15 tarde):
+- LifeTrove (412976791897772): 232 activos, «My "If I Die" Binder» / The Life Book con 65 % off (Holiday Sale); solo se ven 4 ads de 7+ en la ventana de 50 (floor) → cohorte real sin confirmar, re-medir ~12-19; mismo molde estate binder.
+- In Good Order (1590923420760554): 10/10 creados 12-14, cohorte 0; clon del molde («Your kids won't know to look»); re-medir ~12-21.
+- The Living Trust Guide (1491657184022352): 9 de 7+ / 20 activos (worksheets de living trust), a 1 de la vara; re-medir ~12-19.
+- My Estate Kit (1091977304009213): 69 activos, cohorte ≥30 de 7+ en la ventana de 50; ya con tarjeta del 12-05, sin cambio.
+- MCA Academy (1420662637791497): 56 activos en EUR, mezcla genealogía/canasta/estate plan, cohorte 0, hobby; se ignora.
+
 EN 2026-12-12 (mañana, C agenda): nada que pase la vara; se siguieron por page_id Maestrías Digitales, Smarter Guides HQ, Digital Accademy, Studio Facile, Excelbychris, The Ascent Club, Planuppro y Study Pages Co.
 
 Señales del día EN (2026-12-12 mañana):
