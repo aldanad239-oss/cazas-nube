@@ -401,6 +401,13 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-15 tarde: nada que pase la vara; se barrió seguridad-e-higiene (prevención riesgos laborales, NOM-035 formatos, IPERC, SG-SST, reglamento interno, ISO 45001).
+
+**Señales del día ES (2026-12-15 tarde)**
+- RH en Regla MX (1415416198323881): 20/30 de 7+ (más viejo ~25 d, operador vivo) pero sin título ni copy por API; probable kit de formatos RH/NOM-035 → verificar en la PC qué vende; si es kit PDF/Excel con precio, sería tarjeta.
+- Media Center México (102603028861491): megapacks multi-SKU «$99» (jurídico, psicología, nutrición, +2.500 libros PDF); solo 6/50 de 7+ visibles, molde pack-de-todo; sin tarjeta.
+- Inspección Lista MX: 3/9 de 7+ (ráfaga de «6 papeles por norma, NOM-035, STPS»); re-medir ~12-22.
+
 ES 2026-12-12 mañana: nada que pase la vara; se barrió kits-oficina (LaOfi, OMNIA, Descarga Aqui, Aventuras Educativas, Donatella Estudio) con 9 keywords + 4 conteos por page_id.
 
 **Señales del día ES (2026-12-12 mañana)**

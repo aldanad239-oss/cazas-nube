@@ -105,3 +105,5 @@
 ## [2026-12-15] caza-auto | EN B perforar kits-herencia-familia-us (tarde) → 1 candidato a bandeja
 
 ## [2026-12-15] caza-auto | BR B perforar mapas-revision-por-concurso-br → 1 candidatos a bandeja
+
+## [2026-12-15] caza-auto | ES B perforar seguridad-e-higiene-capacitacion (tarde) → 0 candidatos a bandeja
