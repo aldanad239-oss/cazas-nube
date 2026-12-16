@@ -192,6 +192,19 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 150 mapas mentais para la prueba PRF 2027 — Léo Lima BR · `mapas-revision-por-concurso-br` · 2026-12-15 · sesión BR
+- **Qué es:** pack PDF de «150 mapas pra revisão do concurso da PRF 2027» (policía de carreteras), un solo creativo repetido; precio no visible (los ads salen en USD; vecinos del molde: Trilha da Aprovação «200 mapas PRF R$ 19,90»).
+- **Por qué es ganador:** cohorte 14/20 de 7+ días, un solo page_id (el más viejo ~16 d, 11-nov→hoy sin apagarse) · lote nuevo de 2 ads hoy y 6 de hace ~2 d (operador vivo, ≥3 fechas) · molde confirmado por otros operadores (Trilha da Aprovação 7 ads/2 de 7+, Take Estudos 6, Laura Amorim «Mapas da Lulu» 9/41 con persona) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el pack «N mapas por prueba» para policía de tráfico y llevarlo a IT (concorso Polizia Stradale / Polizia di Stato) y RO (Poliția Rutieră); 150 mapas + oferta cerrada con examen fechado. Antes, mirar en la PC si hay cara/persona detrás de «Léo Lima».
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1393637773840128)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Marca personal: página con nombre de persona, sin texto de cara en los títulos; confirmar en la PC · Decisión: —
+
+**Señales del día BR (2026-12-15 tarde)**
+- Laura Amorim (504490326587190): «Mapas da Lulu» (46 disciplinas ~R$ 13 c/u, TJSP/PRF/Receita), 9/41 de 7+ (a 1 de la vara) pero marca personal («Aprovada na SEFAZ»); no tarjeta.
+- Trilha da Aprovação (1483941981473864): «200 mapas PRF / 193 PM SP R$ 19,90», 7 activos, 2 de 7+ (~18 d); re-medir.
+- Rota Visual da Aprovação Policial 0/4, Take Estudos 0/6 (más viejo ~4,3 d, OAB 154 mapas / policía 120 mapas), Edital Mapeado 0/9 (INSS, <1 d), Caterina Alejo 0/5 (Direito, ~1 d): clones del molde, cohorte 0; Aprovado Bizurado ≥17 ads de <1 d (estrellas «4,9/5», USD), producto sin identificar.
+
 BR 2026-12-12: nada que pase la vara; se barrió `guia prático pdf`, `ebook completo`, `material digital`, `acesso vitalício`, `mapas mentais` y 11 conteos por page_id (todo ≤5 d, cohorte 7+ = 0).
 
 **Señales del día BR (2026-12-12)**
