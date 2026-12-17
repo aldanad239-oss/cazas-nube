@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-16 tarde: nada que pase la vara; se barrió `planners-2027-imprimibles` (nursing/real estate/freelancer/teacher planner, planner bundle printable pdf, 2027 planner, business planner digital download, + 4 conteos page_id). Señales: Commit30 (497100157108794) 16/25 de 7+ pero planners/journals físicos y fitness → no tarjeta; Caregiver's Medical Planner 2027 0/4 ($17, ≤1 d, re-medir ~12-24); Season Suite Studio 73 plantillas Canva para limpieza ≤1 d.
+
 ### 🎯 «ALL OF MATH IN 120 MAPS» (+ GCSE/US History/Personal Finance) — Maestrías Digitales US/GB/NZ · `mapas-mentales-pdf` · 2026-12-16 mañana · sesión EN
 - **Qué es:** biblioteca de mapas mentales visuales por materia para estudiantes («ALL OF GCSE MATHS IN 120 MAPS», «KS3 & GCSE History in 100 maps», «ALL OF PERSONAL FINANCE IN 80 MAPS», «ALL OF GRAMMAR IN 55 MAPS»); oferta vista en el copy: «$27 Today Instead of $135»; formato de entrega no visible por API.
 - **Por qué es ganador:** cohorte ≥44 de 7+ días activos (US+GB+NZ combinados, un solo page_id; piso: 117 activos, la API devuelve los 50 más nuevos, se contó partiendo por `math` 36/50 y `personal finance` 8/10) · creados en ≥6 fechas distintas del 11-26 al 12-05, más ads nuevos de hoy (operador vivo) · el 12-12 medía 0/50 (ráfaga ≤2,3 d): la ráfaga maduró · nombre de página = marca, sin cara en los títulos · un solo molde repetido por materia («ALL OF <materia> IN N MAPS»).

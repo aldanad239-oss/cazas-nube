@@ -114,3 +114,5 @@
 ## [2026-12-16] caza-auto | BR A huella → 1 candidatos a bandeja
 
 ## [2026-12-16] caza-auto | ES B perforar fichas-psicologia-visual-es → 1 candidatos a bandeja
+
+## [2026-12-16] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 0 candidatos a bandeja
