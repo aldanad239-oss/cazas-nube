@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías visuales «6 volúmenes + 5 bonos» por oficio técnico/industrial — Smart Digital US/GB/NZ · `guias-visuales-industria-us` · 2026-12-17 mañana · sesión EN
+- **Qué es:** biblioteca de guías visuales ilustradas por tema técnico («Understand the Whole BESS Site», «The Visual Mine Lab Reference», «6 Visual Volumes on Marine Surveying», «Understand Your Water Network»…), cada una «6 volúmenes + 5 bonos»; PDF digital. Precio no visible en el copy.
+- **Por qué es ganador:** cohorte ≥13 de 7+ días activos / 58 activos (un solo page_id, US+GB+NZ combinados; piso, la API devuelve los 50 más nuevos) · más viejo ≈13,5 d · creados en ≥5 fechas distintas y lote nuevo de 12 ads el 12-15 (operador vivo) · sin cara ni nombre propio · un segundo operador con el mismo molde (Central Pack 9/76, a 1 de la vara; probable misma red).
+- **Qué hacer:** modelar el molde «<oficio técnico> en 6 volúmenes visuales + 5 bonos» con temas de planta/laboratorio/mantenimiento; destino sugerido DE y FR (técnicos de planta y laboratorio), IT segunda opción, RO sin medir. ⚠️ Revisar antes de decidir si la rama cae en «oficios-de-obra-y-taller» (la mayoría son operación de plantas y laboratorios, pero hay temas como grounding/bonding y movimiento de tierras).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1383014634885117) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1383014634885117) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1383014634885117)
+- **Landing:** no verificado desde la nube: verificar en la PC (qué se entrega, precio real, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT por probar; RO sin medir).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-17 mañana):
+- Central Pack (1178523422005192): mismo molde que Smart Digital (coal prep, hot tapping, batch plant, landfill, flour mill, piling…), 9 de 7+ / 76 activos (piso): a 1 de la vara; re-medir ~12-19.
+- Visual Exam Guide (1317896314744830): «The ASVAB Math Shortcut Guide — $10», 2 de 7+ / 7 activos; precio piso $10, cohorte muy lejos.
+- Business Explained (105964635528739) y Your Consulting Management Guide (1097413493462052): «Instant PDF Download» / «All 70 Products for $99 (Was $659)», ráfaga ≤1 d; molde en `descartados.md` (negocios), sin tarjeta.
+- Skillsheet Books (1547865888403227): 467 est., ráfaga ≤16 h de guías «Illustrated + 2 bonus books»; temas hobby/taller (RC, jon boat, hot rod, guitarra), fuera por exclusión.
+- Integrity Health (1473754202495647): «300+ visual maps» de fisioterapia, 0/8 de 7+ (más viejo ≈5,6 d); re-medir ~12-24.
+
 EN 2026-12-16 tarde: nada que pase la vara; se barrió `planners-2027-imprimibles` (nursing/real estate/freelancer/teacher planner, planner bundle printable pdf, 2027 planner, business planner digital download, + 4 conteos page_id). Señales: Commit30 (497100157108794) 16/25 de 7+ pero planners/journals físicos y fitness → no tarjeta; Caregiver's Medical Planner 2027 0/4 ($17, ≤1 d, re-medir ~12-24); Season Suite Studio 73 plantillas Canva para limpieza ≤1 d.
 
 ### 🎯 «ALL OF MATH IN 120 MAPS» (+ GCSE/US History/Personal Finance) — Maestrías Digitales US/GB/NZ · `mapas-mentales-pdf` · 2026-12-16 mañana · sesión EN
