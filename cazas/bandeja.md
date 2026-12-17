@@ -208,6 +208,21 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas visuais por concurso (TRT, SEFAZ, Cofen, profesor) — Editora Amaral BR · `atlas-visual-saude-br` · 2026-12-17 · sesión BR
+- **Qué es:** un PDF de «N mapas visuais» por edital (207-477 mapas: TRT-4/5/8/23/MG/PR, SEFAZ-BA/RS/TO, Receita Federal, Banco Central, SP Águas, Oficial de Justiça, Cofen/enfermería, profesor SP/MS/DF); precio no dicho en el copy; entrega por «Comente "TRTMG" que te envio!» (comentario → DM).
+- **Por qué es ganador:** cohorte ≥50 de 7+ días sobre 396 activos (piso; conté por particiones `edital`/`Atlas Aprovação`/`Cofen` y deduplicé por id), un solo page_id · más viejo ~34 d · creados en ≥10 fechas (11-14 → 12-16) con ads nuevos esta semana (operador vivo) · un SKU por convocatoria = fábrica multi-SKU · Cofen: 10 ads de ~18 d + 5 de 4 d.
+- **Qué hacer:** modelar «mapas visuales por convocatoria» y llevarlo a IT (concorsi pubblici: enti locali, sanità/infermieri, scuola) y RO (concurs: administrație, sănătate); FR/DE solo si hay concours/Beamtenprüfung equivalente. Ojo: mismo molde que Resumos Animados, Marcelomapas, Mapas da Guarda y Léo Lima (ya con tarjeta); esta es la fábrica más grande vista. Arrancar con el SKU enfermería (Cofen).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=853350331205167)
+- **Landing:** WA/DM: ficha reconstruida — vende: mapas por edital en PDF · promesa: «el edital en 327 páginas / 257 mapas, un tema por página» · precio dicho: n/d · no se sabe: precio, entrega, garantía, escalera → n/e.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Marca personal: página de editorial, sin persona · Decisión: —
+
+**Señales del día BR (2026-12-17 mañana)**
+- Conhecimento Simplificado (1393105797220057): fichas a R$ 2,99 (diluição, exames lab, ECG), 5/10 de 7+ (más viejo ~19 d); a 5 de la vara, re-medir ~12-24.
+- Universo Laboratorial (1367688956422784): «APENAS R$ 10» (exames laboratoriais), 4/7 de 7+ (más viejo ~10 d); re-medir ~12-24.
+- Biblioteca Prática (102068981572025): hemodiálise «Atlas Visual», 0/26 (≤5,6 d, lote nuevo 12-16/17); Nefro Visual 1/12 mismo tema (clones); re-medir ~12-24.
+- Atlas de Bolso do ECG (1431298006744133) 0/7 (≤3 d) y Mapas Visuais & ilustrados «Atlas Visual de Bolso da Enfermagem» (lote de hoy): sin cohorte nueva.
+- Instrumentação cirúrgica: 690 resultados, casi todo cursos técnicos (servicio); Mesa Pronta «150 cirurgias em mapas visuais» 0/2; semiologia = 0.
+
 ### 🎯 Guías de bolsillo PDF para médicos (UBS/UPA/ECG/pediatría) a R$ 67 — Medicos do Futuro BR · `guias-prescricao-medicina-br` · 2026-12-16 tarde · sesión BR
 - **Qué es:** catálogo de guías clínicas «de Bolso» en PDF/celular para el médico en ejercicio (UBS de Bolso 2027 «R$ 67,00 pelo guia completo», 65 págs. nuevas, 11 modelos + 40 protocolos, 6 fluxogramas; Endocrinologia, Pediatria, ECG, Antibióticos, Dermatoses, Guia da UPA); embudo no visto.
 - **Por qué es ganador:** cohorte ≥16 de 7+ días sobre 83 activos (piso: la API corta en 50, conté por particiones «de Bolso» 8/36 + «Guia» 6 + ECG/PS 2), un solo page_id; más viejo ~43 d; creados en ≥6 fechas (11-04 → 12-14) y ads nuevos el 12-14 (operador vivo) · 3+ guías testeadas a la vez y ángulo «plantón/UPA/UBS» · imitación en curso: Medicina Ativa copia «Guia de ECG R$ 67» hoy.
