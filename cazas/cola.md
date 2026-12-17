@@ -215,6 +215,7 @@ La corrida de la tarde siempre es **B perforar** (lo dice `cazas/nube/NUBE.md` �
 Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de cazar (con «en curso») y
 la completa al terminar.
 
+| 2026-12-16 (tarde, 18:50) | EU | B perforar (miércoles tarde; superficial EU más viejo libre: ventilacion-mecanica-pdf, última toca 12-05) | ventilacion-mecanica-pdf | en curso | — | — |
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-16 (tarde, 18:45) | ES | B perforar (miércoles tarde; virgen recursos-consultorio-es tocado 12-11 <7 d; superficial ES más viejo libre con acción B pendiente, nunca perforado) | mapas-oposiciones-es | oposiciones policía temario, oposiciones esquemas pdf, oposiciones enfermería SES, oposiciones docentes esquemas (0), temario dibujado, oposición justicia resúmenes pdf (0), concurso docente temario pdf (LatAm) + 6 conteos page_id (FemBooks ×2, Página a Página ×4) | 1 tarjeta (FemBooks ≥35/37 + Página a Página ≥28/86, temarios de oposición en esquemas); 5 señales; ver RAW `2026-12-16-es-B-mapas-oposiciones-es-tarde` | superficial |
