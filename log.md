@@ -125,3 +125,5 @@
 ## [2026-12-17] caza-auto | BR B perforar atlas-visual-saude-br → 1 candidatos a bandeja
 ## [2026-12-17] caza-auto | EN A huella → 1 candidatos a bandeja
 ## [2026-12-17] caza-auto | ES C operadores → 0 candidatos a bandeja
+
+## [2026-12-17] caza-auto | EU A huella → 0 candidatos a bandeja
