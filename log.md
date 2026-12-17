@@ -120,3 +120,4 @@
 ## [2026-12-16] caza-auto | BR B perforar guias-prescricao-medicina-br (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-16] caza-auto | ES B perforar mapas-oposiciones-es (tarde) → 1 candidatos a bandeja
+## [2026-12-16] caza-auto | EU B perforar ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja

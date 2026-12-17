@@ -659,6 +659,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-16 tarde: nada que pase la vara; se barrió ventilazione/ventilație, farmaci d'urgenza, BLS/ALS, scale infermieristiche, radiologia, anestesia, ecografie y 7 conteos page_id. Señales: Rezident în Radiologie RO 4 activos de 6,4 d (re-medir ~12-20); SmartNotes Lab IT/DE «Anestesia Kompass» ráfaga multipaís (3/27 con 7+ d); Salud Didáctica RO 10 activos lote único 12-14 (manuales para médicos); Fenix Library RO 0/50 (ráfaga ≤2 d, redes/incendio = oficios excluido).
+
 EU 2026-12-15 tarde: nada que pase la vara; se barrió enti locali, polizia/carabinieri, ATA/docenti, concorsi RO, clones DE/FR y 8 conteos page_id. Señales: PrepMaster Digital Italia IT ráfaga multitema ≤14 h (2412 est., cohorte 0, molde Maestrías Digitales); La Mappa Assistente ASL 2027 IT 0/17 (≤5 d); Accademia Docenti IT 5 activos (≤2 de 7+, 9,90–24,90 €); Patente Semplice IT 6 ads «teoria in 40 pagine» (~9 d, <10); TeachCorner Concorsi = webinars (servicio); RO sin competidor digital de concursos.
 
 EU 2026-12-12: nada que pase la vara (nuevo); se midió Espacio para Crecer RO 34/34 (ya con tarjeta), Digital Books RO 10/31 (guía CAN/OBD de taller = oficios excluido), Martina Rossi IT 50/50 (sin cambio), ASMEL IT 0/14, Edulabs RO 0/45, Master Vault RO 4/4.
