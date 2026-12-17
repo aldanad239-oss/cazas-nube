@@ -208,6 +208,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías de bolsillo PDF para médicos (UBS/UPA/ECG/pediatría) a R$ 67 — Medicos do Futuro BR · `guias-prescricao-medicina-br` · 2026-12-16 tarde · sesión BR
+- **Qué es:** catálogo de guías clínicas «de Bolso» en PDF/celular para el médico en ejercicio (UBS de Bolso 2027 «R$ 67,00 pelo guia completo», 65 págs. nuevas, 11 modelos + 40 protocolos, 6 fluxogramas; Endocrinologia, Pediatria, ECG, Antibióticos, Dermatoses, Guia da UPA); embudo no visto.
+- **Por qué es ganador:** cohorte ≥16 de 7+ días sobre 83 activos (piso: la API corta en 50, conté por particiones «de Bolso» 8/36 + «Guia» 6 + ECG/PS 2), un solo page_id; más viejo ~43 d; creados en ≥6 fechas (11-04 → 12-14) y ads nuevos el 12-14 (operador vivo) · 3+ guías testeadas a la vez y ángulo «plantón/UPA/UBS» · imitación en curso: Medicina Ativa copia «Guia de ECG R$ 67» hoy.
+- **Qué hacer:** modelar una guía clínica de bolsillo de atención primaria (consulta, prescripción de referencia, protocolos) y llevarla a IT (guida tascabile per il medico di base / guardia medica) y RO (ghid de buzunar pentru medicul de familie); FR/DE solo tras verificar el embudo: hay moldes de salud estudiantil descartados (Farmácia Mapeada FR, ProMind IT) y el contenido clínico exige revisión médica local.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=110564358118874)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Marca personal: página de marca («Medicos do Futuro»), sin persona · Decisión: —
+
+**Señales del día BR (2026-12-16 tarde)**
+- Camila R (1384001198122660): 36 activos, 0 de 7+ (≤1 d); red multinicho de «Fichas/Modelos» (laudos, POPs, escalas, 6x1) que mezcla religión y música (excluidos): se ignora salvo el tema laudos/POPs de enfermería, re-medir ~12-23.
+- Dra Ana Esteves Pediatra 1/10 de 7+ («Pediatria Fácil», prescripciones prontas + calculadoras + app): re-medir ~12-23.
+- Laura Mendes/Ideia Fácil 2/13 (R$ 9,70 «250 Mapas + 36 Apostilas», APH): sin cohorte.
+- Medicina Ativa: «Guia de ECG para médicos R$ 67» (1 ad hoy), copia de Medicos do Futuro: observar.
+
 ### 🎯 Pack de juegos imprimibles de lectura/alfabetización a R$ 10 — Brincar e Aprender BR · `huella-material-digital` · 2026-12-16 · sesión BR
 - **Qué es:** pack PDF imprimible («chega no e-mail, você imprime») de juegos de cartas/lectura para alfabetizar (detective das palavras, «uma carta por dia»), precio en el creativo R$ 10 y R$ 14,90 (dos escalones de precio en los ads); embudo no visto.
 - **Por qué es ganador:** cohorte 10/50 de 7+ días (piso: la API corta en 50; est. 58 activos), un solo page_id; más viejo ~10,4 d; lotes creados en 4 fechas distintas (12-05, 12-08, 12-10, hoy) y 1 ad nuevo hoy (operador vivo) · 30+ creativos con ángulos distintos testeados sobre la misma oferta (A/B de hooks) · red vecina del mismo molde: Tesouros da Educação (7 ads, ≤1 d, «De R$ 197 por R$ 27», alfabetización) · longevidad por API, snapshot no verificado desde la nube. Ojo: 36 ads más cumplen 7 días entre hoy y mañana, pero hoy el piso es justo 10.
