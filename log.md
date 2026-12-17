@@ -118,3 +118,5 @@
 ## [2026-12-16] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-16] caza-auto | BR B perforar guias-prescricao-medicina-br (tarde) → 1 candidatos a bandeja
+
+## [2026-12-16] caza-auto | ES B perforar mapas-oposiciones-es (tarde) → 1 candidatos a bandeja

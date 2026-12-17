@@ -446,6 +446,22 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Temarios de oposición «en esquemas / N páginas» — FemBooks + Página a Página ES · `mapas-oposiciones-es` · 2026-12-16 tarde · sesión ES
+- **Qué es:** temarios de oposiciones de España dibujados/esquematizados en ~57 páginas (PDF o impreso, sin confirmar): un SKU por oposición (Primaria, Infantil, Orientación, Inglés, Audición y Lenguaje, Tramitación, GACE A2, Educación Física, FOL, Tecnología, TAG A1, Técnico de Gestión A2, Administrativo Estado/Junta/Ayuntamientos, Hacienda). Creativos «el temario, en esquemas», «mira las páginas», «las trampas del tema». Precio no visible por API.
+- **Por qué es ganador:** **dos páginas pasan la vara por separado, mismo molde:** FemBooks ≥35/37 ads de oposiciones con 7+ días (más viejo ~12 d; 457 activos multi-nicho) y Página a Página ≥28/86 con 7+ días (más viejo ~25 d; probable ≈45; lotes 11-21, 11-30, 12-08, 12-10 y 12-16 = operador vivo) · USD, solo España (LatAm 0) · sin cara de persona · mismo molde que Maestro del Temario (tarjeta 12-02) y que Fenix Library (EN): la fábrica «páginas dibujadas» ya corre oposiciones.
+- **Qué hacer:** modelar tal cual: un temario esquematizado por oposición (~55-60 páginas, «el esquema ya hecho», «las trampas del tema», «mira las páginas» como prueba), ticket bajo. Par fuente ES → destino **FR** (concours: CRPE/professeur des écoles, catégories A/B territoriales) e **IT** (concorsi amministrativi/enti locali; docentes salió sin cohorte); RO solo observar. DE no aplica. Ojo: el contenido es nacional, se produce desde cero por país; el molde y los ángulos son lo que viaja.
+- **Ads Library:** [FemBooks ES](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1428908536975654&q=oposici%C3%B3n) · [Página a Página ES](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1511541105373298)
+- **Landing:** embudo no verificado desde la nube (la API no trae URL de destino): verificar en la PC qué vende, a qué precio y si es checkout/VSL/WhatsApp. No se sabe si FemBooks, Página a Página y Fenix Library son el mismo operador.
+- Score n/4 (sin embudo verificado, provisional) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API; ≥3 fechas de creación distintas y ≥1 ad de los últimos 30 d en ambas páginas).
+
+ES 2026-12-16 tarde — **Señales del día ES**
+- Fenix Library (1455853117614278) ES: mismo molde «páginas dibujadas» aplicado a oficios (carné de gas, título de transportista, capitán de yate, técnico de sonido, gases fluorados) = oficios-de-obra, excluido; sin tarjeta.
+- Academias de oposiciones (Polaris, Davante 25 ads «79 % aprueba plaza», Esfera, Prime Opositores, On-enfermería): servicio/clases en directo, ignoradas.
+- Maestro del Temario (1434001323126723) LatAm: 8 activos BRL, kit «Concurso Docente»; ES 17/26 el 12-10 (tarjeta 12-02 vigente).
+- Mapasyresumenes (234866809700963) CO «Todo el temario · COP 31.900»: 1 ad de 12-10 (cohorte 0); Rotinavia (Auxiliar Administrativo C2 «trampas dibujadas», BRL, 1 ad) y El Mapa EFA EIP 2027 (GACE, 2 ads): ráfagas sin cohorte.
+- Re-medir FemBooks y Página a Página ~12-19 (riesgo de apagado de golpe).
+
 ### 🎯 Kit TCC «Listo para la Sesión» (fichas para psicólogos) — Consulta Clara CO/ES-bloque · `fichas-psicologia-visual-es` · 2026-12-16 mañana · sesión ES
 - **Qué es:** kit de fichas de TCC (terapia cognitivo-conductual) imprimibles/PDF para que el psicólogo clínico llegue con la sesión armada; creativos «Kit TCC Listo para la Sesión» y «De lo que dice el paciente a la ficha justa». Precio y formato exacto: no visibles por API.
 - **Por qué es ganador:** cohorte ≥49/50 ads con 7+ días activos de un solo page_id (374 activos estimados en el bloque, 166 solo CO con «kit TCC»; el más viejo ~11,5 d, lotes creados 12-02, 12-04, 12-06 y 12-08, o sea operador vivo y escalando) · página con nombre de marca, sin cara de persona · **red de clones nueva en 48-72 h** (Edith García 9, Consultorio Pro App 14, Sesión Lista 8, Download Studio 6, Educa Mentes 3, Bioma Lívido 4, Brújula TCC 10, Mentalimon 10 PEN, Edu market digital ≥40: todos cohorte 0) = la demanda se está copiando ya.
