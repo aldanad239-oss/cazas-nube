@@ -477,6 +477,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-17 mañana: nada que pase la vara nuevo; se siguió a los operadores de las tarjetas vigentes (Mapa Fiscal, Academia Contable, FemBooks, Página a Página).
+
+**Señales del día ES (2026-12-17 mañana)**
+- Mapa Fiscal (1387458961125724) MX ≥31/50 de 7+ (64 est.; ≥16/50 el 12-10): misma oferta de la tarjeta Academia Contable 12-01, no va como nueva; SKU nuevo «Simulacro ECOEMS 2027 · MX$399» (examen de ingreso a bachillerato, 5 ads del 12-15, cohorte 0), re-medir ~12-22.
+- Academia Contable (1118542624667712) MX/CO ≥17/50 de 7+ con `mapa`; lotes nuevos 12-15/16, suma «Esquema del Derecho Administrativo».
+- FemBooks (1428908536975654) ES ≥24/50 de 7+ con `oposición` (piso; 26 de ≤1 d): lote nuevo del 12-16 (Piano, EF, LAJ, Música, Francés 59 págs), operador vivo; tarjeta 12-16 vigente.
+- Página a Página (1511541105373298) ES ≥19/50 de 7+, lotes 12-14 a 12-17 (FOL, TAI, Junta de Andalucía, EF): vivo, tarjeta vigente.
+
 ### 🎯 Temarios de oposición «en esquemas / N páginas» — FemBooks + Página a Página ES · `mapas-oposiciones-es` · 2026-12-16 tarde · sesión ES
 - **Qué es:** temarios de oposiciones de España dibujados/esquematizados en ~57 páginas (PDF o impreso, sin confirmar): un SKU por oposición (Primaria, Infantil, Orientación, Inglés, Audición y Lenguaje, Tramitación, GACE A2, Educación Física, FOL, Tecnología, TAG A1, Técnico de Gestión A2, Administrativo Estado/Junta/Ayuntamientos, Hacienda). Creativos «el temario, en esquemas», «mira las páginas», «las trampas del tema». Precio no visible por API.
 - **Por qué es ganador:** **dos páginas pasan la vara por separado, mismo molde:** FemBooks ≥35/37 ads de oposiciones con 7+ días (más viejo ~12 d; 457 activos multi-nicho) y Página a Página ≥28/86 con 7+ días (más viejo ~25 d; probable ≈45; lotes 11-21, 11-30, 12-08, 12-10 y 12-16 = operador vivo) · USD, solo España (LatAm 0) · sin cara de persona · mismo molde que Maestro del Temario (tarjeta 12-02) y que Fenix Library (EN): la fábrica «páginas dibujadas» ya corre oposiciones.
