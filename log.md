@@ -133,3 +133,4 @@
 ## [2026-12-17] caza-auto | BR B mapas-guardas-municipais-br (tarde) → 1 candidato a bandeja
 
 ## [2026-12-17] caza-auto | ES B kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
+## [2026-12-17] caza-auto | EU B biblioteca-schede-illustrate-it (tarde) → 0 candidatos a bandeja
