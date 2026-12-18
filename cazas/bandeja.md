@@ -253,6 +253,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-18: nada que pase la vara; se barrieron 5 operadores (Clube do Cálculo, Joneson Paz, Vórtice, Mente Contábil, Prof Fabio Zouain).
+
+**Señales del día BR (2026-12-18 mañana)**
+- Clube do Cálculo (1309225238944939): 10/10 de 7+ (más viejo ~40 d), sin ads nuevos desde ~11-22; ya tiene tarjeta (12-11), producto sin verificar.
+- Joneson Paz Psicologia (1076193125583247): ≥36/41 de 7+, lote nuevo 12-14/15; ya con tarjeta (12-10), persona a verificar.
+- Prof Fabio Zouain (185927154604884): 10/11 de 7+, «500 questões comentadas» GCM Salvador/Campinas/São Gonçalo; nombre de persona + curso → sin tarjeta.
+- Vórtice Concursos (1143429918843214): 7/9 de 7+, SKUs nuevos Petrobras (Mecânica/Operação) de ~1,7 d; re-medir ~12-25.
+- Mente Contábil (1392165530655958): 0 activos, desaparecida.
+
 ### 🎯 Apostilas por concurso (SEE-SP, SEDUC-MA/AM, EBSERH, BNB, DETRAN-MA, GCM Angra) a R$ 32-39 — «Aprovaconcursobb» BR · `mapas-guardas-municipais-br` · 2026-12-17 (tarde) · sesión BR
 - **Qué es:** apostila digital por convocatoria (SEE-SP, SES-DF, EBSERH 15 cargos, BNB 2027, SEDUC-MA/AM, SEAD-MA, DETRAN-MA, GCM Angra dos Reis), «a partir de R$ 32,90-39,90»; un título de ad dice «Teoria e questões comentadas em PDF». Entrega y checkout no visibles (BRL).
 - **Por qué es ganador:** cohorte ≥36 de 7+ días / 50 devueltos sobre ~250 activos (piso), un solo page_id · el más viejo ~23 d y vivo · creados en ≥20 fechas distintas, ads nuevos hoy (SEE-SP, EBSERH) · un SKU por edital y precio ancla R$ 34,90 · página temática, sin persona · longevidad por API, snapshot no verificado desde la nube.
