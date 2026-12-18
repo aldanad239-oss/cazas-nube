@@ -140,3 +140,5 @@
 ## [2026-12-18] caza-auto | BR C operadores → 0 candidatos a bandeja
 
 ## [2026-12-18] caza-auto | ES A huella → 0 candidatos a bandeja
+
+## [2026-12-18] caza-auto | EU B mapas-enfermeria-it → 0 candidatos a bandeja
