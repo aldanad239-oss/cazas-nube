@@ -529,6 +529,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-18 mañana: nada que pase la vara; se barrió banco de preguntas, formatos editables, guía rápida, simulacro examen, protocolos guía rápida, kit completo bonos, checklist pdf, calculadora excel (+5 conteos page_id).
+
+**Señales del día ES (2026-12-18 mañana)**
+- HyS Solutions 7/15 de 7+ («Kit completo + 2 bonos», USD): a 3 de la vara; re-medir ~12-23.
+- Mapa a Mapa: ráfaga de 44 ads de hoy («el programa en 300 mapas», oposiciones Auxiliar/Hacienda/Guardia Civil); cohorte 0, mismo molde que FemBooks; re-medir ~12-23.
+- Negocio en Regla: «carpeta de seguridad e higiene» ~22 ads de ≤1,3 d, cohorte 0; re-medir ~12-23.
+- Pilego Studio 0/10 («Guía Visual de Emergencias 104 láminas»), Guía Visual de Estudio 3/21 (atlas BLS/POCUS): guías visuales de salud en ráfaga, sin cohorte.
+
 ES 2026-12-17 tarde: nada que pase la vara con oferta nueva; se barrió plantillas excel contabilidad, kit contable práctico, costos presupuesto plantilla, flujo de caja excel, cuadernillos plantillas excel, liquidación de sueldos.
 
 **Señales del día ES (2026-12-17 tarde)**
