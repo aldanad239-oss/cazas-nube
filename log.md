@@ -129,3 +129,5 @@
 ## [2026-12-17] caza-auto | EU A huella → 0 candidatos a bandeja
 
 ## [2026-12-17] caza-auto | EN B planes-de-clase-instructores (tarde) → 1 candidato a bandeja
+
+## [2026-12-17] caza-auto | BR B mapas-guardas-municipais-br (tarde) → 1 candidato a bandeja

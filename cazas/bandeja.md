@@ -240,6 +240,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Apostilas por concurso (SEE-SP, SEDUC-MA/AM, EBSERH, BNB, DETRAN-MA, GCM Angra) a R$ 32-39 — «Aprovaconcursobb» BR · `mapas-guardas-municipais-br` · 2026-12-17 (tarde) · sesión BR
+- **Qué es:** apostila digital por convocatoria (SEE-SP, SES-DF, EBSERH 15 cargos, BNB 2027, SEDUC-MA/AM, SEAD-MA, DETRAN-MA, GCM Angra dos Reis), «a partir de R$ 32,90-39,90»; un título de ad dice «Teoria e questões comentadas em PDF». Entrega y checkout no visibles (BRL).
+- **Por qué es ganador:** cohorte ≥36 de 7+ días / 50 devueltos sobre ~250 activos (piso), un solo page_id · el más viejo ~23 d y vivo · creados en ≥20 fechas distintas, ads nuevos hoy (SEE-SP, EBSERH) · un SKU por edital y precio ancla R$ 34,90 · página temática, sin persona · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «apostila de estudio por convocatoria, precio ancla bajo» y llevarlo a IT (concorsi pubblici, enti locali/scuola/sanità) y RO (concurs, administrație/educație); FR/DE solo si hay concours equivalente. Ojo: mismo molde que Tutoria EAD (ya con tarjeta); acá la fábrica es mucho más grande y con precio visible. Verificar si el PDF es propio o reventa de apostilas ajenas.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1067637653109051)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, checkout y precio antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Marca personal: página temática, sin persona · Decisión: —
+
+**Señales del día BR (2026-12-17 tarde)**
+- MJB Editora (1537036766150361): «Mapa Visual GCM Campinas/Marabá/Recife, Soldado SP 2027», 8 de 7+ / 17 activos (más viejo ~23 d); a 2 de la vara, re-medir ~12-22.
+- Concurseiro Policial (1390211894173713): «Material Completo PMPR/PMERJ/PMBA/PMESP por R$ 7,90», 17 activos, el más viejo ~7 d (0-1 de 7+); lote de 6 ads hoy, re-medir ~12-22.
+- Metodo fora da Curva (1433565979837588): «GCM Campinas +200 mapas mentais e áudios», 5 ads del 12-16; 0 de 7+, re-medir ~12-24.
+- Passe Já (318359554700615) 6 activos y Essencial Apostilas 3 y passeiapostilas (GCM Maritiba R$ 24,99) 3: bajo la vara; EJ Editora «Guarda de Parnaíba, 390 mapas» 2 ads de ayer.
+
 ### 🎯 Mapas visuais por concurso (TRT, SEFAZ, Cofen, profesor) — Editora Amaral BR · `atlas-visual-saude-br` · 2026-12-17 · sesión BR
 - **Qué es:** un PDF de «N mapas visuais» por edital (207-477 mapas: TRT-4/5/8/23/MG/PR, SEFAZ-BA/RS/TO, Receita Federal, Banco Central, SP Águas, Oficial de Justiça, Cofen/enfermería, profesor SP/MS/DF); precio no dicho en el copy; entrega por «Comente "TRTMG" que te envio!» (comentario → DM).
 - **Por qué es ganador:** cohorte ≥50 de 7+ días sobre 396 activos (piso; conté por particiones `edital`/`Atlas Aprovação`/`Cofen` y deduplicé por id), un solo page_id · más viejo ~34 d · creados en ≥10 fechas (11-14 → 12-16) con ads nuevos esta semana (operador vivo) · un SKU por convocatoria = fábrica multi-SKU · Cofen: 10 ads de ~18 d + 5 de 4 d.
