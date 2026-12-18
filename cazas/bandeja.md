@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Prepia — exam prep por licencia/certificación (ASWB, TEAS, CNA, flebotomía, CDL, EMT, PMP, BCBA…) — Prepia US · `examenes-licencia-visual-us` · 2026-12-18 · sesión EN
+- **Qué es:** página de preparación de exámenes de licencia con una oferta por examen («ASWB Exam Practice 2026», «ATI TEAS EXAM PREP 2026 - 2027», «CNA Exam Practice Tests», «Phlebotomy CPT Exam Prep», «CDL Exam Prep 2027», «NREMT», «PMP», «FAA Part 107»…). Formato y precio no verificados (probable práctica/tests online o PDF).
+- **Por qué es ganador:** cohorte ≥18 de 7+ días activos / 302 activos (un solo page_id; piso, la API devuelve los 50 más nuevos) · más viejo ≈9 d · ≥3 fechas de creación y lotes recientes (operador vivo) · títulos de producto, sin cara · molde multiplicable por examen. ⚠️ Puede ser app/suscripción y no infoproducto de bajo ticket.
+- **Qué hacer:** verificar en la PC qué entrega y a qué precio; si es PDF/banco de preguntas, modelar el molde «<examen> Exam Prep <año>» por licencia; destino sugerido DE y FR (exámenes de oficio/sanitarios locales), IT segunda opción, RO sin medir.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=692616273939733) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=692616273939733) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=692616273939733)
+- **Landing:** no verificado desde la nube: verificar en la PC (qué se entrega, precio, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT por probar; RO sin medir).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-18 mañana):
+- Stark Exam Prep (1320551981152367): examen de inmobiliaria «32 pages, not 500», $35 off; 165 activos, ráfaga ≤2 d, cohorte 0; re-medir ~12-24.
+- Visual Exam Guide (1317896314744830): «The Visual ASVAB Guide: 100 Pages, $10», 1 ad (≈9 d), cohorte 0; CDL playbook: 1 ad. Contabilidad/EA y GB/NZ: sin clones.
+
 ### 🎯 «<Oficio> Instructor Lesson Plans · curso completo» (instructores de autoescuela y bomberos) — Charles Whitmore US/GB/NZ · `planes-de-clase-instructores` · 2026-12-17 tarde · sesión EN
 - **Qué es:** pack digital de planes de lección listos para dictar, por oficio de instructor: «Driving Instructor Lesson Plans | 40 Behind-the-Wheel Lessons | Routes, Scripts & Student Evaluations» y «Fire Service Instructor Drill Plans | 52 Weekly Company Drills | Lesson Plans & Skill Sheets»; misma plantilla en otros oficios (flebotomía, barbería, cosmetología, 911, asistente dental…). Precio no visible en el copy.
 - **Por qué es ganador:** cohorte ≥17 de 7+ días activos / 166 activos (un solo page_id, US+GB+NZ combinados; piso, la API devuelve los 50 más nuevos) · más viejo ≈19 d (driving ≈11,5 d) · creados en ≥8 fechas distintas y lotes nuevos hoy (operador vivo) · títulos de producto, sin cara. ⚠️ Nombre de persona en la página y misma plantilla en 4 páginas hermanas (Olivia Parker ≥12 no excluidos de 7+/175; Jennifer Mitchell, Jonathan Velasco y Elizabeth Bilbao con ráfagas recientes): probable red de un solo operador; también vende SKUs de religión, manualidades y oficios de taller (excluidos, se ignoran).

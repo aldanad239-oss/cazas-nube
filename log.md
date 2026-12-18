@@ -134,3 +134,5 @@
 
 ## [2026-12-17] caza-auto | ES B kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
 ## [2026-12-17] caza-auto | EU B biblioteca-schede-illustrate-it (tarde) → 0 candidatos a bandeja
+
+## [2026-12-18] caza-auto | EN perforar examenes-licencia-visual-us → 1 candidatos a bandeja
