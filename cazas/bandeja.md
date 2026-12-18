@@ -507,6 +507,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-17 tarde: nada que pase la vara con oferta nueva; se barrió plantillas excel contabilidad, kit contable práctico, costos presupuesto plantilla, flujo de caja excel, cuadernillos plantillas excel, liquidación de sueldos.
+
+**Señales del día ES (2026-12-17 tarde)**
+- Andrea (1514478781740559) ≥14/14 de 7+ (≈34 d el más viejo, operador vivo): «7 cuadernillos + 5 plantillas de Excel», mismo molde que Ebookify y Formación Práctica (tarjeta vigente); tercer operador, refuerza el molde. Embudo no verificado desde la nube.
+- Obrakit (755738174283765) 0/23 (≤5,7 d): Kit Contable Guatemala 90 plantillas / Chile 42 planillas / «108 plantillas en Excel», lotes diarios; re-medir ~12-24.
+- Aprende Fácil (1242519118946920) 0/50 (87 est., ≤3 d): fábrica multitema del molde Aprendia, con «Kit Contable Práctico México/Colombia» (12-15).
+- Gestión Profesional con Excel (961233043748737) 3/6 ACTIVE, 177 en ALL: ráfagas de «48 plantillas / único pago $7» desde noviembre, producto no visible por API.
+
 ES 2026-12-17 mañana: nada que pase la vara nuevo; se siguió a los operadores de las tarjetas vigentes (Mapa Fiscal, Academia Contable, FemBooks, Página a Página).
 
 **Señales del día ES (2026-12-17 mañana)**
