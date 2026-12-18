@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «<Oficio> Instructor Lesson Plans · curso completo» (instructores de autoescuela y bomberos) — Charles Whitmore US/GB/NZ · `planes-de-clase-instructores` · 2026-12-17 tarde · sesión EN
+- **Qué es:** pack digital de planes de lección listos para dictar, por oficio de instructor: «Driving Instructor Lesson Plans | 40 Behind-the-Wheel Lessons | Routes, Scripts & Student Evaluations» y «Fire Service Instructor Drill Plans | 52 Weekly Company Drills | Lesson Plans & Skill Sheets»; misma plantilla en otros oficios (flebotomía, barbería, cosmetología, 911, asistente dental…). Precio no visible en el copy.
+- **Por qué es ganador:** cohorte ≥17 de 7+ días activos / 166 activos (un solo page_id, US+GB+NZ combinados; piso, la API devuelve los 50 más nuevos) · más viejo ≈19 d (driving ≈11,5 d) · creados en ≥8 fechas distintas y lotes nuevos hoy (operador vivo) · títulos de producto, sin cara. ⚠️ Nombre de persona en la página y misma plantilla en 4 páginas hermanas (Olivia Parker ≥12 no excluidos de 7+/175; Jennifer Mitchell, Jonathan Velasco y Elizabeth Bilbao con ráfagas recientes): probable red de un solo operador; también vende SKUs de religión, manualidades y oficios de taller (excluidos, se ignoran).
+- **Qué hacer:** modelar el molde «<oficio> Instructor Lesson Plans | curso completo | N lecciones + evaluaciones» para instructores de autoescuela y de formación profesional/sanitaria; destino sugerido DE y FR (instructores de autoescuela, Feuerwehr), IT segunda opción, RO sin medir. Ver en la PC si el snapshot muestra la cara de una persona.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1367971366405651) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1367971366405651) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1367971366405651)
+- **Landing:** no verificado desde la nube: verificar en la PC (qué se entrega, precio real, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT por probar; RO sin medir).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-17 tarde):
+- Olivia Parker (1517867751399044): misma plantilla, ≥20 de 7+ / 175 (≥12 sin religión: cosmetología, 911, flebotomía, perros, búsqueda y rescate); hermana de Whitmore, sin tarjeta propia.
+- Jennifer Mitchell PhD (1278888311978265): ≥19 por fecha de creación (Nursing Skills Fair, Custodial, Barber, Dental) pero inicio de entrega ≤6,6 d → cohorte 0 por esa medida; re-medir ~12-19.
+- Jonathan Velasco (1368651806334052) 0/153 y Elizabeth Bilbao (1481260275075784) 0/131: ráfagas de ≤5,5 d (RBT, Sterile Processing, Veterinary Team, Dental Office Staff Training).
+- Greg Thompson (1406879325852733): «The CFI checkride, one page per topic» 1 de 7+ / 7 activos; <10.
+- Molde cercano en `descartados.md` (Pilates Instructor's Library / Centerline): cruzar antes de decidir.
+
 ### 🎯 Guías visuales «6 volúmenes + 5 bonos» por oficio técnico/industrial — Smart Digital US/GB/NZ · `guias-visuales-industria-us` · 2026-12-17 mañana · sesión EN
 - **Qué es:** biblioteca de guías visuales ilustradas por tema técnico («Understand the Whole BESS Site», «The Visual Mine Lab Reference», «6 Visual Volumes on Marine Surveying», «Understand Your Water Network»…), cada una «6 volúmenes + 5 bonos»; PDF digital. Precio no visible en el copy.
 - **Por qué es ganador:** cohorte ≥13 de 7+ días activos / 58 activos (un solo page_id, US+GB+NZ combinados; piso, la API devuelve los 50 más nuevos) · más viejo ≈13,5 d · creados en ≥5 fechas distintas y lote nuevo de 12 ads el 12-15 (operador vivo) · sin cara ni nombre propio · un segundo operador con el mismo molde (Central Pack 9/76, a 1 de la vara; probable misma red).
