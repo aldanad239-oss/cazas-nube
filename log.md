@@ -144,3 +144,4 @@
 ## [2026-12-18] caza-auto | EU B mapas-enfermeria-it → 0 candidatos a bandeja
 
 ## [2026-12-18] caza-auto | EN B estudio-visual-pdf → 0 candidatos a bandeja
+## [2026-12-18] caza-auto | BR B perforar mapas-mentais-concursos-br (tarde) → 1 candidatos a bandeja
