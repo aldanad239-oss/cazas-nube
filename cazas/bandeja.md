@@ -831,6 +831,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-19: nada que pase la vara; se barrió Martina Rossi IT, Sabine Hoffmann DE, Impulso Digital IT/RO, Digital Books RO, ASMEL IT, Allegato A IT (7 conteos page_id). Señales: Martina Rossi IT 50/50 de 7+ (piso, 66 est.) sin lote nuevo, ya con tarjeta; Sabine Hoffmann DE 0 activos y 0 con ALL (antes 17+13): verificar en la PC; Impulso Digital IT apagó (0 activos) y RO 1/25; Digital Books RO, ASMEL IT y Allegato A IT sin cohorte.
+
 
 EU 2026-12-18 tarde: nada que pase la vara; se barrió pediatrie/ecografie (RO), guardia medica/specializzandi/ostetricia (IT), gardă rezidenți (RO, ALL) + 7 conteos page_id. Señales: Espacio para Crecer RO e IT 0 activos hoy (apagó el lote, antes RO 34/34); ProfessionalHub IT 19 ads ≤1,3 d «84 tavole POCUS» (cohorte 0, mezcla Revit/BIM); Pescrizioniprontee IT 0 activos (lote apagado); Vireya.ar RO «150 fișe, doză pe kg» ≤12 d, 2 activos. Evidencia: API; snapshot y embudo no verificados desde la nube.
 
