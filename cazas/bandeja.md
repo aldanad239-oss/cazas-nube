@@ -267,6 +267,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-19: nada que pase la vara; se barrieron modelos editáveis pdf, checklist pronto pdf, kit de planilhas editáveis, resumos prontos pdf, pack de modelos prontos para profissionais.
+
+**Señales del día BR (2026-12-19 mañana)**
+- Paulo Monteiro (223091300880898): 8 de 7+ / 12 activos, «Super Combo Visual da Educação Física», el más viejo ~29 d; a 2 de la vara, nombre de persona a juzgar; re-medir ~12-23.
+- Pack para Empreendedores (307180532467124): 5 de 7+ / 19 activos; kits editables para salud (fisioterapia pélvica 141 págs PDF+Word, mastologia) R$ 42,90, lote nuevo 12-18; re-medir ~12-23.
+- Método Papiro (1084361924769531): 5/25; resúmenes de TI por concurso (SES-DF, TRT, Banestes), 14 ads nuevos 12-16, mezcla cohorte en vivo ANPD; re-medir ~12-23.
+- arreta.com.br (371728482925047): 15/15 de 7+ pero solo 2 fechas de creación y creativo «⭐4,99/5» sin copy: posible zombi, no pasa.
+- Kit Contábil 2027 (1593427410509761): kit para escritorio contable R$ 47/57, 0/11 (más viejo ~4,9 d); re-medir ~12-21.
+
 ### 🎯 «Resumos» por concurso a R$ 17,00 — «Resumos da Tropa» BR · `mapas-mentais-concursos-br` · 2026-12-18 (tarde) · sesión BR
 - **Qué es:** página temática de resúmenes para concurso (nombre sugiere carreras militares/«tropa»); todos los ads con el mismo ancla «Por Apenas R$ 17,00». Producto concreto, entrega y landing NO visibles: la API solo trae título (vacío en el lote de hoy).
 - **Por qué es ganador:** cohorte ≥33 de 7+ días / 50 devueltos sobre 58 activos (piso; ALL 97), un solo page_id · el más viejo ~22 d (lote 11-26) y vivo · 3 lotes de creación (11-26, 12-10, 12-18; 13 ads nuevos hoy) = operador vivo, no zombi · precio único y bajo (R$ 17) · sin persona en el nombre · longevidad por API, snapshot no verificado desde la nube.
