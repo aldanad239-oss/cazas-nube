@@ -549,6 +549,20 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kits de formatos y recursos para psicólogos (COP) — Psicologia & Recursos 2025 + Psicoideas Recursos Digitales · `recursos-consultorio-es` · 2026-12-18 tarde · sesión ES
+- **Qué es:** kits digitales para psicólogos y trabajadores sociales (plantillas/formatos editables, kit psicología clínica, neuropsicología, test, trabajo social, duelo, orientación vocacional, acompañamiento psicosocial), vendidos por página temática sin cara, ads en COP; una página hermana (Psico Recursos) vende el «Kit de 10 formatos editables para psicólogos en Colombia – Ley 1090 y Res. 1995» por Hotmart. Precio y formato exacto no visibles por API.
+- **Por qué es ganador:** dos páginas con el mismo molde pasan solas: Psicologia & Recursos 2025 (469568772899568) **22 de 7+ / 22 activos** (el más viejo ~69 d, creados en 4+ fechas, los últimos del 28-nov) y Psicoideas Recursos Digitales (1497714856754943) **13 de 7+ / 13 activos** (el más viejo ~17 d, creados 12-02, 12-09, 12-10). No se suman: cada una llega a 10 sola. El 12-16 Psicoideas estaba 6/13 y hoy cruza la vara por edad. Multi-SKU: ningún kit suelto pasa de 3 ads, la tarjeta es el molde «catálogo de kits por especialidad».
+- **Qué hacer:** modelar un kit de plantillas y formatos para psicólogos (historia clínica, consentimiento informado, informes, planes de intervención) y llevarlo a IT (también DE/FR/RO), adaptando la norma local. Antes, mirar en la PC el embudo (Hotmart / WhatsApp), el precio y si el catálogo vende por SKU o como bundle. Ojo: «terapia de pareja» y «escuela para padres» son SKUs menores, no el eje.
+- **Ads Library:** [CO · Psicologia & Recursos 2025](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=469568772899568) · [CO · Psicoideas](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1497714856754943)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2026-12-18 tarde)**
+- Psico Express (690918464110425, PE, PEN): «Excel automatizado» y «acceso ilimitado» para psicólogos, 1/18 de 7+ (18 ads, casi todos de ≤2,5 d) → re-medir ~12-22.
+- Psico Recursos (1376516648885799): «Kit de 10 formatos editables para psicólogos en Colombia (Ley 1090 y Res. 1995)» en Hotmart, solo 2 ads (≥13 d); es el producto concreto del molde, sin cohorte.
+- Media Center México (102603028861491): megapack «1.000 tests en Excel + 2.500 libros PDF + guías clínicas $99» (ads de 12-10), molde pack-de-todo, sin tarjeta.
+- Barridos sin nada: plantillas consultorio nutrición (1 ad ajeno), material nutricionistas, formatos consultorio odontología, kit plantillas fisioterapia/veterinaria (0).
+
 ES 2026-12-18 mañana: nada que pase la vara; se barrió banco de preguntas, formatos editables, guía rápida, simulacro examen, protocolos guía rápida, kit completo bonos, checklist pdf, calculadora excel (+5 conteos page_id).
 
 **Señales del día ES (2026-12-18 mañana)**
