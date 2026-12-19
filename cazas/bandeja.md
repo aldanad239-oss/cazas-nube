@@ -26,6 +26,11 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-18 tarde: nada que pase la vara; se barrió idiomas, enfermería/farmacología y «exam in pages».
+Señales del día EN (2026-12-18 tarde):
+- Askshelf (1531482396708681): molde «<examen> in 35-60 pages» (CPDT-KA, PTCE, NMC OSCE, NEBOSH, NCLEX cards), 23 activos todos creados hoy, cohorte 0; re-medir ~12-26.
+- Fenix Library y FemBooks: lotes nuevos hoy, cohorte 0 en lo visto.
+
 ### 🎯 Prepia — exam prep por licencia/certificación (ASWB, TEAS, CNA, flebotomía, CDL, EMT, PMP, BCBA…) — Prepia US · `examenes-licencia-visual-us` · 2026-12-18 · sesión EN
 - **Qué es:** página de preparación de exámenes de licencia con una oferta por examen («ASWB Exam Practice 2026», «ATI TEAS EXAM PREP 2026 - 2027», «CNA Exam Practice Tests», «Phlebotomy CPT Exam Prep», «CDL Exam Prep 2027», «NREMT», «PMP», «FAA Part 107»…). Formato y precio no verificados (probable práctica/tests online o PDF).
 - **Por qué es ganador:** cohorte ≥18 de 7+ días activos / 302 activos (un solo page_id; piso, la API devuelve los 50 más nuevos) · más viejo ≈9 d · ≥3 fechas de creación y lotes recientes (operador vivo) · títulos de producto, sin cara · molde multiplicable por examen. ⚠️ Puede ser app/suscripción y no infoproducto de bajo ticket.
