@@ -149,3 +149,4 @@
 ## [2026-12-18] caza-auto | EU B perforar guardia-medica-residentes (tarde) → 0 candidatos a bandeja
 ## [2026-12-19] caza-auto | EN C agenda operadores → 0 candidatos a bandeja
 ## [2026-12-19] caza-auto | BR A huella → 0 candidatos a bandeja
+## [2026-12-19] caza-auto | ES B perforar mapas-derecho-concursos-co → 1 candidatos a bandeja
