@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-19 (mañana, C agenda): nada que pase la vara; se siguieron por page_id Planuppro, Study Pages Co., Smarter Guides HQ, Studio Facile, Excelbychris y Digital Accademy.
+Señales del día EN (2026-12-19 mañana):
+- Planuppro (101376582798836): 22/42 de 7+ (antes 30/36), ads nuevos «Grab 80% OFF»; tarjeta 12-11 vigente.
+- Study Pages Co. (1385043808036718): 34/50 de 7+ con `exam` (69 est.), lotes CFP y EA Part 3 nuevos; tarjeta 12-10 vigente.
+- Excelbychris (316333711567922): ≥29/50 de 7+; 21 ads nuevos del 12-12 cumplen 7 d mañana; mismo mensaje «300 Excel Templates»; tarjeta vigente.
+- Smarter Guides HQ (1459644813890377): 120 activos, los 50 visibles de ≤3,9 d (CWI soldadores, CPT, CBLE); cohorte no visible por el tope de 50; tarjeta vigente.
+- Studio Facile (1272162682644374): 515 activos, 8/50 de 7+ (piso), SKUs nuevos Revit/Contract Mgmt/Procurement/Probate mezclados con oficio excluido; tarjeta vigente.
+- Digital Accademy/Notex (304351576094657): apagó los ads de examen (1 con `exam`, antes 39/45); operador muerto en ese eje.
+
 EN 2026-12-18 tarde: nada que pase la vara; se barrió idiomas, enfermería/farmacología y «exam in pages».
 Señales del día EN (2026-12-18 tarde):
 - Askshelf (1531482396708681): molde «<examen> in 35-60 pages» (CPDT-KA, PTCE, NMC OSCE, NEBOSH, NCLEX cards), 23 activos todos creados hoy, cohorte 0; re-medir ~12-26.
