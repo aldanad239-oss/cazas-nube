@@ -258,6 +258,21 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Resumos» por concurso a R$ 17,00 — «Resumos da Tropa» BR · `mapas-mentais-concursos-br` · 2026-12-18 (tarde) · sesión BR
+- **Qué es:** página temática de resúmenes para concurso (nombre sugiere carreras militares/«tropa»); todos los ads con el mismo ancla «Por Apenas R$ 17,00». Producto concreto, entrega y landing NO visibles: la API solo trae título (vacío en el lote de hoy).
+- **Por qué es ganador:** cohorte ≥33 de 7+ días / 50 devueltos sobre 58 activos (piso; ALL 97), un solo page_id · el más viejo ~22 d (lote 11-26) y vivo · 3 lotes de creación (11-26, 12-10, 12-18; 13 ads nuevos hoy) = operador vivo, no zombi · precio único y bajo (R$ 17) · sin persona en el nombre · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** antes de modelar, verificar en la PC qué vende (¿resúmenes PDF por concurso militar/policial?). Si es PDF de resúmenes, llevar «resumen por convocatoria a precio ancla único» a IT (concorsi forze armate/polizia) y RO (concurs MApN/poliție); mismo molde que Tutoria EAD / Aprovaconcursobb. Ojo: ads sin copy, puede ser creativo-solo-imagen.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1346031448602902)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, checkout y precio antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (producto sin verificar) · Marca personal: página temática, sin persona · Decisión: —
+
+**Señales del día BR (2026-12-18 tarde)**
+- Mapeia Estudos (1438804845971404): 6 de 7+ / 9 activos (ALL ≥34/50); «+3.000 mapas R$ 19,90», «300 mapas Eng. Civil R$ 17,90», «200 resumos SST»; sube desde 1/7 del 12-02, re-medir ~12-23.
+- Amo Resumos (109673104683776): 9 de 7+ / 28 activos (a 1 de la vara); manuales de medicina «PDF ou impresso» R$ 157-177 (Medicina do Trabalho, Gastro) y lote nuevo 12-17; re-medir ~12-21.
+- Professor Mineirinho (114211241621355): 6/6 de 7+ (12-10), «90 resumos visuais PC MG/ES/GO»; bajo la vara.
+- Pedagogia dos Concurseiros (362375250303373) 13 ads de ≤3 d, Elite PE Concursos 7 ads ≤2 d, Sandra Betina 9 ads hoy (genérico): cohorte 0, re-medir ~12-23.
+- Mariana Alves (1153277607862007): 10/10 de 7+ pero un solo lote del 11-18 sin ads nuevos (posible zombi, título genérico): no pasa.
+
 BR 2026-12-18: nada que pase la vara; se barrieron 5 operadores (Clube do Cálculo, Joneson Paz, Vórtice, Mente Contábil, Prof Fabio Zouain).
 
 **Señales del día BR (2026-12-18 mañana)**
