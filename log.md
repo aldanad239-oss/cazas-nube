@@ -155,3 +155,4 @@
 ## [2026-12-19] caza-auto | EN B perforar guias-examen-ilustradas → 0 candidatos a bandeja
 ## [2026-12-19] caza-auto | BR B perforar mapas-psicopatologia-br → 1 candidatos a bandeja
 ## [2026-12-19] caza-auto | ES B perforar mapas-fiscales-mx-co (tarde) → 0 candidatos a bandeja
+## [2026-12-19] caza-auto | EU B perforar kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
