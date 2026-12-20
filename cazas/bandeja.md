@@ -26,6 +26,12 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-19 tarde: nada que pase la vara; se barrió pharmacy tech, NCLEX, EMT/NREMT, CDL, ASVAB, paralegal, radiografía, coding, revision notes GB/NZ.
+Señales del día EN (2026-12-19 tarde):
+- Pass Blueprint (1537872712741336): NREMT bundle, 5/6 de 7+ (≈17 d); chico, a vigilar.
+- Precise Prep (1389218077609524): 9 ads multi-examen (CDL, food manager, flebotomía, HGV lorry GB); a 1 de la vara pero cohorte <10 de 7+.
+- Stark Exam Prep (1320551981152367): ráfaga 12-14/19 real estate «32 pages, not 700»; los más viejos cumplen 7 d el 12-21; re-medir ~12-22.
+
 EN 2026-12-19 (mañana, C agenda): nada que pase la vara; se siguieron por page_id Planuppro, Study Pages Co., Smarter Guides HQ, Studio Facile, Excelbychris y Digital Accademy.
 Señales del día EN (2026-12-19 mañana):
 - Planuppro (101376582798836): 22/42 de 7+ (antes 30/36), ads nuevos «Grab 80% OFF»; tarjeta 12-11 vigente.
