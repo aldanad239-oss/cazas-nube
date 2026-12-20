@@ -589,6 +589,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-19 tarde: nada que pase la vara; se barrió fiscal/contable CL-PE-BO-EC-GT-ES (SII, factura electrónica, contabilidad mapas, guía fiscal), Ratio Studio AR 0/50 (ráfaga ≤5,1 d, guías de derecho, re-medir ~12-26), Herramientas PRO PEN 11/34 con oferta no visible, Educarte Digital 4 ads.
+
 ### 🎯 Estantería Digital — packs y guías de derecho + farmacología (Argentina) — Estantería Digital AR · `mapas-derecho-concursos-co` (rama derecho laboral/penal) · 2026-12-19 mañana · sesión ES
 - **Qué es:** catálogo de guías y packs digitales de derecho argentino para estudiantes y abogados (derecho laboral «en tu tablet», plan de 10 días para el final de Laboral, Régimen Penal Juvenil / Ley 27.801 en cuadros y fallos, prueba digital y cadena de custodia, Cámara Gesell, «Pack Navideño de Derecho Privado», «5 libros de derecho por $19.990», «Guía + 3 bonos», «69 páginas») más una rama de farmacología en fichas («62 fichas para imprimir»). Sin cara en el nombre de página; precio por SKU no visible por API (el copy menciona $19.990 por el pack de 5 libros).
 - **Por qué es ganador:** un solo page_id (1428024453721613), **27 de 7+ / 50 activos** (piso: la API devuelve 50 de ~56; el más viejo ≈15,6 d; creados en 10+ fechas distintas, los últimos de hoy → operador vivo). Todo el catálogo corre en Argentina. Rotación diaria de SKUs nuevos atada a actualizaciones legales (Ley 27.801 régimen penal juvenil, «laboral actualizado»), que es el mecanismo del molde: guía que se «actualiza» y se vuelve a vender.
