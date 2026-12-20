@@ -273,6 +273,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kits de fichas de TCC para psicólogos — NeuroKit Clínico BR · `mapas-psicopatologia-br` · 2026-12-19 (tarde) · sesión BR
+- **Qué es:** kits de fichas listas para la sesión de psicoterapia (TCC): «90 fichas de TCC prontas para a sessão» / «para o paciente adolescente», «80 fichas para álcool e outras drogas», «123 documentos do consultório no Word». Marca de recursos para psicólogos, no persona. Precio y entrega NO visibles (la API no trae URL).
+- **Por qué es ganador:** cohorte ≥10 de 7+ días / 53 activos (piso), un solo page_id (964287390098744) · los 10 ads «90 fichas de TCC prontas» llevan ~60 d vivos (lote 2026-10-20) · lotes nuevos 12-14/16/17/18 (operador vivo, ≥3 fechas) · avatar que trabaja de eso (psicólogos) · reserva: la cohorte 7+ es un solo lote/creativo; longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** verificar en la PC precio, entrega (PDF/Word) y checkout antes de decidir. Si es PDF/Word editable por tema clínico, llevar «kit de fichas TCC por tema (adolescente, dependencia, documentos de consultorio)» a IT (schede TCC per psicoterapeuti), DE (KVT-Arbeitsblätter), FR (fiches TCC) y RO; ángulo «ficha pronta para el paciente que solo responde "sei lá"».
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=964287390098744)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, checkout y precio.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-19 tarde)**
+- Psicopatologia Visual (1434799856390787): apagó el lote de 12-10; 3 de 7+ / 5 activos (ALL 26/40); ya no pasa, no re-medir salvo lote nuevo.
+- Neurosoma (1192168000645352): 5/5 activos de 7+ (ALL 82); «Freud em 85 mapas»; Neuroteca (1198575930001117): 2 activos (ALL 93); ambos apagaron lotes en 5-9 d.
+- Guiateca (104450766055627): «Kit TCC de Sessão: 100 fichas», 3 ads de 12-18, cohorte 0; clon del molde NeuroKit; re-medir ~12-26.
+- Patrícia Almeida (1010693068795261): «+300 Fichas de TCC para Adolescentes», 5 ads USD (persona); Terapia de Verdade (185327104674636): «100 Fichas de TCC Prontas R$ 13,90», 1 ad.
+- Atlas da Psicanálise (1419964007867882) 3 activos y Nexo Psicanálise = curso: no pasan.
+
+
 BR 2026-12-19: nada que pase la vara; se barrieron modelos editáveis pdf, checklist pronto pdf, kit de planilhas editáveis, resumos prontos pdf, pack de modelos prontos para profissionais.
 
 **Señales del día BR (2026-12-19 mañana)**
