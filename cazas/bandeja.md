@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Workbooks de práctica «7 Workbooks + 8 Bonuses» (contabilidad/bookkeeping resuelta) — The Kit Library US/GB/NZ · `workbooks-contabilidad-us` · 2026-12-21 mañana · sesión EN
+- **Qué es:** bundle PDF de 7 cuadernos de práctica de bookkeeping («300 Bookkeeping Exercises, All Solved», «Don't Just Read Bookkeeping. Practice It.») + 8 bonos a **$27**; la misma página vende además «HR Toolkit: 83 tools · $27» y «220 DSM-5-TR diagnoses, one page each».
+- **Por qué es ganador:** cohorte ≥22 de 7+ días creados / 62 activos de un solo page_id (12 con entrega 7+ d; piso, la API muestra 50) · oferta bookkeeping: 17 creados 7+ d · más viejo ≈9 d (creado 12-11/12) · creativos distintos en ≥5 fechas y lote nuevo 12-19/12-20 (operador vivo) · sin cara ni nombre propio · red cercana: Julie Harper Bookkeeping (50 ads de ráfaga con los mismos hooks, cohorte 0). ⚠️ página multi-SKU; el 12-12 estaba en 6/31.
+- **Qué hacer:** modelar «N cuadernos de ejercicios resueltos + bonos» a precio de impulso; destino sugerido IT y RO (contabilità/contabilitate: ya hay tarjetas del molde en EU), DE/FR por probar; ángulo «aprendé haciendo, no leyendo».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1440434845817613) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1440434845817613) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1440434845817613)
+- **Landing:** no verificado desde la nube: verificar en la PC (qué se entrega, precio real, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a IT y RO (DE/FR por probar).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-21 mañana):
+- Julie Harper Bookkeeping (1249670194904132): ~50 ads, casi todos con entrega desde 12-20, mismos hooks que The Kit Library; cohorte por entrega 0; posible red/clon, re-medir ~12-28.
+- Marcos Galarza (1340366772497300): «All 220 DSM-5-TR diagnoses, one page each», 16 ads creados ≤3,3 d, mismo molde que The Kit Library; persona, cohorte 0.
+- Professional Business Bundle (438396292689263): 4 archivos Excel/planner por $9, 11 ads, 3 de 7+ (12-14), lote nuevo 12-19; re-medir ~12-28.
+- HeroeDigitals (1258628903995580): «The X Playbook» multi-tema (hobbies, PLC, barbero…), 50 ads todos de hoy; ráfaga, cohorte 0.
+- Your CFO Guy (482976464889293): 12 ads, 5 de 7+ pero eventos de Excel gratis/board packs; no pasa.
+
 EN 2026-12-19 tarde: nada que pase la vara; se barrió pharmacy tech, NCLEX, EMT/NREMT, CDL, ASVAB, paralegal, radiografía, coding, revision notes GB/NZ.
 Señales del día EN (2026-12-19 tarde):
 - Pass Blueprint (1537872712741336): NREMT bundle, 5/6 de 7+ (≈17 d); chico, a vigilar.
