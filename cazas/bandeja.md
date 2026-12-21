@@ -289,6 +289,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Apostila de concurso + app de preguntas — Aprovex Concursos y Trilha do Estudo BR · `reforma-tributaria-2027-br` (hijo nuevo `apostilas-app-questoes-br`) · 2026-12-21 · sesión BR
+- **Qué es:** «Apostila Completa + Aplicativo de Questões» para concursos (Receita Federal: «A Caixa Preta da Receita Federal: estude só o que cai»; también «300 Fichas + 1.000 Questões Comentadas»). Dos fanpages de marca (no persona) con el mismo creativo. Precio y entrega NO visibles (la API no trae URL).
+- **Por qué es ganador:** Aprovex (231136366760782) **23 de 7+ días / 40 activos**, creado desde 11-16 (~35 d), ads nuevos hoy (8) · Trilha do Estudo (641390105728644) **≥36 de 7+ / 59 activos** (piso, 50 devueltos), desde 11-02 (~49 d), último lote 12-17 · cada página pasa sola la vara de 10; un solo producto con dos operadores · reserva: el «aplicativo» es software, el PDF no se ve; longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** verificar en la PC precio, entrega (PDF + qué es el app) y checkout antes de decidir. Si es apostila PDF + banco de preguntas, llevar a IT («riassunti + quiz commentati per concorso», enti locali/scuola) y RO (admitere/concursuri); FR y DE no (academias fuertes / sin equivalente). Ángulo «estudá solo lo que cae», 1.000 preguntas comentadas.
+- **Ads Library:** [Aprovex BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=231136366760782) · [Trilha do Estudo BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=641390105728644)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, app, checkout y precio.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-21 mañana)**
+- Reforma tributaria: la ráfaga se apagó o migró; Mente Contábil 0 activos; `reforma tributária ebook` solo trae servicios/SaaS/lead magnets y chicos (Olli Inteligência Tributária 2 ads, Mapa da Reforma Tributária 3, My Smart Clinic 6); ninguno con 10 de 7+; ventana 31/12.
+- Nvs Concursos (1325892640612976): 54 activos (bajó de 164), cohorte 0 (más viejo ~1 d; «100 Guias Visuais da ANPD», PC-RJ); re-medir ~12-28.
+- Saberim (1466048166592624): 6 de 7+ / 27 activos (USD), lote nuevo de 18 ads hoy «Mapas para Analista-Tributário / Auditor-Fiscal da Receita»; re-medir ~12-28.
+- Império dos Concursos (577402422117602): 12/12 ads creados hoy, «Por apenas R$17,90», cohorte 0; re-medir ~12-28.
+- Fernanda Souza (1529200666941239, «600 Mapas Receita Federal + 8 bônus R$ 37», 3 ads de hoy) y Paulo Muzy («+250 Mapas Mentais Receita Federal», persona): clones de la oferta Receita Federal, sin cohorte.
+- Estudo em Fichas (1570189809501857): 4 ads «160 fichas visuais para o concurso do BB» de 12-20, cohorte 0; Carreira IF 1 ad («7 apostilas EBTT + App R$ 29,70»).
+
 ### 🎯 Kits de fichas de TCC para psicólogos — NeuroKit Clínico BR · `mapas-psicopatologia-br` · 2026-12-19 (tarde) · sesión BR
 - **Qué es:** kits de fichas listas para la sesión de psicoterapia (TCC): «90 fichas de TCC prontas para a sessão» / «para o paciente adolescente», «80 fichas para álcool e outras drogas», «123 documentos do consultório no Word». Marca de recursos para psicólogos, no persona. Precio y entrega NO visibles (la API no trae URL).
 - **Por qué es ganador:** cohorte ≥10 de 7+ días / 53 activos (piso), un solo page_id (964287390098744) · los 10 ads «90 fichas de TCC prontas» llevan ~60 d vivos (lote 2026-10-20) · lotes nuevos 12-14/16/17/18 (operador vivo, ≥3 fechas) · avatar que trabaja de eso (psicólogos) · reserva: la cohorte 7+ es un solo lote/creativo; longevidad por API, snapshot no verificado desde la nube.
