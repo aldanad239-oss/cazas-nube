@@ -225,6 +225,7 @@ la completa al terminar.
 | 2026-12-16 (tarde, 18:50) | EU | B perforar (miércoles tarde; superficial EU más viejo libre: ventilacion-mecanica-pdf, última toca 12-05) | ventilacion-mecanica-pdf | ventilazione meccanica, farmaci emergenza, BLS ALS, scale valutazione infermieristica, radiologia, anestesia (IT); ventilație, medicamente urgență, ecografie (RO, ALL) + 7 conteos page_id | 0 tarjetas; 4 señales | superficial |
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-21 (mañana, 06:40) | EN | A huella (lunes) | — | en curso | en curso | sin cambio |
 | 2026-12-20 (tarde, 18:40) | BR | lint de la cola (domingo; repite el de la mañana, sin búsquedas) | — | — | 0 tarjetas; sin cambios desde el lint de 06:40: 0 nodos BR >30 d, 0 🟡; mismas re-mediciones vencidas (ver RAW `2026-12-20-br-lint-cola.md`) | sin cambios |
 | 2026-12-20 (tarde, 18:35) | EN | lint de la cola (domingo; repite el de la mañana, sin búsquedas) | — | — | 0 tarjetas; sin cambios desde el lint de 06:35: 0 nodos EN >30 d, 0 🟡; re-mediciones vencidas las mismas (ver RAW `2026-12-20-en-lint-cola.md`) | sin cambios |
 | 2026-12-20 (mañana, 06:50) | EU | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos EU >30 d (el más viejo tocó 12-15), 0 🟡; re-medir vencidas: Kapidea IT (~12-14), Martina Rossi/Sabine Hoffmann (~12-18), Rezident în Radiologie RO (~12-20); próximas: PrepMaster (~12-22), Kit Online (~12-24), ProfessionalHub IT (~12-26); ver RAW `2026-12-20-eu-lint-cola` | sin cambios |
