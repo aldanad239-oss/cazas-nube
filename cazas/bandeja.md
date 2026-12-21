@@ -621,6 +621,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-21: nada que pase la vara; se midieron 7 operadores (Mapa Fiscal 29/30, Maestro del Temario 33/39, EduPlay 27/40 con oferta invisible, Consulta Clara apagada, FemBooks y Página a Página en ráfaga 0/50, Conocimiento para todos 0/50).
+
+**Señales del día ES (2026-12-21 mañana)**
+- Consulta Clara (1480969478433137): 0 activos hoy; el 12-16 tenía ≥49/50 (374 est.). Apagó la campaña del Kit TCC en 5 días: dato para el veredicto de esa tarjeta.
+- FemBooks (1428908536975654): ≈1378 activos, ráfaga creada 12-20/21 (Sociocomunitaria 60 págs, Educación Física 59 págs); cohorte 7+ no medible por el tope de 50.
+- Página a Página (1511541105373298): catálogo rotado a Francés/Lengua/SAI/FOL/Matemáticas/Geografía e Historia/Ofimática; 179 activos, ≤1,4 d.
+- Mapa Fiscal (MX): 29/30 de 7+, bajó de 64 a 30 activos.
+
 ES 2026-12-19 tarde: nada que pase la vara; se barrió fiscal/contable CL-PE-BO-EC-GT-ES (SII, factura electrónica, contabilidad mapas, guía fiscal), Ratio Studio AR 0/50 (ráfaga ≤5,1 d, guías de derecho, re-medir ~12-26), Herramientas PRO PEN 11/34 con oferta no visible, Educarte Digital 4 ads.
 
 ### 🎯 Estantería Digital — packs y guías de derecho + farmacología (Argentina) — Estantería Digital AR · `mapas-derecho-concursos-co` (rama derecho laboral/penal) · 2026-12-19 mañana · sesión ES
