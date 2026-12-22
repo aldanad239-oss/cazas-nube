@@ -322,6 +322,13 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-22 (C operadores): nada nuevo que pase la vara; se re-midieron Léo Lima, Joneson Paz, Mapas da Guarda, Vórtice, Resumos Animados, Prof Fabio Zouain y Tutoria EAD.
+- Léo Lima (1393637773840128): 19/21 de 7+, «150 mapas PRF 2027», ya con tarjeta (12-15).
+- Resumos Animados (1454128997777436): ≥21/50 de 7+ (piso), SKUs nuevos CETESB, Pinhais, Paranaguá, Sorriso, UFPE; sube desde 11/40, ya con tarjeta (11-30).
+- Tutoria EAD (113895654244531): 19/38 de 7+, apostilas por municipio, ya con tarjeta (12-01).
+- Joneson Paz (1076193125583247): 37/37 de 7+, sin lote nuevo desde 12-14; ya con tarjeta (12-10).
+- Mapas da Guarda (1281225235079752) cayó a 6 activos (6/6 de 7+) y Vórtice (1143429918843214) 6/10: ambos bajo la vara; Prof Fabio Zouain 8/10, sigue sin llegar.
+
 BR 2026-12-21 tarde: nada que pase la vara; se barrió engenharia elétrica/mecânica/civil, perícia, eletrotécnica, planilha cálculo estrutural y 4 conteos por page_id.
 - Exatas Concursos (389993937723852): paquetes Petrobras 2027 por especialidad (Elétrica 1.181 questões, Mecânica 875, Petróleo 761), 26 ads, el más viejo ~5,9 d, cohorte 0 → re-medir ~12-28.
 - Acadoteca (1521465311040942): «Biblioteca Digital de Engenharia Civil», cohorte 4/5 activos (21 ALL) → a 6 de la vara.
