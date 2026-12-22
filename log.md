@@ -168,3 +168,5 @@
 ## [2026-12-21] caza-auto | BR B perforar reforma-tributaria-2027-br → 1 candidatos a bandeja
 ## [2026-12-21] caza-auto | ES C operadores → 0 candidatos a bandeja
 ## [2026-12-21] caza-auto | EU A huella → 0 candidatos a bandeja
+
+## [2026-12-21] caza-auto | EN B plantillas-excel-us (tarde) → 2 candidatos a bandeja

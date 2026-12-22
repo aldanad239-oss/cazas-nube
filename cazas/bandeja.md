@@ -26,6 +26,31 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit «70+ tabs: presupuesto, hábitos y tareas en una sola hoja» $9 — Cosmo Studio US/GB/NZ · `plantillas-excel-us` · 2026-12-21 tarde · sesión EN
+- **Qué es:** plantilla de Excel/Google Sheets «todo en uno» (70+ tabs: ingresos/gastos, 12 metas de vida, hábitos con rachas, 107 tareas kanban/gantt, facturas recurrentes; luego versión «60 tabs» y «Notion Life OS» de bonus) a **$9 pago único**, «sin suscripción», «antes $297». La misma página vende además packs de pinceles de acuarela para Procreate (otro SKU, ignorar).
+- **Por qué es ganador:** oferta planner/hoja: ≥18 ads creados hace 7+ días (14 de ellos creados 2026-08-27 → ≈112 días y siguen activos) de ≥23 activos de la oferta; página total 33 de 7+/48 activos (US 47, GB+NZ 48) · lote nuevo de la hoja creado 12-19/12-20 (operador vivo) · creativos distintos en ≥6 fechas (08-27, 09-23/10-07, 10-14, 11-23, 12-19) · sin cara ni nombre propio (marca «Cosmo Studio»; «160,000+ organizers») · piso, el tope de la API es 50.
+- **Qué hacer:** modelar «una hoja que reemplaza 5 apps» a $9 con ancla de precio tachado; destino sugerido DE y FR (hojas de cálculo en euro, mercado de planners/Haushaltsbuch), IT y RO por probar; ángulo «una descarga, sin suscripción, pagás una vez».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=209343218938190) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=209343218938190) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=209343218938190)
+- **Landing:** no verificado desde la nube (los ads no traen URL): verificar en la PC qué entrega, checkout y upsells antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT/RO por probar).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+### 🎯 Presupuesto «3 pots» por quincena/payday (hoja de cálculo) — Payday Pots US/GB/NZ · `plantillas-excel-us` · 2026-12-21 tarde · sesión EN
+- **Qué es:** plantilla de presupuesto que divide el sueldo en 3 «pots» («Split your pay into 3 pots», «Set it once. It budgets itself», «If you can type a number…»); ángulos: pago irregular, turnos casuales, mamás ocupadas, pagos quincenales con facturas mensuales, «budget 2027». Formato exacto (Sheets/Excel/PDF) y precio **no visibles** por API. Hay un ad en alemán («Plane dein Budget 2027»).
+- **Por qué es ganador:** cohorte ≥13 de 7+ días creados (conteo por NZ; el tope de 50 de la API corta los más viejos, es un piso; GB 94 y NZ 84 activos, ≈97 en total) · creados desde 2026-12-02, lotes 12-10, 12-13, 12-14/16, 12-18 y 12-20 (operador vivo, ≥5 fechas) · más viejo ≈20 días · ≥12 hooks distintos sobre el mismo producto · sin cara ni nombre propio.
+- **Qué hacer:** modelar el método «3 pots + sueldo irregular» con un ángulo por avatar (turnos, quincenal, mamá); destino sugerido DE (ya prueban «Plane dein Budget 2027») y FR; IT/RO por probar. Producto sin ver: verificar antes de armar nada.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1552169477979156) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1552169477979156) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1552169477979156)
+- **Landing:** no verificado desde la nube (sin URL en los ads): verificar en la PC oferta, precio y checkout.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (IT/RO por probar).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado); cohorte = piso.
+
+Señales del día EN (2026-12-21 tarde):
+- Excelbychris (316333711567922): «300 Excel Templates (95% OFF)», ≥58 activos en la hoja de US, lote nuevo 12-17 a 12-20; sigue vigente, ya tiene tarjeta; GB/NZ 0 en `inventory spreadsheet template`.
+- Professional Business Bundle (438396292689263): 11 ads, 3 de 7+ (12-14), lote 12-19; sin cambio, re-medir ~12-28.
+- Creavixlab (1523966640798427, «Accounting & Bookkeeping Excel Bundle», Etsy) 1 ad, y The Knowhow Co. («60 HVAC forms», 1002344749639699) 2 ads: sin cohorte; el segundo cae en oficios.
+- Niks Projects (485815365156115, «PMBOK spreadsheet») 2 ads de 12-15/12-17: sin cohorte, re-medir ~12-29.
+
+
 ### 🎯 Workbooks de práctica «7 Workbooks + 8 Bonuses» (contabilidad/bookkeeping resuelta) — The Kit Library US/GB/NZ · `workbooks-contabilidad-us` · 2026-12-21 mañana · sesión EN
 - **Qué es:** bundle PDF de 7 cuadernos de práctica de bookkeeping («300 Bookkeeping Exercises, All Solved», «Don't Just Read Bookkeeping. Practice It.») + 8 bonos a **$27**; la misma página vende además «HR Toolkit: 83 tools · $27» y «220 DSM-5-TR diagnoses, one page each».
 - **Por qué es ganador:** cohorte ≥22 de 7+ días creados / 62 activos de un solo page_id (12 con entrega 7+ d; piso, la API muestra 50) · oferta bookkeeping: 17 creados 7+ d · más viejo ≈9 d (creado 12-11/12) · creativos distintos en ≥5 fechas y lote nuevo 12-19/12-20 (operador vivo) · sin cara ni nombre propio · red cercana: Julie Harper Bookkeeping (50 ads de ráfaga con los mismos hooks, cohorte 0). ⚠️ página multi-SKU; el 12-12 estaba en 6/31.
