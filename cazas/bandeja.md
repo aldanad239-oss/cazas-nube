@@ -666,6 +666,21 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas ilustrados de psicología y estudio («Lacan en 85 mapas», TCC, técnicas proyectivas) — Listo para Usar AR · `recursos-consultorio-es` · 2026-12-22 mañana · sesión ES
+- **Qué es:** biblioteca de PDF de «mapas/láminas ilustradas» para estudiantes y profesionales: Lacan en 85 mapas, TCC en 100 mapas, técnicas proyectivas, 205 mapas de psicología, Matemática de secundaria en 120 mapas, Biología del CBC en 120 mapas, «lo que te pide el inspector» (compliance) y «Guía + 40 preguntas + 5 regalos · $19.990». Sin persona en el nombre de página; voseo argentino; también corre creativos en francés.
+- **Por qué es ganador:** un solo page_id (1515025068353280): **≥49 de 7+ / 124 activos (piso, la API devuelve 50)**; solo el SKU Lacan 17 de 7+ (más viejo ~19 d) y «inspector» 23 de 7+ (~20 d); ≥3 fechas de creación y ads de los últimos 30 d → operador vivo. 12-11 tenía 0/≥50 (ráfaga ≤4,9 d): la cohorte maduró y no se apagó.
+- **Qué hacer:** modelar «mapas ilustrados de psicología» (un SKU = una escuela/tema, 80-120 láminas en PDF) y llevarlo a FR/IT (ya hay creativos en francés: la oferta ya se exporta), empezando por un solo tema (Lacan o TCC) y bonos «regalos». Verificar en la PC embudo, precio y moneda antes de decidir.
+- **Ads Library:** [AR · Listo para Usar](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1515025068353280)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2026-12-22 mañana)**
+- Estudio Faro (1218325424707714): 5/10 de 7+ (contabilidad/auditoría «Expertos»), enfermería ≤2 d; no llega a 10.
+- Bookbay Digital (1339613552570777): 164 est., multi-idioma (ruso, ucraniano, polaco…), ES «102 músculos para fisioterapeutas» ≤3 d, cohorte 0; re-medir ~12-29.
+- Studio Facile (1514140218449201): 0/21 «X ilustrada» en ES, todo ≤4 d; re-medir ~12-29.
+- Sofi Ramirez (1080962638414181): ~30 ads de hoy «Chatea con nosotros» sin oferta visible: cae por el test WA.
+- Ediciones Prácticas (1504040892782702): radiología «machete permitido» 0/5 (≤3 d).
+
 ES 2026-12-21 tarde: nada que pase la vara; se barrió gestión (lean six sigma, gestión de proyectos, KPIs, OKR, ISO 9001, RR.HH. formatos, finanzas empresa, mapas de administración).
 
 **Señales del día ES (2026-12-21 tarde)**
