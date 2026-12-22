@@ -172,3 +172,5 @@
 ## [2026-12-21] caza-auto | EN B plantillas-excel-us (tarde) → 2 candidatos a bandeja
 
 ## [2026-12-21] caza-auto | BR B ingenieria-calculo-br (tarde) → 0 candidatos a bandeja
+
+## [2026-12-21] caza-auto | ES B perforar mapas-gestion-administracion-ar (tarde) → 0 candidatos a bandeja

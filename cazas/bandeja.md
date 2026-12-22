@@ -651,6 +651,15 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-21 tarde: nada que pase la vara; se barrió gestión (lean six sigma, gestión de proyectos, KPIs, OKR, ISO 9001, RR.HH. formatos, finanzas empresa, mapas de administración).
+
+**Señales del día ES (2026-12-21 tarde)**
+- Media Center México (102603028861491): «KIT JURÍDICO 2027 POR $99» 11/11 de 7+ (un solo lote del 12-10) y «+4.000 archivos de nutrición» 9; sigue siendo megapack multi-SKU «pack-de-todo», producto y embudo no visibles; no va como tarjeta (decide el dueño si quiere verlo).
+- Herramientas PRO (1117255071473136) PE: ≥38/50 de 7+ (58 est.) pero copy «Chatea con nosotros» / «Oferta por tiempo limitado» sin decir qué vende: cae por el test del WA; verificar en la PC.
+- NuBook (573628059172304) PE: ≈26/48 de 7+, fábrica de cursos «S/ 9,90, inscríbete hoy» multitema (RR.HH., logística, oratoria…), mezcla con nichos excluidos; sin SKU ≥10.
+- Estudios en Casa (110681504798512): «Ebook + Plantilla Excel de KPIs» USD, 3/5 de 7+ (ads desde 10-23); Gestión Profesional con Excel «48 plantillas» 1/4 (ráfaga 12-18): no llegan a 10.
+- Manuel Javier (1454607767744115): «20 mapas» de ingeniería industrial/maquinaria/instalaciones eléctricas, 15 activos, cohorte 0 (≤12 d); ojo oficios-de-obra.
+
 ES 2026-12-21: nada que pase la vara; se midieron 7 operadores (Mapa Fiscal 29/30, Maestro del Temario 33/39, EduPlay 27/40 con oferta invisible, Consulta Clara apagada, FemBooks y Página a Página en ráfaga 0/50, Conocimiento para todos 0/50).
 
 **Señales del día ES (2026-12-21 mañana)**
