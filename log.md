@@ -176,3 +176,5 @@
 ## [2026-12-21] caza-auto | ES B perforar mapas-gestion-administracion-ar (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-21] caza-auto | EU B perforar mapas-concursos-publicos-it (tarde) → 0 candidatos a bandeja
+
+## [2026-12-22] caza-auto | EN B perforar guias-examen-ilustradas → 0 candidatos a bandeja

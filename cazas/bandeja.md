@@ -25,6 +25,14 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-22 mañana: nada que pase la vara; se barrió guias-examen-ilustradas (illustrated study guide GB/NZ, drawn study guide, flashcards nursing, revision notes GCSE) — todo en ráfaga ≤6 d (cohorte 0).
+
+Señales del día EN (2026-12-22 mañana):
+- Skill Notes: 0/19 (ráfaga 12-16 a 12-21, producto no identificado); re-medir ~12-28.
+- Practical Guides «1,500 Illustrated Therapeutic Metaphors»: 0/4, ads de hoy.
+- Study Visual: 0/5, ads de hoy. Greg Thompson (CFI checkride) 0/3.
+- Amy Callahan: red multi-producto; el volumen de 7+ d es musicogramas (nicho excluido), ignorado.
+
 
 ### 🎯 Kit «70+ tabs: presupuesto, hábitos y tareas en una sola hoja» $9 — Cosmo Studio US/GB/NZ · `plantillas-excel-us` · 2026-12-21 tarde · sesión EN
 - **Qué es:** plantilla de Excel/Google Sheets «todo en uno» (70+ tabs: ingresos/gastos, 12 metas de vida, hábitos con rachas, 107 tareas kanban/gantt, facturas recurrentes; luego versión «60 tabs» y «Notion Life OS» de bonus) a **$9 pago único**, «sin suscripción», «antes $297». La misma página vende además packs de pinceles de acuarela para Procreate (otro SKU, ignorar).
