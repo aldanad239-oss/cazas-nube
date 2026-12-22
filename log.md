@@ -182,3 +182,5 @@
 ## [2026-12-22] caza-auto | BR C operadores → 0 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | ES A huella → 1 candidato a bandeja
+
+## [2026-12-22] caza-auto | EU B perforar mapas-enfermeria-it → 0 candidatos a bandeja
