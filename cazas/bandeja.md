@@ -314,6 +314,11 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-21 tarde: nada que pase la vara; se barrió engenharia elétrica/mecânica/civil, perícia, eletrotécnica, planilha cálculo estrutural y 4 conteos por page_id.
+- Exatas Concursos (389993937723852): paquetes Petrobras 2027 por especialidad (Elétrica 1.181 questões, Mecânica 875, Petróleo 761), 26 ads, el más viejo ~5,9 d, cohorte 0 → re-medir ~12-28.
+- Acadoteca (1521465311040942): «Biblioteca Digital de Engenharia Civil», cohorte 4/5 activos (21 ALL) → a 6 de la vara.
+- Mapeia Estudos (1438804845971404): «300 Mapas Mentais de Engenharia Civil», cohorte ≈4-5/9 → no llega.
+
 ### 🎯 Apostila de concurso + app de preguntas — Aprovex Concursos y Trilha do Estudo BR · `reforma-tributaria-2027-br` (hijo nuevo `apostilas-app-questoes-br`) · 2026-12-21 · sesión BR
 - **Qué es:** «Apostila Completa + Aplicativo de Questões» para concursos (Receita Federal: «A Caixa Preta da Receita Federal: estude só o que cai»; también «300 Fichas + 1.000 Questões Comentadas»). Dos fanpages de marca (no persona) con el mismo creativo. Precio y entrega NO visibles (la API no trae URL).
 - **Por qué es ganador:** Aprovex (231136366760782) **23 de 7+ días / 40 activos**, creado desde 11-16 (~35 d), ads nuevos hoy (8) · Trilha do Estudo (641390105728644) **≥36 de 7+ / 59 activos** (piso, 50 devueltos), desde 11-02 (~49 d), último lote 12-17 · cada página pasa sola la vara de 10; un solo producto con dos operadores · reserva: el «aplicativo» es software, el PDF no se ve; longevidad por API, snapshot no verificado desde la nube.
