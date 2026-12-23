@@ -25,6 +25,12 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-22 tarde: nada que pase la vara; se barrió mapas-mentales-pdf (mind maps pdf GB/NZ, mind map study notes, concept maps bundle, one-page visual summaries, maps for therapists toolkit) — todo en ráfaga ≤4 d (cohorte 0), salvo Psychology Approaches Schematized 7/20.
+
+Señales del día EN (2026-12-22 tarde):
+- Psychology Approaches, Schematized (1487208184480833): 7 de 7+/20 hoy; 4 ads más cruzan 7 d esta noche → ~11/20; re-medir 12-23/24 (candidata a tarjeta; embudo no verificado).
+- Red «120 Visual Maps for <profesión>»: Therapy Tools 0/5, ProLabs Digital 0/14, Sara Brooks 0/26, learndigital.shop 0/50 piso (atlas médicos «VISUAL ATLAS™»); todo ≤4 d, ráfaga 12-18/22; re-medir ~12-29.
+- Clara Bennett: 0/14 (≤3,9 d, producto sin identificar).
 EN 2026-12-22 mañana: nada que pase la vara; se barrió guias-examen-ilustradas (illustrated study guide GB/NZ, drawn study guide, flashcards nursing, revision notes GCSE) — todo en ráfaga ≤6 d (cohorte 0).
 
 Señales del día EN (2026-12-22 mañana):
