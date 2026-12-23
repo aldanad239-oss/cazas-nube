@@ -343,6 +343,19 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit de 76 documentos odontológicos — Larissa M · `recursos-consultorio-salud-br` (nuevo, apareció por huella 2026-12-23) · 2026-12-23 · sesión BR
+- **Qué es:** kit digital de plantillas editables para consultorio odontológico: «76 documentos odontológicos por menos de R$ 1,28 cada» (orçamento, orientações pós-operatórias por WhatsApp, documentos obligatorios para la fiscalización). Precio estimado ≤ R$ 97 (aprox.). Página «Larissa M»: nombre de persona abreviado, títulos centrados en el producto.
+- **Por qué es ganador:** **32 de 7+ días / 50 activos** (piso, 63 est.) de un solo page_id, ads desde ~62 d, 10+ fechas de creación distintas, 14 ads nuevos 12-21 (operador vivo) · producto para profesional que trabaja de eso (no hobby) · reserva: marca personal sin juzgar (cara no visible por API), embudo sin ver; longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** verificar en la PC si hay cara en el creativo, el precio real y el checkout. Si es kit sin persona, llevar a IT («documenti per lo studio odontoiatrico»: consenso informato, preventivo, istruzioni post-operatorie), luego DE/FR; RO secundaria. Nota: Legalize Estética y Dra. Kattia Rogério venden kits de regularización sanitaria (0 de 7+ medidos, no pasan).
+- **Ads Library:** [Larissa M BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100994798301898)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, precio y checkout.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-23 mañana)**
+- Rafa Souza (754051071116622): ≥50 activos (piso), lotes de 12-21/22 (laudos, reequilíbrio, pastas CAC, dossiês IR, Kit Margem Pública), el más viejo ~5,6 d, cohorte 0 → re-medir ~12-29.
+- Rota da Coordenação (1604315689428346) y Prof. Je Lindsay (336720632853317): kits de coordinación pedagógica 2027, 9 ads c/u, el más viejo ~6 d, cohorte 0 → re-medir ~12-28.
+- Pack para Empreendedores (307180532467124): 5/27 de 7+, «160 posts de Endocrinologia»; Paulo Monteiro (223091300880898) 8/14 sin cambio, nombre de persona.
+
 BR 2026-12-22 (C operadores): nada nuevo que pase la vara; se re-midieron Léo Lima, Joneson Paz, Mapas da Guarda, Vórtice, Resumos Animados, Prof Fabio Zouain y Tutoria EAD.
 - Léo Lima (1393637773840128): 19/21 de 7+, «150 mapas PRF 2027», ya con tarjeta (12-15).
 - Resumos Animados (1454128997777436): ≥21/50 de 7+ (piso), SKUs nuevos CETESB, Pinhais, Paranaguá, Sorriso, UFPE; sube desde 11/40, ya con tarjeta (11-30).
