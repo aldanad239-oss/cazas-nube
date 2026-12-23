@@ -186,3 +186,5 @@
 ## [2026-12-22] caza-auto | EU B perforar mapas-enfermeria-it → 0 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | EN B perforar mapas-mentales-pdf (tarde) → 0 candidatos a bandeja
+
+## [2026-12-22] caza-auto | BR B concursos-resumos-y-mapas-br (tarde) → 0 candidatos a bandeja
