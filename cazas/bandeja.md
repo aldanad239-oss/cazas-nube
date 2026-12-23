@@ -700,6 +700,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-23: nada que pase la vara; se barrió psicofarmacología/farmacología (psicofármacos, antidepresivos, farmacología enfermería, fichas de medicamentos) — Estudia Sencillo, Doctor PDF, Editorial Bialu, Magic Digital Store, Educación Online GT todos en ráfaga cohorte 0 (re-medir ~12-30); Medical System 1/7; Shopping Latam 6 de 7+ multitema.
+
 ### 🎯 «54 fichas para explorar X» — rama salud/técnica de la red Aprendia MX (amplía la tarjeta del 12-05) · `fichas-visuales-guias-profesionales` · 2026-12-22 tarde · sesión ES
 - **Qué es:** packs PDF de «54 fichas para explorar <tema>» + «<tema> en una guía visual / paso a paso» en MXN, ahora con ramas profesionales: laboratorio clínico (espermatograma, histotecnología, citometría, inmunohematología), odontología (patología oral, implantología, cefalometría, CBCT), ecografía renal/pulmonar, fisioterapia (vendaje neuromuscular, ACV, linfedema) y técnicas (obra civil, falla de materiales, geofísica). Precio no verificado.
 - **Por qué es ganador:** **la «cohorte 0» de 12-05/12-10 era un artefacto del tope de 50** (los 50 más recientes, todos ≤1,5 d). Medido por término `FICHAS PARA EXPLORAR` + page_id, de 7+ días y activos: Guías Paso a Paso Aprendia 15/15, Guías Técnicas Aprendia 15/17, Aprende Profesional 10/10 (más viejo 58 d), Aprende Más 28/31 (la de la tarjeta del 12-05), Guías Oficiales 9/9 (a 1 de la vara), Aprende Rapido 5/5; 237-343 activos por página, lotes desde hace ~8 semanas = operador vivo; sin cara de persona.

@@ -196,3 +196,5 @@
 ## [2026-12-23] caza-auto | EN C operadores → 1 candidatos a bandeja
 
 ## [2026-12-23] caza-auto | BR A huella → 1 candidatos a bandeja
+
+## [2026-12-23] caza-auto | ES B psicofarmacologia-visual-es → 0 candidatos a bandeja
