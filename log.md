@@ -190,3 +190,5 @@
 ## [2026-12-22] caza-auto | BR B concursos-resumos-y-mapas-br (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | ES B fichas-visuales-guias-profesionales → 1 candidatos a bandeja
+
+## [2026-12-22] caza-auto | EU B ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja
