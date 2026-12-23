@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Psychology Approaches, Schematized — Psychology Approaches, Schematized US (GB/NZ mismas) · `mapas-mentales-pdf` · 2026-12-23 · sesión EN
+- **Qué es:** PDF/póster visual «every psychology theorist in one visual format» para estudiantes de psicología; precio no visible (embudo no verificado).
+- **Por qué es ganador:** cohorte 7+ **11/20 activos US** (21 en US+GB+NZ), un solo page_id · más viejo 13 d, ads de 12-10, 12-11, 12-16 y lote nuevo de 12-20/21 (operador vivo) · un único creativo «⭐⭐⭐⭐⭐» repetido · sin marca personal.
+- **Qué hacer:** modelar el producto tal cual (mapa/esquema por teórico y corriente, versión estudiante) · destino sugerido IT o DE (RO si hay demanda de licență) · ángulo «todas las teorías en un formato visual»; verificar con ALL que el destino no esté ocupado · molde distinto al clínico de descartados (aquí el comprador es estudiante).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1487208184480833 (cambiar `country=GB`/`NZ`).
+- **Landing:** no verificada desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día EN (2026-12-23):
+- Study Pages Co. (1385043808036718): ≥50/51 de 7+ con `exam` (subió desde 29/49 del 12-16; tarjeta 12-10 vigente); re-medir ~12-30.
+- Smart Digital (1383014634885117): 27/44 de 7+ con `volumes` (tarjeta 12-17 vigente); ráfaga nueva 12-21 (sulfur plant, core drilling, grinding mills).
+- Maestrías Digitales (1242730725591726): 115 activos, 0/50 de 7+ — apagó los lotes del 12-09/16 y rotó SKUs (216 police maps, Radiology Cards, US History/Civics/Science/Grammar 100 maps, IEP, Reading Code); re-medir ~12-30.
+- Digital Accademy (US): 0 activos con `exam`, apagó. Smarter Guides HQ: 1256 activos, 0/50 de 7+ (ráfaga ≤2 d); re-medir ~12-30. Excelbychris: 109 activos, vivo.
+
 EN 2026-12-22 tarde: nada que pase la vara; se barrió mapas-mentales-pdf (mind maps pdf GB/NZ, mind map study notes, concept maps bundle, one-page visual summaries, maps for therapists toolkit) — todo en ráfaga ≤4 d (cohorte 0), salvo Psychology Approaches Schematized 7/20.
 
 Señales del día EN (2026-12-22 tarde):
