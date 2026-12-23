@@ -1015,6 +1015,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 300 hărți mentale de asistent medical (PDF) — Impulso Digital RO · `mapas-enfermeria-it` · 2026-12-23 (mañana) · sesión EU
+- **Qué es:** «300 de hărți mentale de asistent medical» (mapas mentales de enfermería, PDF) + variante «Toată materia pe hărți, fără tocit» y «hărți mentale pentru concurs». Mismo molde que Martina Rossi IT («200 Mappe Concettuali di Infermieristica»). Precio no visible por API.
+- **Por qué es ganador:** cohorte **11 / 23** activos de 7+ días en RO, un solo page_id (7 ads «300 hărți… asistent medical» + 3 «Toată materia pe hărți» + 1 «pentru concurs»; el más viejo ~14 d; antes 1/25 el 12-19 y 5/9 el 12-01: el lote del 12-15 acaba de cumplir 7 d) · ≥3 fechas de creación y ≥1 ad de los últimos 30 d (operador vivo) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** RO ya lo corre el operador (hueco de RO cerrado); destino abierto = FR/DE. ⚠️ Antes, en la PC: la misma página mezcla SKUs en inglés para niños/hobby (Math Mystery, Spelling: se ignoran), y `descartados.md` tiene «Mappe Infusionali» (molde ProMind, IT 🔴): es otro SKU del mismo molde; decide el dueño. Verificar que no hay cara.
+- **Ads Library:** [RO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1339782509218557)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+EU 2026-12-23 (C operadores) señales:
+- Kit de Farmacologie. R (1568975386290580) RO: 9/19 de 7+ (antes 9/16), a 1 de la vara; lote del 12-17 (10 ads) cumple 7 d ~12-27/28 → re-medir ~12-28.
+- Kapidea (1520707171119936) IT: 21/21 de 7+ (21 est.), multi-SKU (OSS, ECG, impianti elettricista), sin ads nuevos desde ~12-07; ya tiene tarjeta.
+- Kit Online (694829257056991) IT: 9/27 de 7+, multi-SKU en inglés/francés/chino (Watch Repair = relojes excluido, Golf, Massage); sin oferta ≥10.
+- PrepMaster Digital Italia (1388312337700229) IT: 2407 est., 50 devueltos todos ≤2,2 d (0/50 de 7+), ráfaga diaria de lotes (greco, tributario, concorsi INPS/DSGA, GIS); re-medir ~12-30.
+- Martina Rossi (782531528270117) IT: 50/50 de 7+ (piso, 66 est.), sin lote nuevo; ya tiene tarjeta. ProfessionalHub IT (POCUS): 0 activos (apagó). Appuntistudiomedicina IT: 1 ad. «Rezident în Radiologie» RO: 0 activos por keyword.
 EU 2026-12-22 tarde (B perforar, ventilacion-mecanica-pdf): nada que pase la vara; se barrió cardiologia/neurologia/pediatria/terapia intensiva/emergenza 118 (IT), cardiologie/farmacologie/urgențe/ECG (RO) + 3 conteos page_id. Señales: Kit de Farmacologie. R RO 9/16 de 7+ (a 1 de la vara; lote de 7 ads del 12-21 cruza 7 d el 12-28; re-medir ~12-24/28; landing y precio no verificados); Smarter Guides HQ RO «Citirea ECG-ului» 13 ads ≤4 d, ráfaga; Studio Facile IT ráfaga >180 ads ≤2 d multitema, 0 con 7+ d. Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 EU 2026-12-22 (B perforar, mapas-enfermeria-it): nada que pase la vara; se barrió mappe concettuali infermieristica, schemi infermieri pdf, appunti infermieristica, concorso infermiere mappe (IT), hărți conceptuale/fișe asistenți (RO) + 5 conteos page_id. Señales: Martina Rossi IT cayó a 4 activos (el lote 50/50 se apagó); Appuntistudiomedicina IT (398765126644008) 160 ads históricos «3 anni di Infermieristica. Un solo bundle» pero 1 activo, re-medir ~12-29; Giulia Ferri IT 29 activos = molde en lista negra.
