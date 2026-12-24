@@ -234,6 +234,7 @@ La corrida de la tarde siempre es **B perforar** (lo dice `cazas/nube/NUBE.md` �
 Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de cazar (con «en curso») y
 la completa al terminar.
 
+| 2026-12-23 (tarde, 18:50) | EU | B perforar (miércoles tarde; superficial EU libre más viejo: biblioteca-schede-illustrate-it, última toca 12-17) | biblioteca-schede-illustrate-it | en curso | — | — |
 | 2026-12-22 (mañana, 06:50) | EU | B perforar (martes; superficial EU más viejo libre: mapas-enfermeria-it, última toca 12-11) | mapas-enfermeria-it | 5 kw IT + 2 RO + 5 conteos page_id (+ALL) | 0 tarjetas; Martina Rossi cayó a 4 activos, Giulia Ferri molde lista negra, Appuntistudiomedicina 160 hist./1 activo | sin cambio; Appuntistudiomedicina re-medir ~12-29 |
 | 2026-12-16 (tarde, 18:50) | EU | B perforar (miércoles tarde; superficial EU más viejo libre: ventilacion-mecanica-pdf, última toca 12-05) | ventilacion-mecanica-pdf | ventilazione meccanica, farmaci emergenza, BLS ALS, scale valutazione infermieristica, radiologia, anestesia (IT); ventilație, medicamente urgență, ecografie (RO, ALL) + 7 conteos page_id | 0 tarjetas; 4 señales | superficial |
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
