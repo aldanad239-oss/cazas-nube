@@ -749,6 +749,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-24: nada que pase la vara sin tarjeta previa; se barrió Maestro del Temario (23/30 de 7+), Mapa Fiscal (27/43, ráfaga nueva de nómina/liquidador/horas extra) y Consulta Clara (0, apagada) — los tres ya tienen tarjeta.
+
 ### 🎯 Todo Digital — packs de plantillas Excel para negocio a 90 MXN · `kits-oficina-laofi-es` (perforado) · 2026-12-23 tarde · sesión ES
 - **Qué es:** plantillas de Excel de gestión para pequeño negocio, un gancho por dolor (nómina, aguinaldo, margen por producto, horas extra, taller, caja del día) y «todo el pack de Excel por 90 MXN». Página genérica (no persona), MX.
 - **Por qué es ganador:** cohorte **14 / 27 activos** de 7+ días de un solo page_id, ads creados en 6 fechas distintas (10-16, 12-08, 12-11, 12-13, 12-22, 12-23) y ráfaga nueva de 2 días: operador vivo y escalando creativos.
