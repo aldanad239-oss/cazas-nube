@@ -348,6 +348,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Combos por edital «Caderno do Concurseiro» (TRT-8, PC-TO Oficial Investigador…) — cadernodoconcurseiro BR · `mapas-revision-por-concurso-br` · 2026-12-23 · sesión BR
+- **Qué es:** «COMBO <concurso> – <cargo> – Caderno do Concurseiro»: un combo digital por edital (TRT-8 Técnico Judiciário, PC-TO Oficial Investigador); formato exacto sin ver. Un revendedor (Bizupremium) vende el mismo «Combo TRT-8» a R$ 34,90 (aprox.). Página con nombre de marca, no de persona.
+- **Por qué es ganador:** **18 de 7+ días / 22 activos** de un solo page_id (112002716972022), ≥ 8 fechas de creación distintas, ad más viejo ~81 d, lote de 9 ads TRT-8 de ~8,4 d y 4 ads nuevos 12-20 (operador vivo) · avatar que estudia para concurso (no hobby) · reserva: producto/embudo sin ver (¿digital o impreso?).
+- **Qué hacer:** verificar en la PC qué entrega el combo (PDF/mapas/simulados) y el checkout; si es PDF por edital, llevar el molde «un combo por concurso» a IT (concorsi pubblici: tribunale/polizia) y RO (concursuri publice), luego DE/FR si el molde sirve.
+- **Ads Library:** [cadernodoconcurseiro BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=112002716972022)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC entregable, precio y checkout.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-23 tarde)**
+- Sandra Betina (105989792477225): **17/21 de 7+** («Toque em Saiba Mais» desde ~11 d; nuevos 12-22: «Receita Federal sem ser Auditor», «Sem montar resumo do zero»), pero producto no identificable por API y nombre de persona sin juzgar → verificar en la PC antes de tarjeta; ya figuraba con 62 ads de hoy el 12-05.
+- Mapa do Aprovado (1188080441064364): 8/21 de 7+, «Por Apenas R$10,00» (tribunales/TRT) → a 2 de la vara, re-medir ~12-30.
+- Ráfagas cohorte 0 (≤ 3 d): Ana Luíza Medeiros ~30 ads «Mapas Mentais para a OAB 2027», Vinicius Mota de Jesus 240 mapas OAB, Marcos Vinícius 250 mapas OAB (USD), O Concurseiro Aprova «Edital Ilustrado OAB», Revisação 0/8 (PRF/PCPE/Receita), Vida em Ordem «Apostila INSS desde R$ 10» → re-medir ~12-30.
+- DireitoReverso (158465880680804): ≥ 100 ads de juego «Memory Master / Estude enquanto joga», ráfaga ≤ 2,3 d; es app/juego, no PDF.
+
 ### 🎯 Kit de 76 documentos odontológicos — Larissa M · `recursos-consultorio-salud-br` (nuevo, apareció por huella 2026-12-23) · 2026-12-23 · sesión BR
 - **Qué es:** kit digital de plantillas editables para consultorio odontológico: «76 documentos odontológicos por menos de R$ 1,28 cada» (orçamento, orientações pós-operatórias por WhatsApp, documentos obligatorios para la fiscalización). Precio estimado ≤ R$ 97 (aprox.). Página «Larissa M»: nombre de persona abreviado, títulos centrados en el producto.
 - **Por qué es ganador:** **32 de 7+ días / 50 activos** (piso, 63 est.) de un solo page_id, ads desde ~62 d, 10+ fechas de creación distintas, 14 ads nuevos 12-21 (operador vivo) · producto para profesional que trabaja de eso (no hobby) · reserva: marca personal sin juzgar (cara no visible por API), embudo sin ver; longevidad por API, snapshot no verificado desde la nube.

@@ -202,3 +202,4 @@
 ## [2026-12-23] caza-auto | EU C operadores → 1 candidatos a bandeja
 
 ## [2026-12-23] caza-auto | EN B kits-herencia-familia-us (tarde) → 0 candidatos a bandeja
+## [2026-12-23] caza-auto | BR B perforar mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja
