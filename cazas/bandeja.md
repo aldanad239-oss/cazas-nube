@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 ADHD Founder Brain Map / Starter Kit — ADHD Founder US/GB/NZ · `adhd-founder-kit-us` · 2026-12-24 · sesión EN
+- **Qué es:** kit digital «Brain Map» (mapa/plan de 60 min «built from your answers») + «ADHD Founder Starter Kit» para emprendedores con TDAH (rotar proyectos, horas pico, sprints de 5 días); precio no visible (embudo no verificado).
+- **Por qué es ganador:** cohorte 7+ **≈46/50 activos** (US+GB+NZ, piso: API tope 50, 56 estimados), un solo page_id · ads de 7+ días desde el 10-26 hasta el 12-15 (≥8 fechas distintas; más viejo ≈59 d) y lote nuevo 12-22 (3 «Brainmap») + 12-18 (operador vivo) · varios ángulos rotando (rotación, 80 %, peak hours, factura) = testeo sostenido · sin cara en los títulos; el copy habla en 1ª persona («I run 15»), vigilar marca personal en el snapshot.
+- **Qué hacer:** modelar el kit (mapa de hábitos/proyectos + plan por respuestas) en PDF/plantilla · avatar «trabaja de eso» (emprendedor/freelancer con TDAH) · destino sugerido DE o FR (IT/RO si hay demanda); verificar con ALL que el destino no esté ocupado.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=767137706490421 (cambiar `country=GB`/`NZ`).
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día EN (2026-12-24):
+- FemBooks (1428908536975654) EN: ≥50 activos US, todo ≤4 d (lotes 12-20 y 12-23: CFE, BCCI, NNP, RNC-LRN, CMA, Praxis 5205, CNE, NCSN, COS…; cuadernos de examen profesional «58-60 pages»); cohorte 0; re-medir ~12-30.
+- Clarifyyourbrain (1317958161392214): 4/5 de 7+ (template «I run my life on»); bajo la vara.
+- Soul Made Press (290857440783698): ≥40 activos US witchy/tarot planner 90 % off; esoterismo/hobby → se ignora.
+- Digital Accademy-molde «Business Explained Instant PDF Download» (105964635528739): ads de hoy, sin medir; ya conocido.
+
 EN 2026-12-23 (tarde): nada que pase la vara; se barrió funeral planning checklist, caregiver binder, household binder printable, digital legacy, executor checklist, medication tracker (kits-herencia-familia-us).
 
 Señales del día EN (2026-12-23 tarde):
