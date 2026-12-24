@@ -25,6 +25,11 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-23 (tarde): nada que pase la vara; se barrió funeral planning checklist, caregiver binder, household binder printable, digital legacy, executor checklist, medication tracker (kits-herencia-familia-us).
+
+Señales del día EN (2026-12-23 tarde):
+- The Family Folder (487465484456721): ≥19/50 de 7+ US (73 activos; lote nuevo 12-22); tarjeta 12-15 vigente; re-medir ~12-30.
+- Caregiver Compass (1509904392206504): 0/4, todo ≤2 d (checklist Medicare/legal + caregiver binder); re-medir ~12-30.
 ### 🎯 Psychology Approaches, Schematized — Psychology Approaches, Schematized US (GB/NZ mismas) · `mapas-mentales-pdf` · 2026-12-23 · sesión EN
 - **Qué es:** PDF/póster visual «every psychology theorist in one visual format» para estudiantes de psicología; precio no visible (embudo no verificado).
 - **Por qué es ganador:** cohorte 7+ **11/20 activos US** (21 en US+GB+NZ), un solo page_id · más viejo 13 d, ads de 12-10, 12-11, 12-16 y lote nuevo de 12-20/21 (operador vivo) · un único creativo «⭐⭐⭐⭐⭐» repetido · sin marca personal.
