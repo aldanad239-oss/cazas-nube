@@ -203,3 +203,5 @@
 
 ## [2026-12-23] caza-auto | EN B kits-herencia-familia-us (tarde) → 0 candidatos a bandeja
 ## [2026-12-23] caza-auto | BR B perforar mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja
+
+## [2026-12-23] caza-auto | ES B kits-oficina-laofi-es (tarde) → 1 candidato a bandeja

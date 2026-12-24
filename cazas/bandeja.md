@@ -719,6 +719,18 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Todo Digital — packs de plantillas Excel para negocio a 90 MXN · `kits-oficina-laofi-es` (perforado) · 2026-12-23 tarde · sesión ES
+- **Qué es:** plantillas de Excel de gestión para pequeño negocio, un gancho por dolor (nómina, aguinaldo, margen por producto, horas extra, taller, caja del día) y «todo el pack de Excel por 90 MXN». Página genérica (no persona), MX.
+- **Por qué es ganador:** cohorte **14 / 27 activos** de 7+ días de un solo page_id, ads creados en 6 fechas distintas (10-16, 12-08, 12-11, 12-13, 12-22, 12-23) y ráfaga nueva de 2 días: operador vivo y escalando creativos.
+- **Qué hacer:** modelar el molde «un Excel = un dolor + pack completo a precio piso»; destino sugerido IT/DE/FR/RO (MX es fuente), ángulo nómina/margen/caja. Verificar en la PC qué entrega y si hay upsell.
+- **Ads Library (MX):** [Todo Digital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=916814288184704)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir. Precio piso 90 MXN (título del ad).
+- Evidencia: API; snapshot y embudo no verificados desde la nube · longevidad por API · Score 3/4 · Decisión: —
+
+Señales del día ES (2026-12-23 tarde):
+- Fer Rendon (1977647735819349) MXN: 12/43 de 7+, plantillas por giro (costeo de menú, constructoras) + «Chatea con nosotros»; nombre de persona/FRX → verificar marca personal en la PC; no va como tarjeta.
+- Excel Listo (1492172080638424) 1/10 (ráfaga ≤2 d); Gestión Profesional con Excel 1/4 (48 plantillas, USD 7); Organizando Con Excel PE 1/4 (S/ 10); Pixpify 0/6 (ráfaga 12-21): todos bajo la vara.
+
 ES 2026-12-23: nada que pase la vara; se barrió psicofarmacología/farmacología (psicofármacos, antidepresivos, farmacología enfermería, fichas de medicamentos) — Estudia Sencillo, Doctor PDF, Editorial Bialu, Magic Digital Store, Educación Online GT todos en ráfaga cohorte 0 (re-medir ~12-30); Medical System 1/7; Shopping Latam 6 de 7+ multitema.
 
 ### 🎯 «54 fichas para explorar X» — rama salud/técnica de la red Aprendia MX (amplía la tarjeta del 12-05) · `fichas-visuales-guias-profesionales` · 2026-12-22 tarde · sesión ES
