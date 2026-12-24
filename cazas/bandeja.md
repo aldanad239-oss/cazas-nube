@@ -363,6 +363,21 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías PDF de plantão médico (Gasometria, Antibióticos, Fluidoterapia, Manual do Plantão) — Descomplica medical BR · `guias-prescricao-medicina-br` · 2026-12-24 · sesión BR
+- **Qué es:** serie de guías rápidas para médicos de guardia/residentes: «Guia Completo de Gasometria», «Guia Rápido de Antibióticos», «Guia de Fluidoterapia», «Manual do Plantão», «10 esquemas do residente»; formato y precio sin ver (ads con «7 dias para testar»).
+- **Por qué es ganador:** **17 de 7+ días / 31 activos** de un solo page_id (1482831968243606), 4 fechas de creación distintas, ad más viejo ~14 d, lotes nuevos de 12-22 (≈3 d) → operador vivo y escalando; página de marca (sin persona; ojo: copy usa «Doutora, e o rim?»). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** verificar en la PC si es PDF a pago único o suscripción/app («7 dias para testar» huele a trial); si es PDF por guía, modelar «una guía por problema de guardia» y llevarlo a IT (guardia medica/infermieri) y DE (Notfall-Leitfäden); mismo molde que Medicos do Futuro (12-16).
+- **Ads Library:** [Descomplica medical BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1482831968243606)
+- **Landing:** no visible desde la nube (el API no trae URL); embudo no verificado: verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e · Decisión: —
+
+**Señales del día BR (2026-12-24):**
+- CalcMed (111181188430390): 27 de 7+/32 activos pero es **app** gratuita («Baixe grátis») → no es infoproducto; observar como competidor de Guia do Plantão.
+- Guia do Plantão (1404220732772226): 5 ads de hoy-ayer, «R$ 49, uma vez só, sem mensalidade», 149 condiciones; cohorte 0 → re-medir ~12-31.
+- PedPronto (1444844968701492): 6/9 de 7+ (calculadora de dosis pediátricas, probable app); <10.
+- Notas da Enfermeira (223350674198605): 6/6 de 7+ («Checklist de Triagem», «Edição 2026 Urgências»), <10.
+- Dr. Francys de Luca (1387543654446060): «Manual de Prescrição 2027 em PDF» 0/6 (≤2 d, persona «Dr.») y Plantão Pediátrico (1538908155969577) 0/9 (≤2,9 d): re-medir ~12-31.
+
 ### 🎯 Combos por edital «Caderno do Concurseiro» (TRT-8, PC-TO Oficial Investigador…) — cadernodoconcurseiro BR · `mapas-revision-por-concurso-br` · 2026-12-23 · sesión BR
 - **Qué es:** «COMBO <concurso> – <cargo> – Caderno do Concurseiro»: un combo digital por edital (TRT-8 Técnico Judiciário, PC-TO Oficial Investigador); formato exacto sin ver. Un revendedor (Bizupremium) vende el mismo «Combo TRT-8» a R$ 34,90 (aprox.). Página con nombre de marca, no de persona.
 - **Por qué es ganador:** **18 de 7+ días / 22 activos** de un solo page_id (112002716972022), ≥ 8 fechas de creación distintas, ad más viejo ~81 d, lote de 9 ads TRT-8 de ~8,4 d y 4 ads nuevos 12-20 (operador vivo) · avatar que estudia para concurso (no hobby) · reserva: producto/embudo sin ver (¿digital o impreso?).
