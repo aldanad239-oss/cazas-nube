@@ -1078,6 +1078,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 DSM-5-TR en 200 schede visive (PDF) — Visiva · Psicologia e Medicina IT · `psicopatologia-schede-visive-it` · 2026-12-24 (mañana) · sesión EU
+- **Qué es:** «Il DSM-5-TR in 200 schede visive» (PDF para estudiantes de psicología/medicina: 62 disturbi con caso clínico, 200 schede, 5 bonus + 347 flashcard Anki). Precio en el copy: **14,90 €** («Valore 110 €, oggi 14,90 €»). Página de marca, sin cara.
+- **Por qué es ganador:** cohorte **29 / 48** activos de 7+ días en IT, un solo page_id (conteo completo, 48 < 50) · lotes creados desde 11-14 hasta hoy (el más viejo ~40 d) · ≥3 fechas distintas y ads de hoy (operador vivo) · es el mismo molde de la tarjeta BR «Domine Psicopatologia» (12-10) y de los clones ES: ya validado en 3 mercados · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «fichas visuales de psicopatología (DSM-5-TR) + flashcards Anki» a precio de impulso (~14,90 €); IT ya lo corre el operador (hueco cerrado), destino abierto = **RO** (sin operador con cohorte) y FR/DE. Ángulo: «non confondere più i disturbi», examen de enero + tirocinio.
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1442146142313710)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 (embudo sin verificar) · Decisión: —
+
+EU 2026-12-24 (A huella) señales:
+- Genurana (1305720985960665) IT: 16/31 de 7+ («Mai più agende di carta», «Tutte le tue visite in un unico posto»), pero oferta no identificable por API (agenda/app o regalo, posible físico); no pasa gate. Otra página hermana nueva (1580109788508311) ≤3 d.
+- Smarter Guides HQ IT (1459644813890377): ráfaga multitema (OSS, F-gas, saldatura, gru, DM 140) ≤4 d; oficios, ya conocida por EN.
+- Rosacademy IT (PDF docentes, 14,99 €), Agora Digital IT, Pazi Products IT (Planner 2027 9,90 €): 1-3 ads ≤4 d, cohorte 0.
+- Sr. Sales COP/IT «210 disturbi mentali in schede visive» (clon del molde, ad de 12-16, 1 ad).
+- RO: nada que modelar con huellas nuevas (dropship, cursos con cara, oficios).
 EU 2026-12-23 (tarde): nada que pase la vara; se barrió veterinaria, psicología, biología/laboratorio, atlante illustrato, diritto, ingegneria (IT) y veterinar/biologie/psihologie (RO). Señales: Lumora IT fábrica multitema 8 activos sin SKU ≥10 (vet. anatomía 3); Croba IT/EN «80 parametri dell'acqua» 0/10 ráfaga ≤4 d (re-medir ~12-30); Digital Corner RO 0/123 ráfaga multitema; Studio Facile y PSI Digital IT ráfaga ≤1,5 d.
 
 ### 🎯 300 hărți mentale de asistent medical (PDF) — Impulso Digital RO · `mapas-enfermeria-it` · 2026-12-23 (mañana) · sesión EU

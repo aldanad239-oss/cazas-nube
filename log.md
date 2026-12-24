@@ -213,3 +213,5 @@
 ## [2026-12-24] caza-auto | BR B perforar guias-prescricao-medicina-br → 1 candidatos a bandeja
 
 ## [2026-12-24] caza-auto | ES C operadores → 0 candidatos a bandeja
+
+## [2026-12-24] caza-auto | EU A huella → 1 candidatos a bandeja
