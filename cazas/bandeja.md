@@ -1046,6 +1046,7 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-23 (tarde): nada que pase la vara; se barrió veterinaria, psicología, biología/laboratorio, atlante illustrato, diritto, ingegneria (IT) y veterinar/biologie/psihologie (RO). Señales: Lumora IT fábrica multitema 8 activos sin SKU ≥10 (vet. anatomía 3); Croba IT/EN «80 parametri dell'acqua» 0/10 ráfaga ≤4 d (re-medir ~12-30); Digital Corner RO 0/123 ráfaga multitema; Studio Facile y PSI Digital IT ráfaga ≤1,5 d.
 
 ### 🎯 300 hărți mentale de asistent medical (PDF) — Impulso Digital RO · `mapas-enfermeria-it` · 2026-12-23 (mañana) · sesión EU
 - **Qué es:** «300 de hărți mentale de asistent medical» (mapas mentales de enfermería, PDF) + variante «Toată materia pe hărți, fără tocit» y «hărți mentale pentru concurs». Mismo molde que Martina Rossi IT («200 Mappe Concettuali di Infermieristica»). Precio no visible por API.
