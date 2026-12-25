@@ -223,3 +223,4 @@
 ## [2026-12-24] caza-auto | EU B guardia-medica-residentes (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-25] caza-auto | EN B guias-examen-ilustradas → 0 candidatos a bandeja
+## [2026-12-25] caza-auto | BR C operadores — → 0 candidatos a bandeja

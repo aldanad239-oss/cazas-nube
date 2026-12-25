@@ -367,6 +367,15 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-25: nada que pase la vara; se siguieron 8 operadores (Editora Amaral, Mapas da Guarda, Joneson Paz, Farmácia Mapeada, Vórtice, Prof Fabio Zouain, Mente Contábil, Mapas Visuais) + re-medición de Descomplica medical.
+
+**Señales del día BR (2026-12-25):**
+- Descomplica medical (tarjeta 12-24) apagó: 0 activos con ACTIVE (31 ayer); el ALL muestra 186 ads, últimos lotes 12-22/23 → la tarjeta del 12-24 quedó sin cohorte viva.
+- Editora Amaral: lote 12-24/25 de SKUs nuevos (BNB Analista Bancário «287 mapas», Apoio/Monitor SEDF, Urbano DF) cohorte 0 (≤3 d); TRT-4/8/23/MG ≥44/50 de 7+, sigue vivo (ya tarjeta 12-17).
+- Joneson Paz Psicologia 37/37 de 7+ (un solo creativo, sin ads nuevos desde ~12-13); ya tarjeta 12-10.
+- Prof Fabio Zouain 10/10 de 7+ pero es página de persona (marca personal): no va.
+- Vórtice Concursos y Mente Contábil: 0 activos (apagaron); Mapas da Guarda 6/6 (<10).
+
 BR 2026-12-24 tarde: nada que pase la vara; se barrió atlas-visual-saude-br (anatomia, ECG, radiologia, enfermagem, semiologia); mejores: Alice Kelly Lima 3/8, Nina Costa 0/10 (lote de 6,4 d, re-medir ~12-26), Sophia Meireles DSM-5-TR 0/18 (≤3 d).
 
 ### 🎯 Guías PDF de plantão médico (Gasometria, Antibióticos, Fluidoterapia, Manual do Plantão) — Descomplica medical BR · `guias-prescricao-medicina-br` · 2026-12-24 · sesión BR
