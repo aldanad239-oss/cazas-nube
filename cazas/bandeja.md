@@ -764,6 +764,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-25: nada que pase la vara; se barrió guía PDF acceso inmediato, paso a paso plantillas, te lo envío por WhatsApp PDF, checklist editable — Sector Digital (0/≥50, ráfaga ≤3 d), Neuromapa360pro (0/22, ráfaga 12-24) y Guías Prácticas (0/32) tienen cohorte 0; re-medir ~01-01.
+
 ES 2026-12-24: nada que pase la vara sin tarjeta previa; se barrió Maestro del Temario (23/30 de 7+), Mapa Fiscal (27/43, ráfaga nueva de nómina/liquidador/horas extra) y Consulta Clara (0, apagada) — los tres ya tienen tarjeta.
 
 ### 🎯 Todo Digital — packs de plantillas Excel para negocio a 90 MXN · `kits-oficina-laofi-es` (perforado) · 2026-12-23 tarde · sesión ES

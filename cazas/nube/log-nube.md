@@ -11,3 +11,4 @@
 - 2026-12-15 tarde BR: conflicto de git en `cazas/cola.md` al pushear la línea «en curso» (otra rutina escribió la bitácora); resuelto conservando ambas líneas.
 
 - 2026-12-15 ES tarde: WebFetch a www.facebook.com no resuelve (ENOTFOUND, host fuera del network permitido); API sin fallas.
+- 2026-12-25 ES: el push a main no se hizo: el entorno limita a la rama main-ehawih; el trabajo queda en origin/main-ehawih.
