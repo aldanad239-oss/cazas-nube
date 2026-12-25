@@ -215,3 +215,5 @@
 ## [2026-12-24] caza-auto | ES C operadores → 0 candidatos a bandeja
 
 ## [2026-12-24] caza-auto | EU A huella → 1 candidatos a bandeja
+
+## [2026-12-24] caza-auto | EN B planners-2027-imprimibles (tarde) → 0 candidatos a bandeja

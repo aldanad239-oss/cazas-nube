@@ -25,6 +25,8 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-24 (tarde): nada que pase la vara; se barrió planners por profesión (social worker, lawyer, student/notion, content creator, teacher, freelance/pricing kit, nurse) y planner genérico. Señales: Hall Growth Group (1539013459292376) kit de precios freelance, 3 ads ≤2 d, re-medir ~01-05; Inside Daily es red multi-oferta, ignorar.
+
 ### 🎯 ADHD Founder Brain Map / Starter Kit — ADHD Founder US/GB/NZ · `adhd-founder-kit-us` · 2026-12-24 · sesión EN
 - **Qué es:** kit digital «Brain Map» (mapa/plan de 60 min «built from your answers») + «ADHD Founder Starter Kit» para emprendedores con TDAH (rotar proyectos, horas pico, sprints de 5 días); precio no visible (embudo no verificado).
 - **Por qué es ganador:** cohorte 7+ **≈46/50 activos** (US+GB+NZ, piso: API tope 50, 56 estimados), un solo page_id · ads de 7+ días desde el 10-26 hasta el 12-15 (≥8 fechas distintas; más viejo ≈59 d) y lote nuevo 12-22 (3 «Brainmap») + 12-18 (operador vivo) · varios ángulos rotando (rotación, 80 %, peak hours, factura) = testeo sostenido · sin cara en los títulos; el copy habla en 1ª persona («I run 15»), vigilar marca personal en el snapshot.
