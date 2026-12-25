@@ -221,3 +221,5 @@
 ## [2026-12-24] caza-auto | BR B atlas-visual-saude-br (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-24] caza-auto | EU B guardia-medica-residentes (tarde) → 1 candidatos a bandeja
+
+## [2026-12-25] caza-auto | EN B guias-examen-ilustradas → 0 candidatos a bandeja
