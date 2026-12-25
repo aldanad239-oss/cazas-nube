@@ -753,6 +753,19 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «84 clases ya escritas» — planificaciones de clase por materia para docentes (7 tomos) — MasterLabs + CMDigital (molde «6 tomos + 5 bonos») AR/bloque ES · `kits-contables-pdf-excel` (apareció al perforar) · 2026-12-24 tarde · sesión ES
+- **Qué es:** packs PDF para profesores: «84 clases ya escritas / todo el programa 2027 en 7 tomos» por materia (Ciudadanía, Economía, Contabilidad, acoso escolar, desinformación; ciclo lectivo AR, «lista para marzo»), en USD. Hermano de molde: CMDigital «Mega Pack Profesor de <materia> 2027 · 6 tomos + 5 bonos» (matemática, economía, informática, biología, arte, turismo). Páginas de marca genérica, sin persona.
+- **Por qué es ganador:** MasterLabs (978002408725922) **≥38 de 7+ días entre 50 devueltos / 67 activos en AR** (≥29/50 en el bloque; más viejo ≈17 d en el tope de 50, lotes 12-02/12-06/12-10/12-14/12-17/12-22 y ráfaga nueva de 12-22), un solo page_id. Segundo operador: CMDigital (962417550298160) ≥14/50 de 7+ (86 activos con «2027», lotes 12-12/12-19/12-22). Sin zombis: ≥3 fechas distintas y ads creados hace ≤2 d.
+- **Qué hacer:** modelar el molde «programa anual escrito clase por clase + bonos» para un docente/profesional concreto, no multimateria · destino sugerido IT/RO/FR/DE (ES es fuente; programa escolar → llevarlo a la materia equivalente de cada país) · ángulo «lista para marzo / nunca más prepares la clase». Ojo: CMDigital mezcla música y oficios agrícolas (excluidos): no tocarlos; MasterLabs también tiene un SKU «84 protocolos» de apertura/capacitación de equipos (otra rama, sin medir).
+- **Ads Library (AR):** [MasterLabs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=978002408725922) · [CMDigital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=962417550298160)
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC qué entrega (¿PDF o carpeta Drive?), precio y si ambas páginas son un mismo operador.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · longevidad por API · Score 3/4 · Decisión: —
+
+Señales del día ES (2026-12-24 tarde):
+- Andrea (1514478781740559) 15/15 de 7+ (más viejo ≈44 d, lote 12-09): «7 cuadernillos + 5 plantillas de Excel», misma oferta que Ebookify/Formación Práctica (tarjeta vigente); sin cambio, nombre propio sin cara visible.
+- Kit Contable México (1433393123200580) 0/15 y Estudio Ordenado (planilla para estudios contables) 0/10: ráfagas de ≤6 d, re-medir ~12-31. Formación Práctica sigue vivo (9 activos, lote nuevo 12-24, SKU «7 cuadernillos de impuestos 2027»; 0/9 de 7+ en esta rebanada). Aula Profesional (AR) 9/12 de 7+, a 1 de la vara (Kit Contable 2027 «4 PDF + Excel»): re-medir ~12-28. Contador en Acción: 0 activos (apagó).
+- Impuestos autónomos / contadores: `planillas excel contadores` solo da apps de nómina y estudios (servicio); Sueldos Resueltos AR (planilla de sueldos «antes de la reforma») 2 ads de ≤2 d.
+
 ES 2026-12-24: nada que pase la vara sin tarjeta previa; se barrió Maestro del Temario (23/30 de 7+), Mapa Fiscal (27/43, ráfaga nueva de nómina/liquidador/horas extra) y Consulta Clara (0, apagada) — los tres ya tienen tarjeta.
 
 ### 🎯 Todo Digital — packs de plantillas Excel para negocio a 90 MXN · `kits-oficina-laofi-es` (perforado) · 2026-12-23 tarde · sesión ES

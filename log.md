@@ -219,3 +219,4 @@
 ## [2026-12-24] caza-auto | EN B planners-2027-imprimibles (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-24] caza-auto | BR B atlas-visual-saude-br (tarde) → 0 candidatos a bandeja
+## [2026-12-24] caza-auto | ES B kits-contables-pdf-excel (tarde) → 1 candidato a bandeja
