@@ -1094,6 +1094,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-25: nada que pase la vara; se barrió partita IVA/forfettario, ragioneria/bilancio, excel gestione spese/preventivi (IT) y fișe contabilitate, PFA, declarația unică, salarii (RO, ACTIVE+ALL). Señales: Smarter Guides HQ IT «Ragioneria su schemi disegnati» SKU 8/11 de 7+ (fábrica multitema, <10); Studio Facile IT (1514140218449201) fábrica nueva ≥50 activos «48 tavole illustrate», todo ≤3 d, cohorte 0; Skills Illustrated RO 15 activos ≤4 d (cohorte 0, multitema «+ 2 cărți cadou»); kits «Contabilitate/Kit Contabil 2027» RO (Aura Studio, Marco Media, Melisa López, In pictures books) apagados.
+
 ### 🎯 Prescrizioni Pronte per la Guardia Medica (modelos PDF para médicos de guardia) — Pescrizioniprontee IT · `guardia-medica-residentes` · 2026-12-24 (tarde) · sesión EU
 - **Qué es:** «Prescrizioni Pronte per la Guardia Medica | Modelli e schemi operativi»: modelos/esquemas de prescripciones listos para médicos de guardia (PDF). Precio y copy no visibles por API. Página de marca, sin persona en los títulos.
 - **Por qué es ganador:** cohorte **10 / 30** activos de 7+ días en IT, un solo page_id (conteo completo, 30 < 50) · lotes desde 12-07 (~18 d) hasta 12-22; ≥3 fechas y ads de las últimas 30 h (operador vivo) · **reserva:** el 12-18 esta sesión midió 0 activos (lote apagado) y hoy hay 30: puede ser reactivación on/off, re-medir ~12-31 · cohorte justo en la vara.
