@@ -1083,6 +1083,19 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Prescrizioni Pronte per la Guardia Medica (modelos PDF para médicos de guardia) — Pescrizioniprontee IT · `guardia-medica-residentes` · 2026-12-24 (tarde) · sesión EU
+- **Qué es:** «Prescrizioni Pronte per la Guardia Medica | Modelli e schemi operativi»: modelos/esquemas de prescripciones listos para médicos de guardia (PDF). Precio y copy no visibles por API. Página de marca, sin persona en los títulos.
+- **Por qué es ganador:** cohorte **10 / 30** activos de 7+ días en IT, un solo page_id (conteo completo, 30 < 50) · lotes desde 12-07 (~18 d) hasta 12-22; ≥3 fechas y ads de las últimas 30 h (operador vivo) · **reserva:** el 12-18 esta sesión midió 0 activos (lote apagado) y hoy hay 30: puede ser reactivación on/off, re-medir ~12-31 · cohorte justo en la vara.
+- **Qué hacer:** verificar landing y precio en la PC; si es PDF de bajo ticket, modelar «prescripciones/esquemas operativos para guardia» por especialidad. IT lo corre el operador; destino abierto = RO / FR / DE.
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1183381994868494)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 2/4 (embudo y precio sin verificar, riesgo on/off) · Decisión: —
+
+EU 2026-12-24 (tarde) señales:
+- Silvia Moretti IT: 9 ads de hoy («100 mappe di primo soccorso per le case italiane», «La RCP in una pagina»), cohorte 0; primer soccorso para casas/docentes (avatar padres/docentes).
+- Fenix Library RO «Ecografie generală: 57 de pagini»: 3 ads (12-01), cohorte 3.
+- Smarter Guides HQ IT «Pediatria pratica in Italia» 2 ads; Ramas de la Medicina IT «Sistema Visivo di Anestesia» 1 ad.
+
 ### 🎯 DSM-5-TR en 200 schede visive (PDF) — Visiva · Psicologia e Medicina IT · `psicopatologia-schede-visive-it` · 2026-12-24 (mañana) · sesión EU
 - **Qué es:** «Il DSM-5-TR in 200 schede visive» (PDF para estudiantes de psicología/medicina: 62 disturbi con caso clínico, 200 schede, 5 bonus + 347 flashcard Anki). Precio en el copy: **14,90 €** («Valore 110 €, oggi 14,90 €»). Página de marca, sin cara.
 - **Por qué es ganador:** cohorte **29 / 48** activos de 7+ días en IT, un solo page_id (conteo completo, 48 < 50) · lotes creados desde 11-14 hasta hoy (el más viejo ~40 d) · ≥3 fechas distintas y ads de hoy (operador vivo) · es el mismo molde de la tarjeta BR «Domine Psicopatologia» (12-10) y de los clones ES: ya validado en 3 mercados · longevidad por API, snapshot no verificado desde la nube.
