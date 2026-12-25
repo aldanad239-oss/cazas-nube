@@ -365,6 +365,8 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-24 tarde: nada que pase la vara; se barrió atlas-visual-saude-br (anatomia, ECG, radiologia, enfermagem, semiologia); mejores: Alice Kelly Lima 3/8, Nina Costa 0/10 (lote de 6,4 d, re-medir ~12-26), Sophia Meireles DSM-5-TR 0/18 (≤3 d).
+
 ### 🎯 Guías PDF de plantão médico (Gasometria, Antibióticos, Fluidoterapia, Manual do Plantão) — Descomplica medical BR · `guias-prescricao-medicina-br` · 2026-12-24 · sesión BR
 - **Qué es:** serie de guías rápidas para médicos de guardia/residentes: «Guia Completo de Gasometria», «Guia Rápido de Antibióticos», «Guia de Fluidoterapia», «Manual do Plantão», «10 esquemas do residente»; formato y precio sin ver (ads con «7 dias para testar»).
 - **Por qué es ganador:** **17 de 7+ días / 31 activos** de un solo page_id (1482831968243606), 4 fechas de creación distintas, ad más viejo ~14 d, lotes nuevos de 12-22 (≈3 d) → operador vivo y escalando; página de marca (sin persona; ojo: copy usa «Doutora, e o rim?»). Longevidad por API, snapshot no verificado desde la nube.
