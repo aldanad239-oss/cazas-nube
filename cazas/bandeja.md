@@ -371,6 +371,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «<Disciplina> Na Prática» (+1253 Professores Aprovam) — Biologia Na Prática BR · `red-materiais-professores-br` · 2026-12-26 · sesión BR
+- **Qué es:** red de páginas por asignatura (Biologia, Filosofia e Sociologia, História, Literatura) que vende un material para docentes con el copy «+1253 Professores Aprovam ✅»; producto, formato y precio sin ver (la API no trae URL ni cuerpo).
+- **Por qué es ganador:** **15 de 7+ días / 32 activos** de un solo page_id (1232854406588902; 32 < 50, conteo completo), ad más viejo ~100 d, ≥ 10 fechas de creación distintas, 11 ads nuevos 12-23 a 12-26 (operador vivo); la hermana Filosofia e Sociologia Na Prática tiene 10/21 (no se suma) y es el mismo molde por materia.
+- **Qué hacer:** verificar en la PC qué se vende (¿preparación para concursos/temporarios docentes, planes de clase, mapas?), el precio y el tipo de embudo antes de decidir; si es material por asignatura para profesores, llevar el molde «un pack por materia» a IT (docenti, concorso scuola) y RO, luego DE/FR.
+- **Ads Library:** [Biologia Na Prática](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1232854406588902) · [Filosofia e Sociologia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1219803281219713)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC qué vende, precio y tipo de embudo.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-26)**
+- Kits Digitais BR (1495456776979555): 5/11 de 7+, planners/kits financieros + «Atividades Sem Tela» (padres), lote nuevo 12-24; re-medir ~01-05.
+- Campo Práctico (1209505222250449) 0/11 planilhas pecuárias y «120 casos de bovinos»; QOLO (1482688468255303) 0/8 propuestas solares y reforma R$ 29,90-39,90; Prof. Marcela Ferraz (968875016320080) 0/9 eléctrica náutica en volúmenes: todos ≤ 1 d, re-medir ~01-02.
+- História Na Prática (1535968022932310) 0/16 «+150 Peças de Teatro de História» (≤ 5,3 d), misma red que la tarjeta.
+- ateneuaudazes (113105345046990): 8 ads, el más viejo ~14 d, manuales R$ 19,90-37 y curso BM/Bombeiros R$ 397; cohorte < 10.
+
 ### 🎯 «120 Mapas Mentais» Guarda Municipal de Imperatriz-MA (pre-edital) — Prepara Imperatriz BR · `mapas-guardas-municipais-br` · 2026-12-25 · sesión BR
 - **Qué es:** pack de mapas mentais en PDF para el concurso de la Guarda Municipal de Imperatriz (MA), «120 Mapas Mentais — Preparação pré-edital»; embudo «Toque em SAIBA MAIS / Digite EU QUERO» (comentario/WhatsApp-Messenger, copy sin texto por API), precio no visible (piso desconocido); moneda de los ads USD.
 - **Por qué es ganador:** **17 de 7+ días / 28 activos** de un solo page_id (1405663105962450; 28 < 50, conteo completo), ≥ 10 fechas de creación distintas, ad más viejo ~75 d, ads nuevos 12-22 a 12-23 (operador vivo), 74 ads históricos (ALL) con la misma creatividad rotando desde octubre · un solo operador, sin marca personal.
