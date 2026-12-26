@@ -370,6 +370,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «120 Mapas Mentais» Guarda Municipal de Imperatriz-MA (pre-edital) — Prepara Imperatriz BR · `mapas-guardas-municipais-br` · 2026-12-25 · sesión BR
+- **Qué es:** pack de mapas mentais en PDF para el concurso de la Guarda Municipal de Imperatriz (MA), «120 Mapas Mentais — Preparação pré-edital»; embudo «Toque em SAIBA MAIS / Digite EU QUERO» (comentario/WhatsApp-Messenger, copy sin texto por API), precio no visible (piso desconocido); moneda de los ads USD.
+- **Por qué es ganador:** **17 de 7+ días / 28 activos** de un solo page_id (1405663105962450; 28 < 50, conteo completo), ≥ 10 fechas de creación distintas, ad más viejo ~75 d, ads nuevos 12-22 a 12-23 (operador vivo), 74 ads históricos (ALL) con la misma creatividad rotando desde octubre · un solo operador, sin marca personal.
+- **Qué hacer:** verificar en la PC entregable, precio y el embudo (WhatsApp/Messenger: nunca escribirle al vendedor); si es PDF por concurso local, llevar el molde «mapas del concurso de TU ciudad, antes del edital» a IT (polizia locale / concorsi comunali) y RO (poliția locală), luego DE/FR si el mercado lo pide; ángulo: pre-edital + ciudad concreta.
+- **Ads Library:** [Prepara Imperatriz BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1405663105962450)
+- **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC qué vende, precio y tipo de embudo.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-25 tarde)**
+- CapiResumo (1540932125773113): 0/16 de 7+ (más viejo 4,6 d), «147 mapas de TI em 7 volumes» / TI de la PC-TO: lote nuevo, re-medir ~12-30.
+- DireitoReverso (158465880680804): ≥50 ads de «Estude enquanto joga / Memory Master» (juego/app), todos ≤ 3,8 d, cohorte 0; ya visto 12-23.
+- Rumo à PC-TO (1581202318399486): 0/11, «Combo PC-TO 823 páginas + 640 questões» R$ 15 (promo de Natal), ≤ 1 d: re-medir ~12-31 (molde Caderno do Concurseiro).
+- Kit GCM (1563549860171918): 0/5 (hoy), «Kit GCM completo R$ 19,90»; Felipe Resumão (759042973953984): ≥50 ads de resumões (ANPD, SEEDF, Gramado), todos ≤ 2,8 d, cohorte 0; DG Arpi 0/4; Take Estudos 0/2.
+- Prepara Imperatriz y Sandra Betina (ya señal 12-23) comparten el mismo copy «Toque em SAIBA MAIS»: posible mismo operador o plantilla; verificar en la PC.
+
+
 BR 2026-12-25: nada que pase la vara; se siguieron 8 operadores (Editora Amaral, Mapas da Guarda, Joneson Paz, Farmácia Mapeada, Vórtice, Prof Fabio Zouain, Mente Contábil, Mapas Visuais) + re-medición de Descomplica medical.
 
 **Señales del día BR (2026-12-25):**
