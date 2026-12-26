@@ -236,3 +236,4 @@
 ## [2026-12-26] caza-auto | BR A huella → 1 candidatos a bandeja
 
 ## [2026-12-26] caza-auto | ES B perforar fichas-psicologia-visual-es → 0 candidatos a bandeja
+## [2026-12-26] caza-auto | EU C agenda → 0 candidatos a bandeja
