@@ -798,6 +798,15 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-26 mañana: nada que pase la vara; se barrió psicología infantil, neuropsicología, psicodiagnóstico, TCC adolescentes, mapas visuales psicología, psicopedagogía (fichas-psicologia-visual-es): Mente Académica 0/50 (ráfaga ≤4,4 d), Momentos Mágicos cohorte 0.
+
+Señales del día ES (2026-12-26 mañana):
+- Mente Académica (1239880759219492): «200 Mapas Visuales de Neuropsicología», 523 activos, todos creados 12-22 a 12-26 (cohorte 0/50); re-medir ~01-02; producto y embudo no verificados desde la nube.
+- Momentos Mágicos (108491244898181): «OFERTA + BONOS [AQUÍ]» (PEN), ~35 ads creados hoy, sin copy por API; verificar en la PC qué vende.
+- Media Center México (102603028861491): megapack «$99» multi-SKU (74 activos); sigue sin tarjeta, molde pack-de-todo.
+
+(Evidencia: API; snapshot y embudo no verificados desde la nube)
+
 ES 2026-12-25 tarde: nada que pase la vara; se barrió NOM-035/RR.HH./SG-SST/IPER (seguridad-e-higiene-capacitacion): RH en Regla 30/30 pero sin título ni copy por API (no se sabe qué vende), Kit RR.HH. Chile 0/8, Red Aplicada 4/10.
 
 Señales del día ES (2026-12-25 tarde):
