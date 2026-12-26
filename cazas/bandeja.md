@@ -25,6 +25,9 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-25 (tarde): nada que pase la vara; se barrió planes-de-clase-instructores (lesson plans instructors, fire service instructor, facilitator guide curriculum, training plan for coaches, teaching resources bundle + page_id Whitmore/Parker): la red «Instructor Lesson Plans» (Whitmore ya con tarjeta) suma páginas nuevas en lotes ≤5 d, cohorte 0
+- Señal EN: Olivia Parker (1517867751399044) «Veterans Peer Support Group Curriculum» 11 ads de 7+ d pero lote único del 12-17 (una sola fecha) y misma red/hermana de Whitmore; no se carda.
+- Señal EN: Laura Brophy PhD (1505571852634034), Matthew Robinson (744302662107312) y Francis Rutherford (107980470978131) replican la plantilla (lotes 12-20 a 12-25, sports/support group/surgical tech); re-medir ~01-02.
 EN 2026-12-25 mañana: nada que pase la vara; se barrió guias-examen-ilustradas (exam cheat sheet, NCLEX, Praxis, PMP, CPA, OSCE GB/NZ, flashcards, nursing bundle + 5 conteos page_id): Aprender Facil 56 activos con cohorte 0 (ráfaga ≤2,7 d, multi-idioma), Tienda del Estudiante 4/13, PM Clarity 7 activos ≤3 d.
 - Señal EN: Aprender Facil (1459938440533830) lanza cuadernos ilustrados multi-idioma (EN/ES/KO/RU) en US; re-medir ~01-02.
 EN 2026-12-24 (tarde): nada que pase la vara; se barrió planners por profesión (social worker, lawyer, student/notion, content creator, teacher, freelance/pricing kit, nurse) y planner genérico. Señales: Hall Growth Group (1539013459292376) kit de precios freelance, 3 ads ≤2 d, re-medir ~01-05; Inside Daily es red multi-oferta, ignorar.

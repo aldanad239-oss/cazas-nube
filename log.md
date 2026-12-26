@@ -225,3 +225,4 @@
 ## [2026-12-25] caza-auto | EN B guias-examen-ilustradas → 0 candidatos a bandeja
 ## [2026-12-25] caza-auto | BR C operadores — → 0 candidatos a bandeja
 ## [2026-12-25] caza-auto | EU B perforar kits-contables-pdf-excel → 0 candidatos a bandeja
+## [2026-12-25] caza-auto | EN B perforar planes-de-clase-instructores (tarde) → 0 candidatos a bandeja
