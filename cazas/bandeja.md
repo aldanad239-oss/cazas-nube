@@ -1120,6 +1120,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mappe per Concorsi — «il programma in ~150 mappe» por concurso público (mapas PDF) — Mappe per Concorsi IT · `mapas-concursos-publicos-it` · 2026-12-25 (tarde) · sesión EU
+- **Qué es:** Página de marca (sin persona) que vende mapas conceptuales ilustrados por concurso: «Concorso docenti: il programma in 153 mappe», «dirigenti scolastici 149», «vice ispettori 142», «Concorsi infermieri 156», «Quiz ASMEL 150», «Corso-concorso SNA 137», ASL 140, Magistrato tributario 142. Precio y copy no visibles por API.
+- **Por qué es ganador:** cohorte **26 / 33** activos de 7+ días en IT, un solo page_id (conteo completo, 33 < 50) · lotes desde ~12-07 (≈19 d) hasta hoy, ≥3 fechas y ads creados en las últimas 24 h (operador vivo) · el 12-21 medía 9/41: el lote del 12-08/12-11 cruzó los 7 d y no se apagó · **reserva:** multi-SKU; el SKU más grande tiene 5 de 7+ (docenti, dirigenti, SNA), la cohorte suma SKU de la misma fábrica.
+- **Qué hacer:** verificar landing y precio en la PC; si es PDF de bajo ticket, modelar «mapas por concurso» (molde «el programma in N mappe»). IT lo corre el operador; destino abierto = RO / FR / DE (en RO no hay operador de este molde: barrido de 3 kw sin cohorte).
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=729140170291003)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Longevidad por API, snapshot no verificado desde la nube · Score 2/4 (embudo y precio sin verificar, multi-SKU) · Decisión: —
+
+EU 2026-12-25 (tarde) señales:
+- La Mappa del Concorso Infermieri 2027 (1492168480635775) IT: 13 activos, 0 de 7+ (ráfaga ≤3,3 d, USD); re-medir ~12-30.
+- Mappe di Diritto (1550502181470219) IT «VOGLIO LE MAPPE DI DIRITTO AMMINISTRATIVO»: 6 ads de hoy, cohorte 0, BRL (misma cuenta que Mappe per Concorsi).
+- Rotinavia · Guide illustrate (1518940491310722) IT: 9 de 7+/23, multitema (OSS, partita IVA, PLC, CNC, CQC, Polizia Locale, eredità, incl. «La Bibbia Disegnata» = religión); sin SKU ≥10, sin tarjeta.
+- Portalinvatamant.ro RO (522382891188866): 1 ad, culegeri/teste rezolvate (libros físicos); Super Școala RO 4 ads sin cohorte.
+- Rosacademy IT «PDF NUOVI PROGRAMMI 14,99 €» (docentes, D.M. 214/2026): ya seguido en huella; sin conteo nuevo.
+
 EU 2026-12-25: nada que pase la vara; se barrió partita IVA/forfettario, ragioneria/bilancio, excel gestione spese/preventivi (IT) y fișe contabilitate, PFA, declarația unică, salarii (RO, ACTIVE+ALL). Señales: Smarter Guides HQ IT «Ragioneria su schemi disegnati» SKU 8/11 de 7+ (fábrica multitema, <10); Studio Facile IT (1514140218449201) fábrica nueva ≥50 activos «48 tavole illustrate», todo ≤3 d, cohorte 0; Skills Illustrated RO 15 activos ≤4 d (cohorte 0, multitema «+ 2 cărți cadou»); kits «Contabilitate/Kit Contabil 2027» RO (Aura Studio, Marco Media, Melisa López, In pictures books) apagados.
 
 ### 🎯 Prescrizioni Pronte per la Guardia Medica (modelos PDF para médicos de guardia) — Pescrizioniprontee IT · `guardia-medica-residentes` · 2026-12-24 (tarde) · sesión EU
