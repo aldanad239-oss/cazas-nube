@@ -1144,6 +1144,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-26 (C agenda): nada que pase la vara; se midieron Espacio para Crecer RO (0 activos), Digital Books RO (0 activos), Study Pages Co. RO/IT/DE/FR (2/22), Master Vault RO/IT (0/20), Martina Rossi IT (0/50), La Mappa dell'Allegato A y ASMEL IT (0 activos) e Impulso Digital RO (11/24, ya con tarjeta del 12-23).
+
+Señales del día EU:
+- Impulso Digital RO sigue vivo: 11/24 de 7+ con «300 hărți mentale de asistent medical» (más viejo ~20 d, lote de 7 ads nuevos hoy); ya tiene tarjeta del 12-23.
+- Martina Rossi IT dejó enfermería por «Il libro che ogni estetista dovrebbe avere» y «38.000 ordini»: 0/50 de 7+, ráfaga de ≤1,6 d.
+- Espacio para Crecer RO y Digital Books RO apagaron todos sus ads; La Mappa dell'Allegato A y ASMEL IT también en 0 activos.
+
 ### 🎯 Mappe per Concorsi — «il programma in ~150 mappe» por concurso público (mapas PDF) — Mappe per Concorsi IT · `mapas-concursos-publicos-it` · 2026-12-25 (tarde) · sesión EU
 - **Qué es:** Página de marca (sin persona) que vende mapas conceptuales ilustrados por concurso: «Concorso docenti: il programma in 153 mappe», «dirigenti scolastici 149», «vice ispettori 142», «Concorsi infermieri 156», «Quiz ASMEL 150», «Corso-concorso SNA 137», ASL 140, Magistrato tributario 142. Precio y copy no visibles por API.
 - **Por qué es ganador:** cohorte **26 / 33** activos de 7+ días en IT, un solo page_id (conteo completo, 33 < 50) · lotes desde ~12-07 (≈19 d) hasta hoy, ≥3 fechas y ads creados en las últimas 24 h (operador vivo) · el 12-21 medía 9/41: el lote del 12-08/12-11 cruzó los 7 d y no se apagó · **reserva:** multi-SKU; el SKU más grande tiene 5 de 7+ (docenti, dirigenti, SNA), la cohorte suma SKU de la misma fábrica.
