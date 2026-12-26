@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-26: nada que pase la vara; se midieron Excelbychris (≥50/50 de 7+, sin lote nuevo desde 12-12) y Study Pages Co. con `exam` (≈48/50 de 7+, vivo), ambos con tarjeta previa.
 EN 2026-12-25 (tarde): nada que pase la vara; se barrió planes-de-clase-instructores (lesson plans instructors, fire service instructor, facilitator guide curriculum, training plan for coaches, teaching resources bundle + page_id Whitmore/Parker): la red «Instructor Lesson Plans» (Whitmore ya con tarjeta) suma páginas nuevas en lotes ≤5 d, cohorte 0
 - Señal EN: Olivia Parker (1517867751399044) «Veterans Peer Support Group Curriculum» 11 ads de 7+ d pero lote único del 12-17 (una sola fecha) y misma red/hermana de Whitmore; no se carda.
 - Señal EN: Laura Brophy PhD (1505571852634034), Matthew Robinson (744302662107312) y Francis Rutherford (107980470978131) replican la plantilla (lotes 12-20 a 12-25, sports/support group/surgical tech); re-medir ~01-02.
