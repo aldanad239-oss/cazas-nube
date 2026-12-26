@@ -783,6 +783,13 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-25 tarde: nada que pase la vara; se barrió NOM-035/RR.HH./SG-SST/IPER (seguridad-e-higiene-capacitacion): RH en Regla 30/30 pero sin título ni copy por API (no se sabe qué vende), Kit RR.HH. Chile 0/8, Red Aplicada 4/10.
+
+Señales del día ES (2026-12-25 tarde):
+- RH en Regla MX (1415416198323881): 30/30 de 7+, operador vivo (lote 12-13), sin título/copy por API; verificar en la PC si es kit de formatos RH/NOM-035 con precio; si lo es, sería tarjeta.
+- Kit RR.HH. Chile (1558591693998325): «58 plantillas de RR. HH. listas para usar» (USD), 0/8 de 7+ (ads de 12-20 y 12-24); re-medir ~01-02.
+- Escuela del Oficio (1199353899937042): ráfaga de hoy ~50 ads («83 herramientas listas para usar»), cohorte ~4; ojo oficios-de-obra, solo seguimiento.
+
 ES 2026-12-24: nada que pase la vara sin tarjeta previa; se barrió Maestro del Temario (23/30 de 7+), Mapa Fiscal (27/43, ráfaga nueva de nómina/liquidador/horas extra) y Consulta Clara (0, apagada) — los tres ya tienen tarjeta.
 
 ### 🎯 Todo Digital — packs de plantillas Excel para negocio a 90 MXN · `kits-oficina-laofi-es` (perforado) · 2026-12-23 tarde · sesión ES
