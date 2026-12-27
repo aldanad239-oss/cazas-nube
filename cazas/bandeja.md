@@ -25,6 +25,19 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Real Estate Exam Cheat Sheet (32 páginas, examen de inmobiliaria) — Stark Exam Prep US · `examenes-licencia-visual-us` · 2026-12-26 tarde · sesión EN
+- **Qué es:** cheat sheet de 32 páginas para el examen de licencia inmobiliaria («32 Pages, Not 500», «Pass the real estate exam without the textbook», «Does It Cover Your New State?»), a ≈$64.99 con «$35 Off Ends 12/31». Formato (PDF vs impreso) no verificado.
+- **Por qué es ganador:** cohorte ≥23 de 7+ días activos / 50 más nuevos de 165 activos (un solo page_id; piso) · más viejo ≈9 d · ≥3 fechas de creación y lotes de hoy (operador vivo) · sin cara, producto de marca · ángulos múltiples (segunda carrera, retake, regalo, multi-estado). La ráfaga de 12-16..18 (cohorte 0 el 12-18) maduró.
+- **Qué hacer:** verificar en la PC si se entrega como PDF y el precio real; modelar el molde «<examen de licencia> Cheat Sheet · N páginas» por país. GB/NZ: 0 activos (solo US).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1320551981152367) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1320551981152367) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1320551981152367)
+- **Landing:** no verificado desde la nube (el ad no trae URL): verificar en la PC (qué se entrega, precio, checkout) antes de decidir.
+- Score n/4 no evaluado · Decisión: — · Veredicto provisorio: llevarlo a DE y FR (exámenes de licencia locales; la licencia inmobiliaria es específica de EE. UU., buscar equivalente por país); IT segunda opción, RO sin medir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado).
+
+Señales del día EN (2026-12-26 tarde):
+- Prepia (692616273939733): ya con tarjeta 12-18; hoy los 50 más nuevos son todos de 7+ d (≥50/223).
+- Learning Made Simple (1481424768383165): «Explained With Drawings», 30 activos creados hoy (EMT, CNA, pharmacy tech, ASE G1, CompTIA A+…); cohorte 0, re-medir ~01-03; mezcla oficios.
+- Mesa Ligera (1219245414615500): mapas por examen/inspección (SIE, Series 65, ADI, CQC homecare), 135 activos, cohorte 0 (≥12-24), multitema; re-medir ~01-03.
 EN 2026-12-26: nada que pase la vara; se midieron Excelbychris (≥50/50 de 7+, sin lote nuevo desde 12-12) y Study Pages Co. con `exam` (≈48/50 de 7+, vivo), ambos con tarjeta previa.
 EN 2026-12-25 (tarde): nada que pase la vara; se barrió planes-de-clase-instructores (lesson plans instructors, fire service instructor, facilitator guide curriculum, training plan for coaches, teaching resources bundle + page_id Whitmore/Parker): la red «Instructor Lesson Plans» (Whitmore ya con tarjeta) suma páginas nuevas en lotes ≤5 d, cohorte 0
 - Señal EN: Olivia Parker (1517867751399044) «Veterans Peer Support Group Curriculum» 11 ads de 7+ d pero lote único del 12-17 (una sola fecha) y misma red/hermana de Whitmore; no se carda.

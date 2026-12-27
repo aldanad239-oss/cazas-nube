@@ -237,3 +237,4 @@
 
 ## [2026-12-26] caza-auto | ES B perforar fichas-psicologia-visual-es → 0 candidatos a bandeja
 ## [2026-12-26] caza-auto | EU C agenda → 0 candidatos a bandeja
+## [2026-12-26] caza-auto | EN B perforar examenes-licencia-visual-us → 1 candidatos a bandeja
