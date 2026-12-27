@@ -1175,6 +1175,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-26 (tarde): nada que pase la vara; se barrió pachet pdf, ghid practic pdf, șabloane Excel, hărți mentale, kit contabil (RO, ACTIVE+ALL) y 6 conteos page_id (Base Digital 5/5 de 7+, el molde «Kit Contabil Practic 2027» clonado en 5 páginas, todas apagadas).
+
+Señales del día EU (tarde):
+- Metoda 3 Ancore RO (1526637130536500): ~10 ads de hoy, e-book 97 lei (dolor cervical/postura), cohorte 0; re-medir ~01-03.
+- Fenix Library RO «Programare PLC»: ~20 ads de ≈4 d, cohorte 0 (industrial).
+- Clear Guides RO «ESP32 pas cu pas»: 5 ads ≤5,5 d, cohorte 0.
+
 EU 2026-12-26 (C agenda): nada que pase la vara; se midieron Espacio para Crecer RO (0 activos), Digital Books RO (0 activos), Study Pages Co. RO/IT/DE/FR (2/22), Master Vault RO/IT (0/20), Martina Rossi IT (0/50), La Mappa dell'Allegato A y ASMEL IT (0 activos) e Impulso Digital RO (11/24, ya con tarjeta del 12-23).
 
 Señales del día EU:
