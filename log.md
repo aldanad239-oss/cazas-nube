@@ -243,3 +243,4 @@
 ## [2026-12-26] caza-auto | EU B perforar paquetes-digital-books-ro (tarde) → 0 candidatos a bandeja
 ## [2026-12-27] caza-auto | EN lint de la cola → 0 candidatos a bandeja
 ## [2026-12-27] caza-auto | BR lint de la cola → 0 candidatos a bandeja
+## [2026-12-27] caza-auto | ES lint de la cola → 0 candidatos a bandeja
