@@ -392,6 +392,10 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 - **Landing:** no disponible (la API no trae URL); embudo no verificado desde la nube: verificar en la PC qué vende, precio y tipo de embudo.
 - Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
 
+**Señales del día BR (2026-12-26 tarde)**
+BR 2026-12-26 tarde: nada que pase la vara; se barrió `material para professores pdf`, `planos de aula prontos`, `slides prontos professores` + 16 conteos page_id.
+- Química na Prática (1536028632921491) 7/21 «+300 Slides de Química por R$10» y Prof. Ana Alice (117472467950321) 6/10: a 3-4 de la vara, re-medir ~01-03. Biologia Na Prática ya tiene tarjeta (9/11 hoy). Red de clones «Planejamento mais leve em 2027» (Sandra Silva, Kethleen Santos, Simone Nunes, Pamela Silva) y Prof. Maria/Dani Silva/Patrícia: ráfaga ≤4 d, cohorte 0.
+
 **Señales del día BR (2026-12-26)**
 - Kits Digitais BR (1495456776979555): 5/11 de 7+, planners/kits financieros + «Atividades Sem Tela» (padres), lote nuevo 12-24; re-medir ~01-05.
 - Campo Práctico (1209505222250449) 0/11 planilhas pecuárias y «120 casos de bovinos»; QOLO (1482688468255303) 0/8 propuestas solares y reforma R$ 29,90-39,90; Prof. Marcela Ferraz (968875016320080) 0/9 eléctrica náutica en volúmenes: todos ≤ 1 d, re-medir ~01-02.
