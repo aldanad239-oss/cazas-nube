@@ -815,6 +815,20 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Resúmenes PDF «Concurso Docente 2027 / Procuraduría 2027» (150-160 págs, COP 31.900) — Mapasyresumenes + Resúmenes Acelerados CO · `mapas-derecho-concursos-co` · 2026-12-26 tarde · sesión ES
+- **Qué es:** PDF de resúmenes/esquemas del temario de dos concursos colombianos: «Concurso Docente 2027 en 160 páginas» y «Procuraduría 2027 en 150 páginas», más una línea nueva «Derecho Penal Colombia, tema por página», todo a COP 31.900 (precio en el título del ad), con «mini clase + temario completo» como gancho.
+- **Por qué es ganador:** Mapasyresumenes cohorte 24 / 35 activos de 7+ días (el más viejo ~17 d), un solo page_id, lotes en ≥10 fechas, el último hace <1 d (era 0 el 12-10: la ráfaga maduró) · Resúmenes Acelerados (misma oferta, «QUIERO LOS RESÚMENES DEL CONCURSO DOCENTE», red de Mapas del Derecho) ≈27 / 47 de 7+ (era 0/20 el 12-02), conteo propio · páginas temáticas sin cara · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «resumen de 150 páginas del concurso público + mini clase gratis» a 31.900 COP (≈7 USD) y llevar el molde a RO/IT (IT ya tiene Mappe per Concorsi) o FR/DE (concours de la fonction publique / Staatsexamen); verificar en la PC antes de decidir.
+- **Ads Library:** [Mapasyresumenes CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=234866809700963) · [Resúmenes Acelerados CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1450425171489936)
+- **Landing:** no disponible (la API no trae URL ni copy); el título del segundo operador («QUIERO LOS…») sugiere WhatsApp, el de Mapasyresumenes lleva el precio escrito → embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+Señales del día ES (2026-12-26 tarde):
+- Conocimiento para todos (1355659674303835, COP): 43 activos, ≈25 de 7+ (era 12/34 el 12-21), solo «¡Oferta por tiempo limitado!» sin oferta visible por API → no pasa el gate; verificar qué vende en la PC.
+- EduPlay (1390492997488872, PEN): 49 activos, ≈35 de 7+, sigue con «Escribenos, envío inmediato 👉» y sin oferta visible; ya señalado el 12-21.
+- Cuaderno de Derecho (1426557477213473, USD): «las 16 materias de Derecho en un cuaderno», 7 activos, cohorte 3 (ráfaga 12-22); re-medir ~01-03. Planeta Jurídico Argentina (1477259758807075, ARS 15.000 pago único): 6 activos, cohorte 5; re-medir ~01-03.
+- Derecho en Mapas CO sigue con lotes nuevos (administrativo/CPACA, 12-21 a 12-26); tarjeta 12-01 vigente.
+
 ES 2026-12-26 mañana: nada que pase la vara; se barrió psicología infantil, neuropsicología, psicodiagnóstico, TCC adolescentes, mapas visuales psicología, psicopedagogía (fichas-psicologia-visual-es): Mente Académica 0/50 (ráfaga ≤4,4 d), Momentos Mágicos cohorte 0.
 
 Señales del día ES (2026-12-26 mañana):
