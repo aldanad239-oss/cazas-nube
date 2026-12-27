@@ -241,3 +241,4 @@
 ## [2026-12-26] caza-auto | BR B perforar red-materiais-professores-br → 0 candidatos a bandeja
 ## [2026-12-26] caza-auto | ES B perforar mapas-derecho-concursos-co (tarde) → 1 candidatos a bandeja
 ## [2026-12-26] caza-auto | EU B perforar paquetes-digital-books-ro (tarde) → 0 candidatos a bandeja
+## [2026-12-27] caza-auto | EN lint de la cola → 0 candidatos a bandeja
