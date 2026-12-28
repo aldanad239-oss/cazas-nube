@@ -242,6 +242,7 @@ Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de
 la completa al terminar.
 
 | 2026-12-28 (mañana, 06:40) | EN | A huella (lunes) | — | blueprint pdf, SOP template, toolkit pdf, digital download, checklist bundle pdf + 7 conteos page_id/país (Business Toolkit, Nexo Resources, SmartLife, Digital Solutions 2 por US/GB/NZ) | 1 tarjeta (Digital Solutions 2 GB 18/26 · NZ 17/21, Doppler Megapack); 3 señales | 1 nodo nuevo (protocolos-ecografia-doppler-us) |
+| 2026-12-28 (mañana, 06:45) | BR | B perforar (lunes; superficial BR más viejo libre: mapas-psicopatologia-br, última toca 12-19; guias-visuais-obra-engenharia-br se salta por oficios-de-obra) | mapas-psicopatologia-br | en curso | en curso | — |
 | 2026-12-27 (tarde, 18:35) | BR | lint de la cola (domingo; ya hecho por la mañana, sin cambios) | — | — (sin búsquedas) | 0 tarjetas; lint de la mañana vigente (ver RAW `2026-12-27-br-lint-cola`); mañana lunes vencen Aprovex y Trilha do Estudo (~12-28) | sin cambios |
 | 2026-12-27 (tarde, 18:35) | EN | lint de la cola (domingo; ya hecho por la mañana, sin cambios) | — | — (sin búsquedas) | 0 tarjetas; lint de la mañana vigente (ver RAW `2026-12-27-en-lint-cola`); mañana lunes vencen Julie Harper y Cosmo/Payday Pots | sin cambios |
 | 2026-12-27 (mañana, 06:50) | ES | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos ES >30 d (el más viejo kits-contables-pdf-excel, 12-05, cruza 30 d el 01-04), 0 🟡; re-medición vencida: Ratio Studio (~12-26); ver RAW `2026-12-27-es-lint-cola` | sin cambios |
