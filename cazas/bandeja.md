@@ -841,6 +841,14 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-28 mañana: nada que pase la vara; se re-midieron los operadores ES vencidos (Maestro del Temario 26/29, Mapa Fiscal 24/27, Página a Página ≥27/50, Mapasyresumenes 24/38, Resúmenes Acelerados ≥15/50, FemBooks 0/50, Consulta Clara 0 activos): todos ya son tarjetas previas.
+
+Señales del día ES (2026-12-28 mañana):
+- Maestro del Temario sigue vivo (26/29 de 7+, lote nuevo 12-27 de Concurso Docente); tarjeta 12-02 vigente.
+- Mapasyresumenes CO 24/38 y Resúmenes Acelerados ≥15/50 (tanda de 20 ads del 12-26): sin cambio de oferta, tarjeta 12-26 vigente.
+- FemBooks cayó de ≈1378 a 111 activos y la rebanada de 12-25/26 es música (excluida) y LAJ: sin tarjeta.
+- Consulta Clara sigue con 0 activos.
+
 ### 🎯 Resúmenes PDF «Concurso Docente 2027 / Procuraduría 2027» (150-160 págs, COP 31.900) — Mapasyresumenes + Resúmenes Acelerados CO · `mapas-derecho-concursos-co` · 2026-12-26 tarde · sesión ES
 - **Qué es:** PDF de resúmenes/esquemas del temario de dos concursos colombianos: «Concurso Docente 2027 en 160 páginas» y «Procuraduría 2027 en 150 páginas», más una línea nueva «Derecho Penal Colombia, tema por página», todo a COP 31.900 (precio en el título del ad), con «mini clase + temario completo» como gancho.
 - **Por qué es ganador:** Mapasyresumenes cohorte 24 / 35 activos de 7+ días (el más viejo ~17 d), un solo page_id, lotes en ≥10 fechas, el último hace <1 d (era 0 el 12-10: la ráfaga maduró) · Resúmenes Acelerados (misma oferta, «QUIERO LOS RESÚMENES DEL CONCURSO DOCENTE», red de Mapas del Derecho) ≈27 / 47 de 7+ (era 0/20 el 12-02), conteo propio · páginas temáticas sin cara · longevidad por API, snapshot no verificado desde la nube.

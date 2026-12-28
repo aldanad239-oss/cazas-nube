@@ -253,3 +253,5 @@
 ## [2026-12-28] caza-auto | EN A huella → 1 candidato a bandeja
 
 ## [2026-12-28] caza-auto | BR B mapas-psicopatologia-br → 1 candidato a bandeja
+
+## [2026-12-28] caza-auto | ES C operadores → 0 candidatos a bandeja
