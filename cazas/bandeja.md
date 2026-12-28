@@ -1209,6 +1209,12 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-28: nada que pase la vara; se barrió guida pdf, modelli excel (IT), ghid pdf, șabloane pdf (RO) y 5 conteos page_id (PL Information IT 0/33, Pro Library RO 0/50+, Pizarra Viva IT/RO 0/4, Fenix Library RO 0, Editorial Ambrosia RO 0): todo son ráfagas de <4 d.
+
+Señales del día EU (28-dic):
+- PL Information IT (584428914751003): 33 activos, multitema (perizie, taping, DSM), cohorte 0; re-medir ~01-04.
+- Pro Library RO/HU/BG/AL (1448930754977912): 50+ ads de ≤2,4 d, enfermería «480 cărți», cohorte 0; re-medir ~01-05.
+
 EU 2026-12-26 (tarde): nada que pase la vara; se barrió pachet pdf, ghid practic pdf, șabloane Excel, hărți mentale, kit contabil (RO, ACTIVE+ALL) y 6 conteos page_id (Base Digital 5/5 de 7+, el molde «Kit Contabil Practic 2027» clonado en 5 páginas, todas apagadas).
 
 Señales del día EU (tarde):
