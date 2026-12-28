@@ -397,6 +397,19 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Biblioteca de kits para psicólogos/terapeutas (Palestras Janeiro Branco · Kit Neuro · Psicopatologias Plus · Combo) — Educacao mind BR · `mapas-psicopatologia-br` · 2026-12-28 · sesión BR
+- **Qué es:** página de materiales prontos para psicólogos y terapeutas, multi-SKU: «Palestras prontas de Janeiro Branco» (12 ads), «Kit Janeiro Branco pronto para usar!» (6), «Kit Neuro!» (9), «Psicopatologias Plus para terapeutas» (4), «Combo Completo!» (7), «Acesso vitalício» (5). Formato y precio no visibles por API (se infiere PDF/slides descargables); precio sin verificar.
+- **Por qué es ganador:** cohorte 43/43 activos de 7+ días, un solo page_id (el más nuevo tiene ~9,6 d; el más viejo ~54 d, 3-nov) · SKU mayor «Palestras prontas» 12/12 de 7+ · ≥3 fechas de creación distintas y lotes de los últimos 30 d (operador vivo) · página con nombre de marca, no persona · no estaba en cola ni en descartados · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el kit por fecha/tema para psicólogos (salud mental: Janeiro Branco = campaña de enero; el SKU evergreen es «Psicopatologias Plus») y llevarlo a IT y RO (ya hay Visiva IT en el nodo hermano), luego FR/DE. Ojo: «Kit Neuro» puede ser material neuroinfantil (nicho excluido neurokids) y las palestras son estacionales: verificar en la PC qué contiene cada SKU antes de decidir.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=137915816063469)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-28)**
+- Psicopordentro (245519321972371): 16 activos, 10 de 7+ pero multitema (7 «psicofármacos por dentro» + 3 «48 mapas da nova NR-10», lotes NR-35 de ≤2,2 d; NR = oficios-de-obra): no pasa limpia; el SKU de psicofármacos es 7, y la misma creatividad corre en Chef em Casa (3 ads, otra page_id, red de páginas reutilizadas).
+- Prática Clínica BR (1627439227111454): 12 ads de «consulta rápida de psicofármacos» (12 páginas, 40+ fármacos, USD), todos ≤1,2 d, cohorte 0; re-medir ~01-04.
+- Neuroteca (1198575930001117): 4 activos (3 de 12-21 + 1 de ~09-29), ALL 98; apagó lotes otra vez; no pasa. Atlas Psi (Amanda Castilla 1420036584518247): 0 activos (apagó los lotes de 12-21/24). Cafeina Instituto «Manual Prático de Psicofarmacologia 2027» 4 ads ≤2,2 d; Sophia Meireles «220 mapas DSM-5-TR» 1 ad de hoy; Tatiana Oliveira ahora vende fichas de eletrodomésticos (excluido).
+
 ### 🎯 «<Disciplina> Na Prática» (+1253 Professores Aprovam) — Biologia Na Prática BR · `red-materiais-professores-br` · 2026-12-26 · sesión BR
 - **Qué es:** red de páginas por asignatura (Biologia, Filosofia e Sociologia, História, Literatura) que vende un material para docentes con el copy «+1253 Professores Aprovam ✅»; producto, formato y precio sin ver (la API no trae URL ni cuerpo).
 - **Por qué es ganador:** **15 de 7+ días / 32 activos** de un solo page_id (1232854406588902; 32 < 50, conteo completo), ad más viejo ~100 d, ≥ 10 fechas de creación distintas, 11 ads nuevos 12-23 a 12-26 (operador vivo); la hermana Filosofia e Sociologia Na Prática tiene 10/21 (no se suma) y es el mismo molde por materia.
