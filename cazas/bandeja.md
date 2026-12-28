@@ -25,6 +25,19 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Vascular Doppler Megapack — 40 protocolos listos para usar (ecografía vascular) — Digital Solutions 2 GB/NZ · `protocolos-ecografia-doppler-us` · 2026-12-28 · sesión EN
+- **Qué es:** megapack de 40 protocolos de ecografía Doppler vascular + 5 bonos («4 printable Doppler protocol books you keep», «30 practice cases with full answers»), para técnicos/médicos que hacen su primer Doppler; línea nueva de «48 Therapy Techniques» + hojas imprimibles para terapeutas. Precio no visible; formato PDF/impreso no verificado.
+- **Por qué es ganador:** cohorte 7+ GB 18/26 y NZ 17/21 activos (un solo page_id; no es piso) · más viejo ≈19,5 d · ≥5 fechas de creación (12-08, 12-17, 12-21, 12-26, 12-27) y lote nuevo de ayer (operador vivo) · página genérica sin cara; ángulos múltiples (primer Doppler solo, carotídeo, casos con respuestas). US solo 0/3 (únicamente lote de terapia).
+- **Qué hacer:** modelar el molde «Megapack de protocolos <técnica de imagen/procedimiento> · N protocolos + bonos» como PDF · avatar profesional (técnico/médico) · destino sugerido DE o FR (el mismo operador ya corre el Megapack en IT: cohorte 0 el 12-21 por ráfaga reciente); RO sin medir.
+- **Ads Library:** [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1446368681892693) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1446368681892693) · [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1446368681892693)
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC qué se entrega, precio y checkout antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+Señales del día EN (2026-12-28):
+- Nexo Resources (1594806890372373): 15 activos, 0 de 7+ (piano/guitarra = música excluida; «250 Therapy Sessions, Already Planned» ≤2,9 d); re-medir ~01-05 solo la rama terapia.
+- Business Toolkit (1392885367238672): 8 activos con copy en español en US («39 herramientas» para supervisores), 0-2 de 7+, <10; re-medir ~01-04.
+- SmartLife (1396218093564456): 43 activos multi-SKU de oficios (planos de gabinetes, formularios de oficios): oficios-de-obra excluido, se ignora.
 ### 🎯 Real Estate Exam Cheat Sheet (32 páginas, examen de inmobiliaria) — Stark Exam Prep US · `examenes-licencia-visual-us` · 2026-12-26 tarde · sesión EN
 - **Qué es:** cheat sheet de 32 páginas para el examen de licencia inmobiliaria («32 Pages, Not 500», «Pass the real estate exam without the textbook», «Does It Cover Your New State?»), a ≈$64.99 con «$35 Off Ends 12/31». Formato (PDF vs impreso) no verificado.
 - **Por qué es ganador:** cohorte ≥23 de 7+ días activos / 50 más nuevos de 165 activos (un solo page_id; piso) · más viejo ≈9 d · ≥3 fechas de creación y lotes de hoy (operador vivo) · sin cara, producto de marca · ángulos múltiples (segunda carrera, retake, regalo, multi-estado). La ráfaga de 12-16..18 (cohorte 0 el 12-18) maduró.
