@@ -240,6 +240,7 @@ La corrida de la tarde siempre es **B perforar** (lo dice `cazas/nube/NUBE.md` �
 Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de cazar (con «en curso») y
 la completa al terminar.
 
+| 2026-12-27 (tarde, 18:35) | EN | lint de la cola (domingo; ya hecho por la mañana, sin cambios) | — | — (sin búsquedas) | 0 tarjetas; lint de la mañana vigente (ver RAW `2026-12-27-en-lint-cola`); mañana lunes vencen Julie Harper y Cosmo/Payday Pots | sin cambios |
 | 2026-12-27 (mañana, 06:50) | ES | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos ES >30 d (el más viejo kits-contables-pdf-excel, 12-05, cruza 30 d el 01-04), 0 🟡; re-medición vencida: Ratio Studio (~12-26); ver RAW `2026-12-27-es-lint-cola` | sin cambios |
 | 2026-12-27 (mañana, 06:45) | BR | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos BR >30 d (el más viejo concursos-resumos-y-mapas-br, 12-22), 0 🟡; re-mediciones: Aprovex y Trilha do Estudo ~12-28, Clube do Cálculo ~01-04; ver RAW `2026-12-27-br-lint-cola` | 0 nodos nuevos |
 | 2026-12-27 (mañana, 06:40) | EN | lint de la cola (domingo) | — | — (sin búsquedas) | 0 tarjetas; 0 nodos EN >30 d (el más viejo guias-visuales-oficios-us, virgen 12-01, cruza 30 d el 12-31; oficios-de-obra), 0 🟡; re-mediciones: Julie Harper/Cosmo/Payday Pots ~12-28, Maestrías/Smart Digital/Psychology ~12-30 | 0 nodos nuevos |
