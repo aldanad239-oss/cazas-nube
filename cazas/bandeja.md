@@ -1270,6 +1270,13 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-29: nada que pase la vara; se barrió mappe concettuali infermieristica, schemi infermieri pdf, infermieri appunti pdf, OSS schede, esame infermieristica mappe (IT), hărți mentale asistenți (RO) y 5 conteos page_id.
+
+Señales del día EU (29-dic):
+- Futuri OSS IT (1409063385625041): 9/9 de 7+ (OSS, «Dai un metodo al tuo ripasso OSS»), a 1 de la vara; re-medir ~01-02.
+- Impulso Digital RO (1339782509218557): lote nuevo de 5 ads «300 hărți mentale» de ≤4,5 d, cohorte 0 hoy; cruzan 7 d ~12-31/01-01.
+- Martina Rossi IT (782531528270117): 103 activos, ahora «38.000 ordini»/libro para estetista; sin ads de infermieristica activos.
+
 EU 2026-12-28 (tarde): nada que pase la vara; se barrió fișe farmacologie, ghid medicamente urgență, terapie intensivă, calcul doze (RO), schede farmacologia/emergenza, dosaggi farmaci (IT) y 1 conteo page_id.
 
 Señales del día EU (28-dic tarde):
