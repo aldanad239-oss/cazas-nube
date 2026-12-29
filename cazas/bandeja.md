@@ -1238,6 +1238,12 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-28 (tarde): nada que pase la vara; se barrió fișe farmacologie, ghid medicamente urgență, terapie intensivă, calcul doze (RO), schede farmacologia/emergenza, dosaggi farmaci (IT) y 1 conteo page_id.
+
+Señales del día EU (28-dic tarde):
+- Kit de Farmacologie. R RO (1568975386290580): 9/29 de 7+ (a 1 de la vara); 12 ads del 12-27 cruzan 7 d el 01-03; re-medir ~01-03/04.
+- Bookbay Digital IT (1339613552570777): 5 ads ≤4 d, psiquiatría/bipolar, cohorte 0.
+
 EU 2026-12-28: nada que pase la vara; se barrió guida pdf, modelli excel (IT), ghid pdf, șabloane pdf (RO) y 5 conteos page_id (PL Information IT 0/33, Pro Library RO 0/50+, Pizarra Viva IT/RO 0/4, Fenix Library RO 0, Editorial Ambrosia RO 0): todo son ráfagas de <4 d.
 
 Señales del día EU (28-dic):
