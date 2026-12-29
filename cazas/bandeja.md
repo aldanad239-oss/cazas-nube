@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 DSM-5-TR en 220 mapas visuales + 6 bonos, $27 — Psychology Made Visual US/GB · `estudio-visual-pdf` · 2026-12-29 · sesión EN
+- **Qué es:** pack PDF de «220 DSM-5-TR maps + 6 bonuses» por US$ 27 (título del ad): una página por trastorno, diagnóstico diferencial, farmacología por familia de fármacos y guía de primer intake; para estudiantes de psicología y enfermería.
+- **Por qué es ganador:** cohorte 7+ US ≥38/50 (66 activos) · GB 48/50 de 7+ (54 activos) · NZ 0 · un solo page_id 1390501117490655 · más viejo ≈36 d · ≥12 fechas de creación distintas y lote nuevo del 12-28 (5 ads, operador vivo) · página sin cara ni persona · ángulos variados (diferencial, «exam in two days», anti-releer).
+- **Qué hacer:** modelar tal cual «1 trastorno = 1 página» · destino sugerido DE o FR (psicología clínica DSM-5/ICD-11 ilustrada, estudiantes y psicoterapeutas); el molde ya corre en IT (Visiva IT) y BR (Joneson Paz, Educacao mind): ventana abierta solo en DE/FR (sin medir) · ojo: avatar profesional, no hobby.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1390501117490655) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1390501117490655)
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC qué se entrega, precio y checkout antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+Señales del día EN (2026-12-29 mañana):
+- Medic School Tips (1314252265114696): 65 activos US, ≥50 de 7+ (UGC en primera persona «How I passed the registry»), producto no identificable por API → verificar en la PC; no pasa el gate.
+- Fenix Library (1455853117614278): ráfaga 12-25/29 (psicología, audiología), 0 de 7+; re-medir ~01-05.
+- EMS Made Clear (409930392212559): lote 12-28 NREMT («44 med cards»), 0 de 7+; re-medir ~01-05.
+- Performance Playbook (1263867136809606): «650+ Tactical Medicine Visual Study Guides – $9.90», 1 ad (12-27); re-medir ~01-05.
+
 ### 🎯 Ultimate Budget Planner — planner de presupuesto y deudas en Excel/Google Sheets, $9 pago único — Ultimate Budget Planner US/GB/NZ · `plantillas-excel-us` · 2026-12-28 tarde · sesión EN
 - **Qué es:** hoja de cálculo «Ultimate Budget Planner» (Excel y Google Sheets, descarga instantánea): dashboard mensual, calendario de bills, log de transacciones, debt payoff planner (snowball/avalanche, hasta 40 deudas), sinking funds, net worth; video de setup incluido. Un ad dice «40 Debts. 2 Strategies. $9 Once.» (precio de entrada ≈ US$ 9, a verificar en landing).
 - **Por qué es ganador:** cohorte 7+ US 35/39 · GB ≈34/38 · NZ 35/38 activos (un solo page_id 485276957995076; no es piso) · más viejo ≈107 d · ≥15 fechas de creación distintas y lote nuevo del 12-22/12-23 (operador vivo, +4 ads de deuda con ángulos «See The Month Your Debt Ends», «Snowball Or Avalanche Settled») · página sin cara ni persona; ángulos por feature (bills, deuda, sin fórmulas, sin suscripción).
