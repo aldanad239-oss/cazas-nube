@@ -25,6 +25,20 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Ultimate Budget Planner — planner de presupuesto y deudas en Excel/Google Sheets, $9 pago único — Ultimate Budget Planner US/GB/NZ · `plantillas-excel-us` · 2026-12-28 tarde · sesión EN
+- **Qué es:** hoja de cálculo «Ultimate Budget Planner» (Excel y Google Sheets, descarga instantánea): dashboard mensual, calendario de bills, log de transacciones, debt payoff planner (snowball/avalanche, hasta 40 deudas), sinking funds, net worth; video de setup incluido. Un ad dice «40 Debts. 2 Strategies. $9 Once.» (precio de entrada ≈ US$ 9, a verificar en landing).
+- **Por qué es ganador:** cohorte 7+ US 35/39 · GB ≈34/38 · NZ 35/38 activos (un solo page_id 485276957995076; no es piso) · más viejo ≈107 d · ≥15 fechas de creación distintas y lote nuevo del 12-22/12-23 (operador vivo, +4 ads de deuda con ángulos «See The Month Your Debt Ends», «Snowball Or Avalanche Settled») · página sin cara ni persona; ángulos por feature (bills, deuda, sin fórmulas, sin suscripción).
+- **Qué hacer:** modelar «planner de presupuesto + deudas en hoja de cálculo, precio de impulso $9» como PDF/hoja descargable · avatar adulto con deudas y bills (problema concreto, no hobby ni mamás) · destino sugerido DE o FR (hojas Google Sheets traducidas; presupuesto/Haushaltsbuch, gestion de budget); IT/RO sin medir.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=485276957995076) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=485276957995076) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=485276957995076)
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC qué se entrega, precio y checkout antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+Señales del día EN (2026-12-28 tarde):
+- True Money Saver - Kati Kiefer (303808416115): 34/50 de 7+ US (63 activos, debt payoff plan) pero nombre de persona con relatos en primera persona → marca personal, no pasa el gate.
+- Bloom Penny (1526581097200980): 7 activos Google Sheets «Debt-Free / Halal Money Planner», 0 de 7+ (ráfaga ≤6 d); re-medir ~01-04.
+- Abby Lawson (134784953366415): ≥20 activos de organización/planners «110,360+ happy customers», blogger con nombre propio → marca personal/hobby, se ignora.
+
 ### 🎯 Vascular Doppler Megapack — 40 protocolos listos para usar (ecografía vascular) — Digital Solutions 2 GB/NZ · `protocolos-ecografia-doppler-us` · 2026-12-28 · sesión EN
 - **Qué es:** megapack de 40 protocolos de ecografía Doppler vascular + 5 bonos («4 printable Doppler protocol books you keep», «30 practice cases with full answers»), para técnicos/médicos que hacen su primer Doppler; línea nueva de «48 Therapy Techniques» + hojas imprimibles para terapeutas. Precio no visible; formato PDF/impreso no verificado.
 - **Por qué es ganador:** cohorte 7+ GB 18/26 y NZ 17/21 activos (un solo page_id; no es piso) · más viejo ≈19,5 d · ≥5 fechas de creación (12-08, 12-17, 12-21, 12-26, 12-27) y lote nuevo de ayer (operador vivo) · página genérica sin cara; ángulos múltiples (primer Doppler solo, carotídeo, casos con respuestas). US solo 0/3 (únicamente lote de terapia).

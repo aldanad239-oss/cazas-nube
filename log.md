@@ -257,3 +257,5 @@
 ## [2026-12-28] caza-auto | ES C operadores → 0 candidatos a bandeja
 
 ## [2026-12-28] caza-auto | EU A huella → 0 candidatos a bandeja
+
+## [2026-12-28] caza-auto | EN B plantillas-excel-us (tarde) → 1 candidato a bandeja
