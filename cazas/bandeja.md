@@ -883,6 +883,23 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Anfitrión 5 Estrellas (61 carteles con QR + libro de bienvenida, editable en Canva) — Matriz Digital AR · `kits-anfitrion-alquiler-es` · 2026-12-29 · sesión ES
+- **Qué es:** kit digital para anfitriones de alquiler vacacional: 61 carteles en 3 estilos «editable en Canva», cartel con QR en la puerta, guía de la casa en el celular y libro de bienvenida; precio no visible en los ads de la página (el operador gemelo Anfitrión de 10 anuncia «El kit entero cuesta 17 €»).
+- **Por qué es ganador:** Matriz Digital AR cohorte ≥30 / 108 activos de 7+ días (floor: la API devuelve los 50 más nuevos; el más viejo ~20 d), un solo page_id, un solo título repetido en ≥8 fechas de creación y lotes de los últimos 2 d (operador vivo) · mismo molde en una segunda página (Anfitrión de 10, ≥14 ads de ayer, cohorte 0) · no es marca personal.
+- **Qué hacer:** modelar «kit de carteles + QR + libro de bienvenida para el huésped» a ≈17 € / USD 10-20; llevarlo a IT y DE (alquiler corto, mucho Airbnb) y RO; ángulo: «que conteste la casa» (menos mensajes del huésped).
+- **Ads Library:** [Matriz Digital AR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1268089893046373) · [Anfitrión de 10](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1447753795097965) (país principal sin verificar; el 12-29 corre en el bloque ES)
+- **Landing:** no hay URL en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, checkout vs WhatsApp, qué entrega). Ads con copy visible: `1861375741552755`, `2664618317392264`, `1729295298540012`.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (≥3 fechas de creación y ≥1 ad de <30 d). Corte de 7 d en ad_creation_time ≤ 1797945000; MX 0/19 (todo de ≤5,6 d), CO 0/19, ES 0 activos: la cohorte vive en AR.
+
+Señales del día ES (2026-12-29 mañana):
+- Ciudadela Interior (1540896125772651): 32/32 de 7+ (el más viejo ~25 d), un solo título «Deja de reaccionar. Empieza a elegir.»; oferta invisible por API (autoayuda/bienestar, creativos con moneda BRL) → no pasa el gate; verificar en la PC qué vende.
+- DigitalShop BO (112053687360360): 9/15 de 7+, catálogo multitema (Fisioterapia Deportiva Pro 29 Bs, Farmacología Ilustrada, Residencia Médica) → a 1 de la vara; re-medir ~01-05.
+- Círculo Profesional CO (1324912364042975): 7/30, multitema (SARLAFT+PTEE, SST+PESV, FISIOVISUAL, APU) → <10.
+- Obrakit: 2/17 (antes 0/23), cayó el volumen; sin tarjeta.
+- Anfitrión de 10 (1447753795097965): ≥14 ads creados el 12-28, mismo molde que Matriz Digital; re-medir ~01-05.
+- Aprende Hoy MX (1365055716696947): 50 devueltos todos de ≤2 d (249 est.), cohorte 0; ráfaga de la red Aprendia.
+
 ES 2026-12-28 (tarde): nada que pase la vara; se barrió temario oposiciones, auxiliar administrativo, educación infantil/primaria, policía local, resúmenes tema a tema, ley 39/2015 (academias o ráfagas ≤7 d; OpositaFijo y Joan Lopez Sanidad re-medir ~01-04).
 
 ES 2026-12-28 mañana: nada que pase la vara; se re-midieron los operadores ES vencidos (Maestro del Temario 26/29, Mapa Fiscal 24/27, Página a Página ≥27/50, Mapasyresumenes 24/38, Resúmenes Acelerados ≥15/50, FemBooks 0/50, Consulta Clara 0 activos): todos ya son tarjetas previas.
