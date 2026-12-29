@@ -261,3 +261,5 @@
 ## [2026-12-28] caza-auto | EN B plantillas-excel-us (tarde) → 1 candidato a bandeja
 
 ## [2026-12-28] caza-auto | BR B mapas-mentais-concursos-br (tarde) → 1 candidato a bandeja
+
+## [2026-12-28] caza-auto | ES B perforar mapas-oposiciones-es (tarde) → 0 candidatos a bandeja

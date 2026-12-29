@@ -868,6 +868,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-28 (tarde): nada que pase la vara; se barrió temario oposiciones, auxiliar administrativo, educación infantil/primaria, policía local, resúmenes tema a tema, ley 39/2015 (academias o ráfagas ≤7 d; OpositaFijo y Joan Lopez Sanidad re-medir ~01-04).
+
 ES 2026-12-28 mañana: nada que pase la vara; se re-midieron los operadores ES vencidos (Maestro del Temario 26/29, Mapa Fiscal 24/27, Página a Página ≥27/50, Mapasyresumenes 24/38, Resúmenes Acelerados ≥15/50, FemBooks 0/50, Consulta Clara 0 activos): todos ya son tarjetas previas.
 
 Señales del día ES (2026-12-28 mañana):
