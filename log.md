@@ -266,3 +266,5 @@
 
 ## [2026-12-28] caza-auto | EU B perforar ventilacion-mecanica-pdf (tarde) → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | EN B perforar estudio-visual-pdf → 1 candidatos a bandeja
+
+## [2026-12-29] caza-auto | BR C operadores (mañana) → 0 candidatos a bandeja
