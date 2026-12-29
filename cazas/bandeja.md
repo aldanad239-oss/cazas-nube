@@ -411,6 +411,19 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «OAB EM HQ»: la 1ª fase de la OAB en historietas (R$ 27) + «Mapa da Aprovação OAB» — Luzia Almeida BR · `mapas-mentais-concursos-br` · 2026-12-28 (tarde) · sesión BR
+- **Qué es:** material digital de repaso de la 1ª fase del examen de la OAB (abogacía) en formato historieta («OAB EM HQ: a 1ª fase em quadrinhos», «OAB EM HQ por R$ 27») más el SKU anterior «Mapa da Aprovação OAB»; formato de entrega y landing sin ver (la API no trae URL).
+- **Por qué es ganador:** cohorte **22/22 activos de 7+ días**, un solo page_id (1513977818456348; 22 < 50, conteo completo; 88 ads con ALL) · ≥5 fechas de creación (12-04/05 hasta 12-20) y ads de los últimos 30 d (operador vivo; sin ads nuevos hace ~8 d) · rotando dos SKU/ángulos · molde distinto al de Marcelomapas y Resumos da Tropa (historieta vs mapas/cuadros) · página con nombre de persona: marca personal a juzgar en el snapshot (los títulos no la muestran como protagonista).
+- **Qué hacer:** modelar «examen de habilitación en historieta/cómic» para otra profesión regulada y llevarlo a IT (esame di abilitazione avvocato/commercialista) y RO (examen barou), luego DE/FR; verificar en la PC formato, precio y si hay cara antes de decidir.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1513977818456348)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-28 tarde)**
+- Marcos Vinícius (1472266899311842): 5/10 de 7+ («250 Mapas da Aprovação OAB 2027», USD, lote nuevo ≤2,8 d); re-medir ~01-03.
+- Take Estudos (1439459772584136): 6/6 (OAB 154 mapas + núcleo policial 120 mapas, ≈17 d); bajo la vara.
+- Elite Concurso 5/5 (bancário, USD «4,9/5», producto no visible); Vida em Ordem ráfaga ≤2,5 d «Apostila INSS» R$ 10/R$ 29,90 (re-medir ~01-04); Rafael Takahashi OAB = persona; Tiago Pereira / Mentoria VIP OAB = servicios en vivo (ignorados).
+
 ### 🎯 Biblioteca de kits para psicólogos/terapeutas (Palestras Janeiro Branco · Kit Neuro · Psicopatologias Plus · Combo) — Educacao mind BR · `mapas-psicopatologia-br` · 2026-12-28 · sesión BR
 - **Qué es:** página de materiales prontos para psicólogos y terapeutas, multi-SKU: «Palestras prontas de Janeiro Branco» (12 ads), «Kit Janeiro Branco pronto para usar!» (6), «Kit Neuro!» (9), «Psicopatologias Plus para terapeutas» (4), «Combo Completo!» (7), «Acesso vitalício» (5). Formato y precio no visibles por API (se infiere PDF/slides descargables); precio sin verificar.
 - **Por qué es ganador:** cohorte 43/43 activos de 7+ días, un solo page_id (el más nuevo tiene ~9,6 d; el más viejo ~54 d, 3-nov) · SKU mayor «Palestras prontas» 12/12 de 7+ · ≥3 fechas de creación distintas y lotes de los últimos 30 d (operador vivo) · página con nombre de marca, no persona · no estaba en cola ni en descartados · longevidad por API, snapshot no verificado desde la nube.
