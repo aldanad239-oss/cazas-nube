@@ -432,6 +432,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Manual Visual do …»: manuales visuales de una página por tema para profesionales (seguridad privada, laboratorio, clínica de estética, leilão da Caixa, tributario/jurídico) — Central Didática BR · `ingenieria-calculo-br` · 2026-12-29 (tarde) · sesión BR
+- **Qué es:** fábrica de material digital «Manual Visual da/do <oficio o tema>» («Cada assunto numa página») con SKUs por nicho profesional: Seguridad Privada en Eventos, Verificación de Equipos de Laboratorio, Clínica de Estética, Arremate em Leilão da Caixa, más guías tributarias/jurídicas (reforma CBS, holding, IR de aposentados, perícia judicial); formato de entrega, precio y landing sin ver (la API no trae URL ni copy).
+- **Por qué es ganador:** cohorte **≥50/72 activos de 7+ días** (limit 50 = piso), un solo page_id (1495378933656608; 261 ads con ALL) · ≥5 fechas de creación (12-02, 12-11, 12-13, 12-15, 12-16, 12-17) y el más nuevo de hace 13 d (operador vivo) · página de marca (no persona), títulos sin cara · moneda USD en el ad (¿oferta internacional/geo-redirigida?) · multi-SKU: no hay un único producto a copiar, el molde es «manual visual por oficio».
+- **Qué hacer:** modelar «manual visual de una página por tema» para un oficio regulado y llevarlo a IT y RO, luego DE/FR; verificar en la PC qué vende (PDF vs curso), precio y embudo antes de decidir. Ojo: parte de los SKU rozan oficios-de-obra/servicios, elegir solo temas de conocimiento.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1495378933656608)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-29 tarde)**
+- Larissa Xavier (1406074185926856): 129 ads, USD, lote ≤4 d, cohorte 7+ = 0 («60 mapas para vender ao governo», «A perícia judicial, uma página por vez», «Pasta do Patrão Doméstico 2027», cardápio = recetario excluido); mismo molde «uma página por vez» que Central Didática; re-medir ~01-05.
+- AprovaNext (1541354619058015): 1 ad «60 dos 100 pontos estão em uma matéria» (USD, 12-26), mismo molde; Digital Online (130591030146340): 12 ads «Assistente Técnico Blindado» (perícia), 3 de 7+; bajo la vara.
+- Ingeniería eléctrica/mecánica (pdf) = 0 ads; perícia judicial = academias y personas (Clube do Perito, Magno Engenharia, RF Engenharia = servicio/curso).
+
+
 ### 🎯 «OAB EM HQ»: la 1ª fase de la OAB en historietas (R$ 27) + «Mapa da Aprovação OAB» — Luzia Almeida BR · `mapas-mentais-concursos-br` · 2026-12-28 (tarde) · sesión BR
 - **Qué es:** material digital de repaso de la 1ª fase del examen de la OAB (abogacía) en formato historieta («OAB EM HQ: a 1ª fase em quadrinhos», «OAB EM HQ por R$ 27») más el SKU anterior «Mapa da Aprovação OAB»; formato de entrega y landing sin ver (la API no trae URL).
 - **Por qué es ganador:** cohorte **22/22 activos de 7+ días**, un solo page_id (1513977818456348; 22 < 50, conteo completo; 88 ads con ALL) · ≥5 fechas de creación (12-04/05 hasta 12-20) y ads de los últimos 30 d (operador vivo; sin ads nuevos hace ~8 d) · rotando dos SKU/ángulos · molde distinto al de Marcelomapas y Resumos da Tropa (historieta vs mapas/cuadros) · página con nombre de persona: marca personal a juzgar en el snapshot (los títulos no la muestran como protagonista).
