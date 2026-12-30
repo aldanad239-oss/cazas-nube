@@ -274,3 +274,4 @@
 ## [2026-12-29] caza-auto | EN B workbooks-contabilidad-us (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-29] caza-auto | BR B ingenieria-calculo-br (tarde) → 1 candidatos a bandeja
+## [2026-12-29] caza-auto | ES B recursos-consultorio-es (tarde) → 0 candidatos a bandeja

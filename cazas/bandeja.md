@@ -903,6 +903,8 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-29 (tarde): nada que pase la vara; se barrió historia clínica, fonoaudiología, enfermería, kinesiología, odontología, nutrición, terapia ocupacional, pediatría, consentimiento informado. Señales: Fonoaudiología Profesional 2/10 de 7+ («La Valija de la Fono», ráfaga desde 12-22) y Varneth 2/16 («+100 fichas», producto no visible), re-medir ~01-05.
+
 ### 🎯 Kit Anfitrión 5 Estrellas (61 carteles con QR + libro de bienvenida, editable en Canva) — Matriz Digital AR · `kits-anfitrion-alquiler-es` · 2026-12-29 · sesión ES
 - **Qué es:** kit digital para anfitriones de alquiler vacacional: 61 carteles en 3 estilos «editable en Canva», cartel con QR en la puerta, guía de la casa en el celular y libro de bienvenida; precio no visible en los ads de la página (el operador gemelo Anfitrión de 10 anuncia «El kit entero cuesta 17 €»).
 - **Por qué es ganador:** Matriz Digital AR cohorte ≥30 / 108 activos de 7+ días (floor: la API devuelve los 50 más nuevos; el más viejo ~20 d), un solo page_id, un solo título repetido en ≥8 fechas de creación y lotes de los últimos 2 d (operador vivo) · mismo molde en una segunda página (Anfitrión de 10, ≥14 ads de ayer, cohorte 0) · no es marca personal.
