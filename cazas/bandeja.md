@@ -438,6 +438,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Atlas visual para consultar na obra» / «Atlas das Patologias»: atlas visuales de arquitectura e ingeniería civil para profesionales y estudiantes — Arq Marina Costa BR · `atlas-visual-obra-arq-br` · 2026-12-30 (mañana) · sesión BR
+- **Qué es:** atlas visual digital «para consultar na obra» (patologías de la construcción y fichas de arquitectura), anunciado con la misma pieza desde ~11-22; formato de entrega, precio y landing sin ver (la API no trae URL ni copy).
+- **Por qué es ganador:** cohorte **≥21/50 activos de 7+ días** (limit 50 = piso; 432 ads con ALL), un solo page_id (1498513230270862) · ≥5 fechas de creación distintas (11-22 → 12-28) y el más nuevo de <1 d (operador vivo) · títulos sin cara, social proof «⭐ 4.9 Avaliações» · moneda USD (¿oferta geo-redirigida?).
+- **Qué hacer:** modelar un atlas visual de patologías/consulta rápida para arquitectos e ingenieros civiles y llevarlo a IT y RO, luego DE/FR; antes, verificar en la PC qué vende, precio y embudo. Ojo: (a) el nombre de página es persona («Arq Marina Costa»), confirmar que no hay cara en el creativo; (b) tema cercano a oficios-de-obra-y-taller, tomar solo la parte de conocimiento profesional.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1498513230270862)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día BR (2026-12-30 mañana)**
+- AprovaMais (1301323986387464): 13/22 de 7+, SKUs «<tema> Visual 2026» (Diesel, Florestal, Mecânica Industrial, Máquinas Pesadas…), USD, último lote 12-28; rama mecánica/taller (cerca de oficios-de-obra), sin tarjeta.
+- Central do Engenheiro (1298370546694965): 0/31, el más viejo 6,97 d; re-medir ~01-02.
+- Lara ge (1364699636727827): 44 ads ≤4,4 d, cohorte 0 (acupuntura/pontos); re-medir ~01-03.
+- Arq Nexo (1277680395419642): 79 ads ≤1,4 d, cohorte 0 (assets Revit/SketchUp, fichas de jardín/urbanismo); re-medir ~01-05.
+- Guia Visual Prático (1415020561697880): 15 ads ≤1,7 d, cohorte 0 («A endoscopia explicada em desenho»); re-medir ~01-03.
+- Figura Fácil (1122212404317247): 11 ads ≤0,9 d, cohorte 0 («Mapa Fácil do MEI 2027 + 4 bônus»); Edgar Projetos (888334494352521): 22 ads ≤0,9 d (CLP), cohorte 0.
+
 ### 🎯 «Manual Visual do …»: manuales visuales de una página por tema para profesionales (seguridad privada, laboratorio, clínica de estética, leilão da Caixa, tributario/jurídico) — Central Didática BR · `ingenieria-calculo-br` · 2026-12-29 (tarde) · sesión BR
 - **Qué es:** fábrica de material digital «Manual Visual da/do <oficio o tema>» («Cada assunto numa página») con SKUs por nicho profesional: Seguridad Privada en Eventos, Verificación de Equipos de Laboratorio, Clínica de Estética, Arremate em Leilão da Caixa, más guías tributarias/jurídicas (reforma CBS, holding, IR de aposentados, perícia judicial); formato de entrega, precio y landing sin ver (la API no trae URL ni copy).
 - **Por qué es ganador:** cohorte **≥50/72 activos de 7+ días** (limit 50 = piso), un solo page_id (1495378933656608; 261 ads con ALL) · ≥5 fechas de creación (12-02, 12-11, 12-13, 12-15, 12-16, 12-17) y el más nuevo de hace 13 d (operador vivo) · página de marca (no persona), títulos sin cara · moneda USD en el ad (¿oferta internacional/geo-redirigida?) · multi-SKU: no hay un único producto a copiar, el molde es «manual visual por oficio».

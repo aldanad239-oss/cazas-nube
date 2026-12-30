@@ -278,3 +278,5 @@
 ## [2026-12-29] caza-auto | EU B biblioteca-schede-illustrate-it (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-30] caza-auto | EN C operadores → 0 candidatos a bandeja
+
+## [2026-12-30] caza-auto | BR A huella → 1 candidato a bandeja
