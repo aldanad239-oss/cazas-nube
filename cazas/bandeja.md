@@ -25,6 +25,12 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-30: nada que pase la vara; se barrió Maestrías Digitales, Study Pages Co., Smart Digital, Psychology Approaches, Planuppro (todo lo vivo ya tiene tarjeta).
+
+Señales del día EN (2026-12-30):
+- Psychology Approaches, Schematized (1487208184480833): 0 activos, apagó los ads (55 inactivos); re-medir ~01-13.
+- Maestrías Digitales: 188 activos, lotes nuevos 12-28/29 (Personal Finance 80 maps, GCSE Maths, Reading Code) ≤5 d; `math` 34/49 de 7+, ya tarjeta.
+- Study Pages Co. `exam` bajó a 24/50 de 7+ (desde ≈48 el 12-26).
 EN 2026-12-29 tarde: nada nuevo que pase la vara; se barrió accounting workbook pdf, bookkeeping practice workbook, QuickBooks exercises, tax preparation practice workbook, payroll accounting exercises (la oferta que pasa ya tiene tarjeta del 12-21).
 
 Señales del día EN (2026-12-29 tarde):
