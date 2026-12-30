@@ -25,6 +25,12 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-29 tarde: nada nuevo que pase la vara; se barrió accounting workbook pdf, bookkeeping practice workbook, QuickBooks exercises, tax preparation practice workbook, payroll accounting exercises (la oferta que pasa ya tiene tarjeta del 12-21).
+
+Señales del día EN (2026-12-29 tarde):
+- «7 Workbooks + 8 Bonuses · $27» bookkeeping: la oferta de la tarjeta del 12-21 ya corre en red. Julie Harper Bookkeeping (1249670194904132) ≥45/50 de 7+ (piso; antes 0/50 ráfaga), The Kit Library (1440434845817613) US ≥40/50, Atril Estudio (1282575998279080) US ≥26/50 con «The Bookkeeper's Practice Kit» (producto ahora identificado; no es música). Tres operadores, cada uno ≥10: prueba fuerte para decidir la tarjeta del 12-21. Evidencia: API; snapshot y embudo no verificados desde la nube.
+- Oriana Viscontii (722604087605349) mismo molde, ≥20 ads todos de 12-27 (cohorte 0); Sofia Lind (CLP, LatAm) mismo molde; re-medir ~01-05.
+
 ### 🎯 DSM-5-TR en 220 mapas visuales + 6 bonos, $27 — Psychology Made Visual US/GB · `estudio-visual-pdf` · 2026-12-29 · sesión EN
 - **Qué es:** pack PDF de «220 DSM-5-TR maps + 6 bonuses» por US$ 27 (título del ad): una página por trastorno, diagnóstico diferencial, farmacología por familia de fármacos y guía de primer intake; para estudiantes de psicología y enfermería.
 - **Por qué es ganador:** cohorte 7+ US ≥38/50 (66 activos) · GB 48/50 de 7+ (54 activos) · NZ 0 · un solo page_id 1390501117490655 · más viejo ≈36 d · ≥12 fechas de creación distintas y lote nuevo del 12-28 (5 ads, operador vivo) · página sin cara ni persona · ángulos variados (diferencial, «exam in two days», anti-releer).

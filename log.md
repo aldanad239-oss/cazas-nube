@@ -271,3 +271,4 @@
 
 ## [2026-12-29] caza-auto | ES A huella (mañana) → 1 candidatos a bandeja
 ## [2026-12-29] caza-auto | EU B mapas-enfermeria-it → 0 candidatos a bandeja
+## [2026-12-29] caza-auto | EN B workbooks-contabilidad-us (tarde) → 0 candidatos a bandeja
