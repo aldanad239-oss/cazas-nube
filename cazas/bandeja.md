@@ -1337,6 +1337,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-30: nada que pase la vara; se siguieron operadores EU (PrepMaster IT 0/50 ráfaga ≤2,9 d, Visiva IT 41/51 y Mappe per Concorsi IT 29/33 ya con tarjeta, Kit de Farmacologie RO 7/42, La Mappa CI 2027 1/5, Croba IT 0 activos). Señales: ninguna nueva; re-medir PrepMaster y Kit Farmacologie ~01-06.
+
 EU 2026-12-29 (tarde): nada que pase la vara; se barrió schede illustrate/HACCP/tavole anatomia (IT), fișe ilustrate/planșe (RO). Señales: Skills Illustrated IT ≥50 activos todos ≤5,7 d (re-medir ~01-05); Paola Smith «72 tavole» cohorte IT 3 (re-medir ~01-03); Dr Joao Capo eco 120 tavole ráfaga ≤1,3 d.
 
 EU 2026-12-29: nada que pase la vara; se barrió mappe concettuali infermieristica, schemi infermieri pdf, infermieri appunti pdf, OSS schede, esame infermieristica mappe (IT), hărți mentale asistenți (RO) y 5 conteos page_id.
