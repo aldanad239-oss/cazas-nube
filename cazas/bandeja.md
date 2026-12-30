@@ -925,6 +925,30 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 120 casos de la NIIF 18 con el párrafo (mapas contables) — Mapas Técnicos · `mapas-fiscales-mx-co` · 2026-12-30 · sesión ES
+- **Qué es:** producto digital de mapas/casos de contabilidad: «120 casos de la NIIF 18 con el párrafo» y «¿Dónde va cada partida con la NIIF 18?»; formato PDF/mapas por el molde de la red, precio no visible (USD en la API).
+- **Por qué es ganador:** cohorte 15 / 19 activos de 7+ días, un solo page_id, un solo título repetido en 5 fechas de creación (el más viejo ~17,7 d) y 2 ads nuevos del 12-26 (operador vivo) · MX 18 · CO 19 activos · no es marca personal (página temática).
+- **Qué hacer:** modelar «casos resueltos de la norma contable nueva con cita del párrafo» como PDF de bajo ticket; llevarlo a IT y RO (contabilidad IFRS para contables/estudiantes) y DE; ángulo: «sin leer la norma: cada partida, dónde va».
+- **Ads Library:** [Mapas Técnicos MX](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1471961859325140) (también CO)
+- **Landing:** no hay URL en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, entrega, checkout vs WhatsApp). Ads: `1584166157077953`, `2122319341763719`, `1476034010646080`.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (≥3 fechas de creación y ≥1 ad de <30 d). Corte 7 d en ad_creation_time ≤ 1798029700.
+
+### 🎯 120 Mapas y Casos de la NIIF para las PYMES 2027 — Niif Pymes · `mapas-fiscales-mx-co` · 2026-12-30 · sesión ES
+- **Qué es:** «120 Mapas y Casos de la NIIF para las PYMES 2027», mapas + casos contables en digital; mismo molde «120 …» que Mapas Técnicos (¿misma red?); precio no visible.
+- **Por qué es ganador:** cohorte 10 / 24 activos de 7+ días (justo la vara), un solo page_id y un solo título, ≥8 fechas de creación, 3 ads nuevos del 12-28 (operador vivo) · el más viejo ~18,5 d · no es marca personal.
+- **Qué hacer:** modelar el mapa + casos de la norma para pymes (versión «2027»); llevarlo a IT y DE (contables de pymes) y RO; ángulo: actualizado a la norma del año.
+- **Ads Library:** [Niif Pymes MX](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1416005618265140) (país principal sin verificar)
+- **Landing:** no hay URL en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir. Ads: `2727065671081400`, `1865078324753127`, `3476092599241079`.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (≥3 fechas y ≥1 ad <30 d). Corte 7 d ≤ 1798029700; en el límite de la vara: re-medir ~01-06.
+
+Señales del día ES (2026-12-30 mañana):
+- Mati Aguirre (1409432148929555): ≥30/50 de 7+ (piso; 73 activos), contabilidad práctica/finanzas de negocio/informática «en 300 mapas», multitema y nombre de persona → posible marca personal, sin tarjeta; verificar en la PC.
+- Playbook Visual PM (1440423292491014): 3/11 de 7+ («Cada ajuste del cierre 2026, ya resuelto»), mismo molde NIIF; re-medir ~01-06.
+- Punto Digital (222625143077846): «Mapa Tributario 2027» solo 3 ads; Academia Contable/Mapa Fiscal/Reforma tributaria ya tienen tarjeta.
+- Kontalid CO (108728580529536): herramientas gratis (liquidador IVA), lead magnet; sin tarjeta.
+
 ES 2026-12-29 (tarde): nada que pase la vara; se barrió historia clínica, fonoaudiología, enfermería, kinesiología, odontología, nutrición, terapia ocupacional, pediatría, consentimiento informado. Señales: Fonoaudiología Profesional 2/10 de 7+ («La Valija de la Fono», ráfaga desde 12-22) y Varneth 2/16 («+100 fichas», producto no visible), re-medir ~01-05.
 
 ### 🎯 Kit Anfitrión 5 Estrellas (61 carteles con QR + libro de bienvenida, editable en Canva) — Matriz Digital AR · `kits-anfitrion-alquiler-es` · 2026-12-29 · sesión ES

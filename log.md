@@ -280,3 +280,5 @@
 ## [2026-12-30] caza-auto | EN C operadores → 0 candidatos a bandeja
 
 ## [2026-12-30] caza-auto | BR A huella → 1 candidato a bandeja
+
+## [2026-12-30] caza-auto | ES B mapas-fiscales-mx-co → 2 candidatos a bandeja
