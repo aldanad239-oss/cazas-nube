@@ -248,6 +248,7 @@ La corrida de la tarde siempre es **B perforar** (lo dice `cazas/nube/NUBE.md` �
 Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de cazar (con «en curso») y
 la completa al terminar.
 
+| 2026-12-31 (mañana, 06:50) | EU | A huella (jueves) — en curso | — | — | — | — |
 | 2026-12-31 (mañana, 06:40) | BR | B perforar (jueves; superficial BR libre más viejo: reforma-tributaria-2027-br + hijo apostilas-app-questoes-br, última toca 12-21) | reforma-tributaria-2027-br | 7 kw + 6 conteos page_id | 0 tarjetas; 4 señales (Aprovex ≈26/39, Trilha ≈38/44, Acervo Prático 8/28, Concurso Certo 0/23) | superficial; re-medir Acervo Prático ~01-04 |
 | 2026-12-31 (mañana, 06:45) | ES | C operadores (jueves; tabla ES + señales del 12-30: Aprende Fácil, Mapas Técnicos, Niif Pymes) | — | 8 conteos page_id + 1 kw (Aprende Fácil 10/10, Mapas Técnicos 15/19, Niif Pymes 11/23, Playbook Visual PM 7/10, Maestro 16/27, Mapa Fiscal 21/33, Página a Página ≥36/50, FemBooks LAJ cohorte 0) | 0 tarjetas; 2 señales | 0 nodos nuevos |
 | 2026-12-31 (mañana, 06:40) | EN | A huella (jueves) | — | payhip, instant download pdf, protocol pdf, cheat sheet bundle, gumroad, $27 templates bundle, printable planner instant access + 5 conteos page_id (Curetonix, Sofia Martinez, Stark, Family File, Spreadsheetables) | 0 tarjetas; 4 señales (Family File 0/50 cumple 7 d ~12-31; Stark vivo ≈25/30 ya tarjeta); trampas: gumroad/payhip → INR/IDR/EUR y juegos, $27 templates → PLR; ver RAW `2026-12-31-en-A-huella` | sin nodo nuevo; re-medir Family File ~01-02 |
