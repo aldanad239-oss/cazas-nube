@@ -452,6 +452,14 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-31 (mañana): nada que pase la vara; se barrió apostila + aplicativo de questões (INSS, Banco do Brasil), fichas visuais BACEN/Receita, reforma tributária guía prático.
+
+**Señales del día BR (2026-12-31 mañana)**
+- Aprovex Concursos (231136366760782): ≈26/39 de 7+ («Apostila Completa + Aplicativo de Questões»), sigue creciendo, ya tarjeta 12-21.
+- Trilha do Estudo (641390105728644): ≈38/44 de 7+, mismo molde, ya tarjeta 12-21.
+- Acervo Prático (1523263044199475): 8/28 de 7+ (BACEN/Receita Federal 2027 «Fichas Visuais + 4 Bônus», SES-DF 525 mapas), a 2 de la vara; re-medir ~01-04.
+- Concurso Certo (1511574918701508): 0/23, ráfaga ≤5 d (kits PMPE/PMSP/GCM R$ 14,90-24,90).
+
 ### 🎯 «Manuais de Medicina em PDF» (Nutrologia, Menopausa, Psicofármacos, Infarto…): manuales de consulta médica multi-SKU — Amo Resumos BR · `concursos-resumos-y-mapas-br` · 2026-12-30 (tarde) · sesión BR
 - **Qué es:** manuales/resúmenes de medicina en PDF («PDF ou impresso»), un SKU por tema (Nutrologia, Menopausa e Terapia Hormonal, Psicofármacos 3ª ed., Medicina da Longevidade 2027, Infarto R$ 29,90, Medicina da Dor, DII, Medicina do Trabalho); landing/checkout sin ver.
 - **Por qué es ganador:** 71 activos con cohorte **≥27 de 7+** inferida (50 mostrados incluyen 6 de 7+ de 7,6-8,5 d; los ~21 restantes son más viejos; limit 50 = piso), un solo page_id (109673104683776) · ≥5 fechas de creación (12-17 → 12-30, el más nuevo <1 d) · señal previa 12-17 con 9/28 → ahora pasa · sin persona en el nombre de página.
