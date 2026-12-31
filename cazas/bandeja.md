@@ -946,6 +946,21 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía de Aduanas y Tributos Aduaneros DIAN (guía PDF, Colombia) — Aprende Fácil · `mapas-gestion-administracion-ar` · 2026-12-30 · sesión ES
+- **Qué es:** «Guía de Aduanas y Tributos Aduaneros DIAN 🇨🇴», guía digital de comercio exterior/aduanas para estudiantes y profesionales (formato PDF/mapas según el molde de la página); precio no visible (USD en la API). Una SKU de la fábrica multitema Aprende Fácil (la misma tiene sucesiones, peritaje de tránsito, ingeniería industrial, contratación pública, Procuraduría, concurso docente).
+- **Por qué es ganador:** cohorte 10 / 10 activos de 7+ días con el término `aduanas` (un solo page_id, un solo título, creados el 12-21; el más viejo ~9 d); la página sostiene 177 activos y renueva SKUs cada 1-2 días (≥3 fechas de creación, ≥1 ad <30 d: operador vivo) · CO · no es marca personal (página temática) · es piso exacto de la vara: re-medir ~01-06.
+- **Qué hacer:** modelar «guía de aduanas / comercio exterior por país» como PDF de bajo ticket para quien estudia o trabaja de eso; llevarlo a RO e IT (importadores/despachantes) y DE; ángulo: «el procedimiento aduanero paso a paso, sin leer el estatuto». Misma fábrica que ya está como señal (Aprendia/Aprende Fácil): ver si conviene tratarla como una sola tarjeta de molde.
+- **Ads Library:** [Aprende Fácil CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1242519118946920) (también MX y AR en otros SKUs)
+- **Landing:** no hay URL en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, entrega, checkout vs WhatsApp). Ads: `1675250727417557`, `1581074337186233`, `1490474497489470`.
+- Score n/e (embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (corte 7 d ≤ 1798073100; los 10 ads son de 1797887440-1797887489).
+
+Señales del día ES (2026-12-30 tarde):
+- Aprende Fácil (1242519118946920): resto de SKUs ≤2 d (Ley de Adquisiciones 120 mapas MX, Sucesiones CO, Peritaje de Tránsito CO, Manual del Litigante MX/AR/CO, Ingeniería Industrial CO/AR, Concurso Docente, 173 resúmenes Procuraduría, Matriz de Peligros en Excel): cohorte 0 por SKU; el único con 10 de 7+ es Aduanas.
+- Excel Apps - Bolivia (751696348028690): sistema de inventarios/ventas/punto de venta en Excel con macros (BOB), 13 activos todos ≤2 d, cohorte 0; re-medir ~01-06.
+- Click&Toma (604463066091732): «Mi Tienda al Día · Sistema en Excel» (USD) 5 de ~4 d y «Plomería a Mano» (oficios: se ignora); cohorte 0.
+- Impulso Empresarial Digital (1542400275619020): «Mega Pack Excel 8 en 1» 3 ads de 6 d + 2 de 4 d, cohorte 0 (re-medir ~01-02).
+
 ### 🎯 120 casos de la NIIF 18 con el párrafo (mapas contables) — Mapas Técnicos · `mapas-fiscales-mx-co` · 2026-12-30 · sesión ES
 - **Qué es:** producto digital de mapas/casos de contabilidad: «120 casos de la NIIF 18 con el párrafo» y «¿Dónde va cada partida con la NIIF 18?»; formato PDF/mapas por el molde de la red, precio no visible (USD en la API).
 - **Por qué es ganador:** cohorte 15 / 19 activos de 7+ días, un solo page_id, un solo título repetido en 5 fechas de creación (el más viejo ~17,7 d) y 2 ads nuevos del 12-26 (operador vivo) · MX 18 · CO 19 activos · no es marca personal (página temática).

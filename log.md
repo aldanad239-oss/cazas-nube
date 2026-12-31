@@ -286,3 +286,4 @@
 
 ## [2026-12-30] caza-auto | BR B concursos-resumos-y-mapas-br (tarde) → 1 candidato a bandeja
 ## [2026-12-30] caza-auto | EN B mapas-mentales-pdf (tarde) → 0 candidatos a bandeja
+## [2026-12-30] caza-auto | ES B mapas-gestion-administracion-ar (tarde) → 1 candidato a bandeja
