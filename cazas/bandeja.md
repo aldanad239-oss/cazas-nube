@@ -1395,6 +1395,21 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fișe de lucru TCC para terapeutas (100 protocoale / 200 fișe «și ce spuneți la fiecare») — Ebookloft RO · `psicologia-fichas-terapeutas-ro` · 2026-12-31 mañana · sesión EU
+- **Qué es:** biblioteca de fichas de trabajo de terapia cognitivo-conductual (TCC) «de printat» para terapeutas: «100 de protocoale TCC cu fișe de lucru», «200 de fișe și ce spuneți la fiecare», «Pagina terapeutului și fișa clientului», plan de sesión listo. Precio y formato exacto no visibles (PDF, por el copy). La página mezcla un segundo molde (poda de frutales, hobby): no es lo que se modela.
+- **Por qué es ganador:** cohorte 7+ RO **22 / 28 activos** (conteo completo, un solo page_id, no es piso); de ellas ≈15 son TCC-terapeutas (lotes 12-22 y 12-23, el más viejo 12-21 ≈ 10 d) · ≥3 fechas de creación (12-21, 12-22, 12-23, 12-27, 12-30) y 4 ads nuevos del 12-30 (operador vivo) · página genérica sin cara · IT 0 activos (hueco en IT, RO es el único mercado donde corre).
+- **Qué hacer:** llevar el molde «fichas de trabajo para profesionales de salud mental» a IT/FR/DE (hoy solo corre en RO) con avatar profesional (psicólogo/terapeuta), no hobby; cruzar con Visiva IT (schede visive psicopatologia) para no duplicar el ángulo.
+- **Ads Library:** [RO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1343435595513606)
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC qué se entrega, precio y checkout, y que no haya cara de terapeuta, antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+Señales del día EU (31-dic mañana):
+- Silvia Moretti IT (1519553207903758): 42 activos, cohorte 0 (el más viejo ≈2,5 d), «missioni da detective» de ortografía/dettato (4,99 €); docentes de primaria; re-medir ~01-05.
+- ReadyKit Guides IT (1525541210636588): 24 activos, cohorte 0 (≤0,9 d), «N lezioni/allenamenti pronti» (patente B, deportes juveniles); re-medir ~01-05.
+- Massage Atlas Italia (1321389357734972): 16 activos, 4 de 7+ (21-24 d) + 12 de hoy; atlas de masaje para profesionales; re-medir ~01-06.
+- Kit Pronti IT (1539430815922466): 5 activos de ≤1 d («12 visite già pronte»); Our Home Haven RO (164741476714365): 12 activos de ≤2,2 d, cohorte 0.
+
 ### 🎯 Megapack Ecografia Doppler Vascolare — protocolli pronti all'uso — Digital Solutions 2 IT · `guardia-medica-residentes` / `protocolos-ecografia-doppler-us` · 2026-12-30 tarde · sesión EU
 - **Qué es:** megapack de protocolos de ecografía Doppler vascular «pronti all'uso» para médicos/técnicos (mismo producto que la tarjeta EN del 12-28 en GB/NZ, ahora corriendo en italiano). Precio y formato (PDF/impreso) no visibles.
 - **Por qué es ganador:** cohorte 7+ IT **10 / 15 activos** (conteo completo, un solo page_id, no es piso) · más viejo ≈14,5 d · lotes creados 12-18 (5), 12-19 (5) y 12-30 (5): ≥3 fechas y lote de hoy (operador vivo) · página genérica sin cara, un único título · RO 0 activos.

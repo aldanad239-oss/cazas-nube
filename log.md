@@ -291,3 +291,4 @@
 ## [2026-12-31] caza-auto | EN A huella → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | BR B reforma-tributaria-2027-br → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | ES C operadores → 0 candidatos a bandeja
+## [2026-12-31] caza-auto | EU A huella → 1 candidato a bandeja
