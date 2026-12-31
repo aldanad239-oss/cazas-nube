@@ -288,3 +288,4 @@
 ## [2026-12-30] caza-auto | EN B mapas-mentales-pdf (tarde) → 0 candidatos a bandeja
 ## [2026-12-30] caza-auto | ES B mapas-gestion-administracion-ar (tarde) → 1 candidato a bandeja
 ## [2026-12-30] caza-auto | EU B guardia-medica-residentes (tarde) → 1 candidato a bandeja
+## [2026-12-31] caza-auto | EN A huella → 0 candidatos a bandeja

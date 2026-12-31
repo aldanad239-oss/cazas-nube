@@ -25,6 +25,13 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-31: nada que pase la vara; se barrió payhip, instant download pdf, protocol pdf, cheat sheet bundle, gumroad, $27 templates bundle, printable planner instant access + 5 conteos page_id.
+
+Señales del día EN (2026-12-31):
+- Family File (1174064399128184): 44 de 50 creados 12-25 (≈5,9 d) con un solo creativo «At 61, my daughter found it all in 19 min»; cohorte 0 hoy y cumple 7 d ~12-31 tarde; la API no dice qué vende (¿organizador de documentos familiares?); re-medir ~01-02.
+- Stark Exam Prep: ≈25/30 de 7+, vivo; ya tiene tarjeta (12-26).
+- Spreadsheetables (110233751896223): «planners you can sell» (PLR/reventa), 6/50 de 7+; no es producto final, no pasa.
+- Curetonix: suplementos físicos + «6-PDF Library $99.99» (Peptide Bible), 0 de 7+.
 EN 2026-12-30 tarde: nada que pase la vara; se barrió mind maps bundle, visual mind maps pdf, dental/veterinary/law/history/engineering/economics/coding maps y cheat sheets.
 
 Señales del día EN (2026-12-30 tarde):
