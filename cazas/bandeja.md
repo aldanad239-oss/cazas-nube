@@ -1373,6 +1373,20 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 - Profe Mariel Rodríguez (1356242177579570): apuntes de psicología, cohorte 9 / 9 pero nombre de persona (marca personal).
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Megapack Ecografia Doppler Vascolare — protocolli pronti all'uso — Digital Solutions 2 IT · `guardia-medica-residentes` / `protocolos-ecografia-doppler-us` · 2026-12-30 tarde · sesión EU
+- **Qué es:** megapack de protocolos de ecografía Doppler vascular «pronti all'uso» para médicos/técnicos (mismo producto que la tarjeta EN del 12-28 en GB/NZ, ahora corriendo en italiano). Precio y formato (PDF/impreso) no visibles.
+- **Por qué es ganador:** cohorte 7+ IT **10 / 15 activos** (conteo completo, un solo page_id, no es piso) · más viejo ≈14,5 d · lotes creados 12-18 (5), 12-19 (5) y 12-30 (5): ≥3 fechas y lote de hoy (operador vivo) · página genérica sin cara, un único título · RO 0 activos.
+- **Qué hacer:** confirma que el molde «Megapack de protocolos <técnica de imagen>» ya vende en IT (fuente) además de GB/NZ; llevarlo a IT/RO/FR/DE en un nicho de imagen distinto (ecocardiograma, ECG, POCUS) en vez de copiar Doppler tal cual; avatar profesional sanitario (no hobby).
+- **Ads Library:** [IT](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1446368681892693) · [RO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1446368681892693)
+- **Landing:** no verificada desde la nube (el API no trae URL): verificar en la PC qué se entrega, precio y checkout antes de decidir.
+- Score n/4 no evaluado · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+Señales del día EU (30-dic tarde):
+- Pescrizioniprontee IT (1183381994868494): ya con tarjeta 12-24; hoy 27 activos pero solo 7 de 7+ (lotes 12-25 y 12-30 son nuevos); cohorte bajó de 10 a 7, re-medir ~01-06.
+- Atlante di Farmacologia IT (1402823649586567): 36 activos, 2 de 7+ (lotes de 12-25 a 12-30, «300 farmaci essenziali, per immagini»); ráfaga, re-medir ~01-06.
+- Fenix Library RO (1455853117614278): ecografie 5 ads de 12-01, 0 de hoy; Studio Facile IT «L'Ecografia Illustrata» 1 ad.
 EU 2026-12-30: nada que pase la vara; se siguieron operadores EU (PrepMaster IT 0/50 ráfaga ≤2,9 d, Visiva IT 41/51 y Mappe per Concorsi IT 29/33 ya con tarjeta, Kit de Farmacologie RO 7/42, La Mappa CI 2027 1/5, Croba IT 0 activos). Señales: ninguna nueva; re-medir PrepMaster y Kit Farmacologie ~01-06.
 
 EU 2026-12-29 (tarde): nada que pase la vara; se barrió schede illustrate/HACCP/tavole anatomia (IT), fișe ilustrate/planșe (RO). Señales: Skills Illustrated IT ≥50 activos todos ≤5,7 d (re-medir ~01-05); Paola Smith «72 tavole» cohorte IT 3 (re-medir ~01-03); Dr Joao Capo eco 120 tavole ráfaga ≤1,3 d.
