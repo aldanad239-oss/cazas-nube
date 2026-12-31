@@ -438,6 +438,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Manuais de Medicina em PDF» (Nutrologia, Menopausa, Psicofármacos, Infarto…): manuales de consulta médica multi-SKU — Amo Resumos BR · `concursos-resumos-y-mapas-br` · 2026-12-30 (tarde) · sesión BR
+- **Qué es:** manuales/resúmenes de medicina en PDF («PDF ou impresso»), un SKU por tema (Nutrologia, Menopausa e Terapia Hormonal, Psicofármacos 3ª ed., Medicina da Longevidade 2027, Infarto R$ 29,90, Medicina da Dor, DII, Medicina do Trabalho); landing/checkout sin ver.
+- **Por qué es ganador:** 71 activos con cohorte **≥27 de 7+** inferida (50 mostrados incluyen 6 de 7+ de 7,6-8,5 d; los ~21 restantes son más viejos; limit 50 = piso), un solo page_id (109673104683776) · ≥5 fechas de creación (12-17 → 12-30, el más nuevo <1 d) · señal previa 12-17 con 9/28 → ahora pasa · sin persona en el nombre de página.
+- **Qué hacer:** modelar el molde «Manual de <especialidad> · condutas» como PDF de entrada R$ ~30 (upsell impreso) para médicos/residentes · llevarlo a IT y RO (medici/studenți la medicină), luego DE/FR; antes verificar en la PC entrega, precio y checkout.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=109673104683776)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir. Precio por título: Infarto R$ 29,90; manuales R$ 157-177 el 12-17 (aproximado, por geo-redirección).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube · Score n/e · Decisión: —
+
+**Señales del día BR (2026-12-30 tarde)**
+- Notion Estudos (128822573650748): 207 activos, plantillas Notion «Caderno do Acadêmico de <carrera>» (nutrição, serviço social, RH, T.O., medicina), los 50 visibles ≤3,6 d; cohorte 7+ no medible; re-medir ~01-04.
+- Resumos de Enfermagem 1 (1341996678997702): 9 activos, 3-4 de 7+ («30 Resumos Ilustrados», «1010 Questões R$ 19»); <10, re-medir ~01-03.
+- Pietra Costa (1077542578784237): 9-20 ads «Por apenas R$10» ≤1,5 d, cohorte 0; re-medir ~01-05.
+- biomedicina.resumo 3 ads (0 de 7+), PreparaFarma/resumosfarma40/FisioIntense 1-2 ads: sin cohorte.
+
 ### 🎯 «Atlas visual para consultar na obra» / «Atlas das Patologias»: atlas visuales de arquitectura e ingeniería civil para profesionales y estudiantes — Arq Marina Costa BR · `atlas-visual-obra-arq-br` · 2026-12-30 (mañana) · sesión BR
 - **Qué es:** atlas visual digital «para consultar na obra» (patologías de la construcción y fichas de arquitectura), anunciado con la misma pieza desde ~11-22; formato de entrega, precio y landing sin ver (la API no trae URL ni copy).
 - **Por qué es ganador:** cohorte **≥21/50 activos de 7+ días** (limit 50 = piso; 432 ads con ALL), un solo page_id (1498513230270862) · ≥5 fechas de creación distintas (11-22 → 12-28) y el más nuevo de <1 d (operador vivo) · títulos sin cara, social proof «⭐ 4.9 Avaliações» · moneda USD (¿oferta geo-redirigida?).

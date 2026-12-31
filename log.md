@@ -283,3 +283,5 @@
 
 ## [2026-12-30] caza-auto | ES B mapas-fiscales-mx-co → 2 candidatos a bandeja
 ## [2026-12-30] caza-auto | EU C operadores → 0 candidatos a bandeja
+
+## [2026-12-30] caza-auto | BR B concursos-resumos-y-mapas-br (tarde) → 1 candidato a bandeja
