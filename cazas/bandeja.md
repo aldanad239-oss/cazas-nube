@@ -25,6 +25,13 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-30 tarde: nada que pase la vara; se barrió mind maps bundle, visual mind maps pdf, dental/veterinary/law/history/engineering/economics/coding maps y cheat sheets.
+
+Señales del día EN (2026-12-30 tarde):
+- USINA Digital (961449890394365): 10 de 7+ del creativo «From Theory to Clinical Confidence.» pero todo es un lote del 12-19 (≈11 d) y la API no dice qué vende (¿semiología clínica?); verificar en la PC; re-medir ~01-06.
+- Kit Online (694829257056991): 25/30 de 7+ en fábrica «Made Visual™/Visual Atlas™» multitema (mejor SKU 6; incluye relojes, excluido).
+- Labdigital (1332998043219880): ≥33 de 7+ pero van build/glamping (hobby/obra), no pasa.
+- Amy Callahan, DigiHub Studio, Isabella Grant: clones «120 maps» en ráfaga ≤5 d, cohorte 0.
 EN 2026-12-30: nada que pase la vara; se barrió Maestrías Digitales, Study Pages Co., Smart Digital, Psychology Approaches, Planuppro (todo lo vivo ya tiene tarjeta).
 
 Señales del día EN (2026-12-30):
