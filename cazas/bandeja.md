@@ -960,6 +960,12 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 - Mapa dos Idiomas (1477444015452260): «520 aulas prontas» de inglés, cohorte 0; molde idiomas ya en lista negra.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-31: nada que pase la vara; se barrió Aprende Fácil (aduanas), Mapas Técnicos, Niif Pymes, Playbook Visual PM, Maestro del Temario, Mapa Fiscal, Página a Página, FemBooks (todo lo que supera 10 ya tiene tarjeta).
+
+Señales del día ES (2026-12-31):
+- Playbook Visual PM (1440423292491014): 7/10 de 7+ con «Cada ajuste del cierre 2026, ya resuelto» (molde NIIF/contabilidad); a 3 de la vara; embudo no verificado desde la nube; re-medir ~01-03.
+- FemBooks (1428908536975654): lote LAJ (10 ads del 12-24, ≈5,7 d) cumple 7 d ~01-01; Educación Física 5/5 de 7+; música excluida; re-medir ~01-02.
+
 
 ### 🎯 Guía de Aduanas y Tributos Aduaneros DIAN (guía PDF, Colombia) — Aprende Fácil · `mapas-gestion-administracion-ar` · 2026-12-30 · sesión ES
 - **Qué es:** «Guía de Aduanas y Tributos Aduaneros DIAN 🇨🇴», guía digital de comercio exterior/aduanas para estudiantes y profesionales (formato PDF/mapas según el molde de la página); precio no visible (USD en la API). Una SKU de la fábrica multitema Aprende Fácil (la misma tiene sucesiones, peritaje de tránsito, ingeniería industrial, contratación pública, Procuraduría, concurso docente).
