@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-31 (tarde): nada que pase la vara; se barrió instructor lesson plans, corporate trainer toolkit, training session outlines + 3 conteos page_id (Charles Whitmore, Francis Rutherford, Mirtha Campbell): todo en ráfagas ≤2 d, cohorte 0.
 EN 2026-12-31: nada que pase la vara; se barrió payhip, instant download pdf, protocol pdf, cheat sheet bundle, gumroad, $27 templates bundle, printable planner instant access + 5 conteos page_id.
 
 Señales del día EN (2026-12-31):
