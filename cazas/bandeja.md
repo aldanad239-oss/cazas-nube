@@ -977,6 +977,20 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 - Mapa dos Idiomas (1477444015452260): «520 aulas prontas» de inglés, cohorte 0; molde idiomas ya en lista negra.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 «49 fichas de ecografía / exploración clínica paso a paso» — Guias profesionales - aprendia MX (amplía la tarjeta del 12-22) · `fichas-visuales-guias-profesionales` · 2026-12-31 tarde · sesión ES
+- **Qué es:** packs PDF del molde «N fichas para explorar <tema>» + «guía visual / paso a paso» en MXN, rama salud: ecografía obstétrica, «una guía visual para estudiar ecografía», exploración abdominal y pélvica. Precio no visible por API.
+- **Por qué es ganador:** **31 de 50 devueltos con 7+ días** (`fichas` + page_id, piso; 276 activos), el más viejo ≈10 d, tres lotes de creación (12-22, 12-25, 12-28/29) = operador vivo; catálogo de marca sin cara de persona. Página **no medida** en la tarjeta del 12-22 y la de mayor cohorte de la red. Las otras 6 fanpages hermanas devuelven 0/50 de 7+ por el tope (los 50 más nuevos, ≤3,4 d).
+- **Qué hacer:** modelar **un** tema de salud concreto (ecografía obstétrica o exploración física), no multitema · MX es fuente → llevarlo a IT y RO (ya hay molde de schede visive) y luego DE/FR · ángulo «N fichas + guía visual paso a paso para estudiar/consultar». Ojo: la red mezcla velas, recetas y veterinaria (excluidos): no tocarlos.
+- **Ads Library (MX):** [Guias profesionales - aprendia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1379772175208716&q=fichas)
+- **Landing:** la API no trae URL; embudo no verificado desde la nube: verificar en la PC (precio, entrega, checkout vs WhatsApp y si las fanpages son un mismo operador). Ads: `1142320072166661`, `1168133856020203`, `4556821787898057`.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube · longevidad por API (corte 7 d ≤ 1798159200).
+
+Señales del día ES (2026-12-31 tarde):
+- Red Aprendia, otras 6 fanpages (Aprende Rapido 248 act., Guías y Manuales 153, Aprende con Guias Profesionales 694, Aprendia : Guias profesionales 292, Aprende Fácil con Guías 204, Guias profesionales Aprendia 226): 0/50 de 7+ por el tope (≤3,4 d), multitema; re-medir con `fichas` ~01-07.
+- Atlas Visual (1090312117500910) BRL: 11 activos, 3 de 7+ (ECG, sexología, pediatría); ECG Paso a Paso (1298517586680338) BRL: 1 activo, 16 históricos; no llegan a 10.
+- ecografía/POCUS: Aprende Ya 1288181344388955 y Guía Visual de Estudio (BRL) en ráfaga ≤1,9 d; Dra Andrea Barrientos = WA de persona; radiología, nutrición clínica y estadística sin cohorte.
 ES 2026-12-31: nada que pase la vara; se barrió Aprende Fácil (aduanas), Mapas Técnicos, Niif Pymes, Playbook Visual PM, Maestro del Temario, Mapa Fiscal, Página a Página, FemBooks (todo lo que supera 10 ya tiene tarjeta).
 
 Señales del día ES (2026-12-31):
