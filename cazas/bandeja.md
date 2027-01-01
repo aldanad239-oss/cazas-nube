@@ -1426,6 +1426,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-31 tarde: nada que pase la vara; se barrió contabilità excel/principianti, modelli contratti (IT), contabilitate/facturare PFA/plan de afaceri (RO). Señal: Lumvia IT («72 fogli Excel», 12 activos, todos ≤5 d, lotes 12-26/29/31) → re-medir ~01-06.
+
 ### 🎯 Fișe de lucru TCC para terapeutas (100 protocoale / 200 fișe «și ce spuneți la fiecare») — Ebookloft RO · `psicologia-fichas-terapeutas-ro` · 2026-12-31 mañana · sesión EU
 - **Qué es:** biblioteca de fichas de trabajo de terapia cognitivo-conductual (TCC) «de printat» para terapeutas: «100 de protocoale TCC cu fișe de lucru», «200 de fișe și ce spuneți la fiecare», «Pagina terapeutului și fișa clientului», plan de sesión listo. Precio y formato exacto no visibles (PDF, por el copy). La página mezcla un segundo molde (poda de frutales, hobby): no es lo que se modela.
 - **Por qué es ganador:** cohorte 7+ RO **22 / 28 activos** (conteo completo, un solo page_id, no es piso); de ellas ≈15 son TCC-terapeutas (lotes 12-22 y 12-23, el más viejo 12-21 ≈ 10 d) · ≥3 fechas de creación (12-21, 12-22, 12-23, 12-27, 12-30) y 4 ads nuevos del 12-30 (operador vivo) · página genérica sin cara · IT 0 activos (hueco en IT, RO es el único mercado donde corre).

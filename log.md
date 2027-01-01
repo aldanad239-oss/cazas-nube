@@ -295,3 +295,4 @@
 ## [2026-12-31] caza-auto | EN B planes-de-clase-instructores (tarde) → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | BR B mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | ES B fichas-visuales-guias-profesionales (tarde) → 1 candidato a bandeja
+## [2026-12-31] caza-auto | EU B kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
