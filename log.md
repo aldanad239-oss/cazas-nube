@@ -297,3 +297,4 @@
 ## [2026-12-31] caza-auto | ES B fichas-visuales-guias-profesionales (tarde) → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | EU B kits-contables-pdf-excel (tarde) → 0 candidatos a bandeja
 ## [2027-01-01] caza-auto | EN B adhd-founder-kit-us → 1 candidato a bandeja
+## [2027-01-01] caza-auto | BR C operadores tabla-br → 0 candidatos a bandeja

@@ -467,6 +467,18 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2027-01-01 (C operadores): nada que pase la vara como tarjeta nueva; se re-midieron Resumos Animados, Tutoria EAD, Léo Lima, Clube do Cálculo, Mapas da Guarda, Joneson Paz, cadernodoconcurseiro y Mapas Visuais.
+
+**Señales del día BR (2027-01-01 mañana)**
+- Mapas da Guarda (1281225235079752): **reactivó**, 42/46 de 7+ (antes 6/6 el 12-25); lote nuevo «Edital da Guarda de Santana em mapas» de ~3,4 d y SKUs Campinas/Marituba/«416 mapas GCM Santana»; ya tuvo tarjeta 12-05, cohorte vuelve a pasar la vara; re-medir ~01-12.
+- Resumos Animados (1454128997777436): 27/27 de 7+ (27 activos, más viejo ~28 d, sin lote nuevo desde ~11 d: CETESB, Pinhais, Paranaguá, Praia Grande, Sorriso); ya tarjeta; re-medir ~01-12.
+- Tutoria EAD (113895654244531): 13/19 de 7+ (cayó desde 19/38); 6 ads nuevos de ≤2,7 d (SEDUC-SP y «Converse conosco»); ya tarjeta; re-medir ~01-12.
+- Léo Lima (1393637773840128): 10/18 de 7+ («150 mapas PRF 2027», un solo creativo, 8 ads de ≤6 d); ya tarjeta, persona sin verificar; re-medir ~01-12.
+- Joneson Paz Psicologia (1076193125583247): 37/37 de 7+, sin ad nuevo desde ~19 d; ya tarjeta; re-medir ~01-15.
+- Clube do Cálculo (1309225238944939): 10/10 de 7+ pero último ad creado hace ~40 d → posible zombi (NUBE §4); sin tarjeta.
+- cadernodoconcurseiro (112002716972022): 4/4 activos (cayó desde 18/22), <10.
+- Mapas Visuais & ilustrados (1316538911539485): ≥27/50 de 7+ (93 activos, 23 ads de ≤3,4 d; ningún SKU titulado llega a 10; mezcla de nichos excluidos); sin tarjeta.
+
 ### 🎯 «N Mapas Mentais para <concurso>» (Auditor-Fiscal, Bacen 2027, TRT-MT, DPE-AM) — Juan Torres BR · `mapas-revision-por-concurso-br` · 2026-12-31 (tarde) · sesión BR
 - **Qué es:** packs de mapas mentais en PDF por edital («216 Mapas Mentais para Auditor-Fiscal», «Mapas Mentais Bacen 2027 | Auditor e Técnico», TRT-MT Analista/Técnico, DPE-AM); precio no visible (molde de la categoría R$ 10-30).
 - **Por qué es ganador:** cohorte **11/19** de 7+ activos, un solo page_id (1315241538345524), más viejo ~12,9 d · ≥3 fechas de creación y 7 ads creados hoy (operador vivo) · ALL est. 187 (rota ráfagas por edital desde diciembre) · marginal: 4 de los 11 llevan nombre interno (DPE-AM, AN01_CJ01, sin título) y la marca personal no se pudo descartar (nombre de página = persona; títulos de producto, sin testimonio).
