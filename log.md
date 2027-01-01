@@ -299,3 +299,4 @@
 ## [2027-01-01] caza-auto | EN B adhd-founder-kit-us → 1 candidato a bandeja
 ## [2027-01-01] caza-auto | BR C operadores tabla-br → 0 candidatos a bandeja
 ## [2027-01-01] caza-auto | ES A huella → 2 candidatos a bandeja
+## [2027-01-01] caza-auto | EU B psicologia-fichas-terapeutas-ro → 0 candidatos a bandeja

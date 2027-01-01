@@ -1475,6 +1475,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2027-01-01 mañana: nada que pase la vara; se barrió fișe terapie/CBT/psihoterapie, protocoale psihoterapie, materiale psihologi (RO), schede psicoterapia/CBT/materiali psicologi (IT). Señales: Therapy Toolkit IT (19 de 7+ en 2 SKU) es molde OT Toolkit en lista negra, no va; NeuroBridge Therapy Resources RO (1604934376027497): 11 activos «megapack logopedic», todos ≤3,5 d → re-medir ~01-08; Ebookloft RO sigue 28 activos (ya tarjeta 12-31).
+
 EU 2026-12-31 tarde: nada que pase la vara; se barrió contabilità excel/principianti, modelli contratti (IT), contabilitate/facturare PFA/plan de afaceri (RO). Señal: Lumvia IT («72 fogli Excel», 12 activos, todos ≤5 d, lotes 12-26/29/31) → re-medir ~01-06.
 
 ### 🎯 Fișe de lucru TCC para terapeutas (100 protocoale / 200 fișe «și ce spuneți la fiecare») — Ebookloft RO · `psicologia-fichas-terapeutas-ro` · 2026-12-31 mañana · sesión EU
