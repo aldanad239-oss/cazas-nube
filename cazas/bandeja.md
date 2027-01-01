@@ -25,6 +25,20 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Biblioteca de PDFs de psiquiatría y psicología clínica — Smart Mind Reads US · `adhd-founder-kit-us` (perforando TDAH) · 2027-01-01 · sesión EN
+- **Qué es:** página que vende «Digital PDF» de psiquiatría/psicología clínica, un título por lote de ads (Case Formulation, Comprehensive Review of Psychiatry 2026, Neuropsychological Assessment, Somatic Therapy Workbook, Inattentive ADHD Workbook for Adults); precio no visible por API.
+- **Por qué es ganador:** cohorte 7+ US 11/19 activos (GB/NZ: mismo conjunto de 19, sin desglose) · un solo page_id 1092549587255487 · ≥6 fechas de creación, más viejo ≈ 37 d, lote nuevo del 12-31/01-01 (8 ads, operador vivo) · 516 ads en ALL, catálogo de ≥15 títulos · página sin cara ni persona.
+- **Qué hacer:** molde «un título = un grupo de ads» sobre un catálogo de PDFs clínicos; destino sugerido DE o FR (psicólogos/psiquiatras en formación). ⚠ Varios títulos parecen nombres de libros publicados (¿reventa con derechos?): verificar en la PC qué se entrega antes de decidir; si es reventa, tirar.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1092549587255487) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1092549587255487) · [NZ](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=NZ&view_all_page_id=1092549587255487)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC qué se entrega, precio y checkout.
+- **Score:** 5/10 (vara OK, oferta y derechos sin verificar) · **Decisión:** —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día EN (2027-01-01):
+- ADHD Founder (767137706490421): ≥45/50 de 7+ US (piso, 59 act.), lote nuevo de 5 ads hoy; ya tiene tarjeta (12-24); ojo primera persona del fundador.
+- The 40 Shift (599611459899274): cleaning reset 30 días, 8 ads, cohorte 1-2, ráfaga ≤3 d; re-medir ~01-08.
+- Cozy Hoome (112757221912564): 262 ads pero tienda dropshipping física; fuera.
+
 EN 2026-12-31 (tarde): nada que pase la vara; se barrió instructor lesson plans, corporate trainer toolkit, training session outlines + 3 conteos page_id (Charles Whitmore, Francis Rutherford, Mirtha Campbell): todo en ráfagas ≤2 d, cohorte 0.
 EN 2026-12-31: nada que pase la vara; se barrió payhip, instant download pdf, protocol pdf, cheat sheet bundle, gumroad, $27 templates bundle, printable planner instant access + 5 conteos page_id.
 
