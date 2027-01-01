@@ -453,6 +453,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «N Mapas Mentais para <concurso>» (Auditor-Fiscal, Bacen 2027, TRT-MT, DPE-AM) — Juan Torres BR · `mapas-revision-por-concurso-br` · 2026-12-31 (tarde) · sesión BR
+- **Qué es:** packs de mapas mentais en PDF por edital («216 Mapas Mentais para Auditor-Fiscal», «Mapas Mentais Bacen 2027 | Auditor e Técnico», TRT-MT Analista/Técnico, DPE-AM); precio no visible (molde de la categoría R$ 10-30).
+- **Por qué es ganador:** cohorte **11/19** de 7+ activos, un solo page_id (1315241538345524), más viejo ~12,9 d · ≥3 fechas de creación y 7 ads creados hoy (operador vivo) · ALL est. 187 (rota ráfagas por edital desde diciembre) · marginal: 4 de los 11 llevan nombre interno (DPE-AM, AN01_CJ01, sin título) y la marca personal no se pudo descartar (nombre de página = persona; títulos de producto, sin testimonio).
+- **Qué hacer:** ojo primero en la PC (persona/cara, entrega, precio, checkout) · si pasa, modelar el molde «N mapas por edital + fecha» como PDF de entrada · llevarlo a IT (concorsi, mappe concettuali) y RO (hărți mentale), luego DE/FR; copias vivas del molde en BR: Renan Vale (277 Receita 2027), Geovana Freitas, Alan Matos, Portal Concurseiro, todos en ráfaga cohorte 0.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1315241538345524)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube · Score n/e · Decisión: —
+
+**Señales del día BR (2026-12-31 tarde)**
+- Renan Vale (879014018620215): 0/14, ráfaga ≤1,4 d «277 Mapas Mentais Receita Federal 2027»; re-medir ~01-08.
+- Geovana Freitas (1448844204985936): 0/44, ráfaga ≤4,8 d (USD), «uma folha por tema, separado por cargo»; re-medir ~01-08.
+- Alan Matos (115451494122865): 0/≥50, ráfagas Bacen 350/ANPD 340/Receita 360 ≤6 d; re-medir ~01-08.
+- Carlos Fagundes (1215166155004703): 1/47, «Revisão em 7 dias / de véspera» por edital ≤3,6 d; re-medir ~01-07.
+- Mapadafarda (1525265134000621): 0/19, R$ 9,99 por matéria + PM-PE R$ 19,90 (≤5,1 d); Portal Concurseiro 0/10; Concurseiro de Elite 0/7; Borges school 0/10.
+- Laura Amorim (504490326587190): persona («Mapas da Lulu», 22 ads de ~9 d), ya señal 12-15, no tarjeta.
+
 BR 2026-12-31 (mañana): nada que pase la vara; se barrió apostila + aplicativo de questões (INSS, Banco do Brasil), fichas visuais BACEN/Receita, reforma tributária guía prático.
 
 **Señales del día BR (2026-12-31 mañana)**

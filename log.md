@@ -293,3 +293,4 @@
 ## [2026-12-31] caza-auto | ES C operadores → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | EU A huella → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | EN B planes-de-clase-instructores (tarde) → 0 candidatos a bandeja
+## [2026-12-31] caza-auto | BR B mapas-revision-por-concurso-br (tarde) → 1 candidato a bandeja
