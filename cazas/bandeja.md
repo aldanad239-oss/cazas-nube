@@ -1004,6 +1004,29 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «180 mapas de inglés + 5 bonos» — Aprendamos Inglés AR · `mapas-ingles-es` · 2027-01-01 · sesión ES
+- **Qué es:** pack de 180 mapas visuales para aprender inglés + 5 bonos, pago único («Pagás una vez y es tuyo para siempre»), «$18.990» en el copy (moneda por confirmar, voseo rioplatense). Formato PDF/mapas.
+- **Por qué es ganador:** **≥34 de 50 devueltos con 7+ días** (piso; 89 activos estimados), el más viejo ≈27 d, siete lotes de creación entre 12-05 y 12-31 = operador vivo; una sola oferta repetida en varias versiones de creativo; página de marca (no persona). Solo AR: MX 0, CL 0.
+- **Qué hacer:** modelar el molde «N mapas + bonos, pago único» para inglés (o el idioma local) · ES es fuente → llevarlo a RO e IT (inglés para rumanos/italianos) y luego DE/FR · ángulo: pago único, sin clases en vivo.
+- **Ads Library (AR):** [Aprendamos Inglés](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1207522275785331)
+- **Landing:** la API no trae URL; embudo no verificado desde la nube: verificar en la PC (precio real, checkout vs WhatsApp). Ad más duplicado: `1192324113442437`.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+### 🎯 «Pack Agendas / Calendarios 2027 + bonos» — Mis Plantillas Premium MX/AR/CO · `agendas-calendarios-2027-es` · 2027-01-01 · sesión ES
+- **Qué es:** packs imprimibles de agendas y calendarios 2027 con bonos; precio no visible (USD en la API, sin landing).
+- **Por qué es ganador:** **10 de 47 con 7+ días** en el SKU «agendas» (cohorte justo en la vara, el más viejo ≈8,7 d), más el SKU «calendarios»; lotes 12-24, 12-26, 12-28, 12-30, 12-31, 01-01; activo en MX (78), AR (71) y CO (77). Riesgo: estacional (se apaga tras enero) y cohorte al límite.
+- **Qué hacer:** observar antes de modelar · si se modela, planner/agenda de profesión concreta, no genérica · destino sugerido IT/RO/DE como «planner 2027» solo si la ventana sigue viva; re-medir ~01-08.
+- **Ads Library (MX):** [Mis Plantillas Premium](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1452617851275757&q=agendas)
+- **Landing:** la API no trae URL; embudo no verificado desde la nube: verificar en la PC.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día ES**
+- Plantillas Premium (1434763969725651): «+30 colecciones Mini Yesitos + 5 bonos», 0/14, todo ≤2 d; mismo molde «+ bonos», posible hermana de Mis Plantillas Premium.
+- Fenix Library (1455853117614278): 50 ads de hoy (legionela, emergencias sanitarias, hidráulica), cohorte 0; re-medir ~01-05.
+- SomosBrota (1289866787545031): Planner Digital 0/6 (≤2 d), <10.
+
 ### 🎯 «49 fichas de ecografía / exploración clínica paso a paso» — Guias profesionales - aprendia MX (amplía la tarjeta del 12-22) · `fichas-visuales-guias-profesionales` · 2026-12-31 tarde · sesión ES
 - **Qué es:** packs PDF del molde «N fichas para explorar <tema>» + «guía visual / paso a paso» en MXN, rama salud: ecografía obstétrica, «una guía visual para estudiar ecografía», exploración abdominal y pélvica. Precio no visible por API.
 - **Por qué es ganador:** **31 de 50 devueltos con 7+ días** (`fichas` + page_id, piso; 276 activos), el más viejo ≈10 d, tres lotes de creación (12-22, 12-25, 12-28/29) = operador vivo; catálogo de marca sin cara de persona. Página **no medida** en la tarjeta del 12-22 y la de mayor cohorte de la red. Las otras 6 fanpages hermanas devuelven 0/50 de 7+ por el tope (los 50 más nuevos, ≤3,4 d).
