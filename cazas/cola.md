@@ -250,6 +250,7 @@ La corrida de la tarde siempre es **B perforar** (lo dice `cazas/nube/NUBE.md` �
 Una línea por sesión, la más nueva arriba. La sesión la escribe **antes** de cazar (con «en curso») y
 la completa al terminar.
 
+| 2027-01-01 (tarde, 18:40) | EN | B perforar (viernes tarde; superficial EN libre más viejo: planners-2027-imprimibles, última toca 12-24; en curso) | planners-2027-imprimibles | en curso | — | — |
 | 2027-01-01 (mañana, 06:55) | EU | B perforar (viernes; único virgen EU: psicologia-fichas-terapeutas-ro, solo huella 12-31) | psicologia-fichas-terapeutas-ro | 5 kw RO + 3 IT + 5 conteos page_id | 0 tarjetas; Therapy Toolkit IT molde OT en lista negra; NeuroBridge RO 0/11 (≤3,5 d, re-medir ~01-08); ver RAW `2027-01-01-eu-B-psicologia-fichas-terapeutas-ro` | superficial |
 | 2027-01-01 (mañana, 06:50) | ES | A huella (viernes) | — | plantillas editables pdf acceso inmediato, guía visual pdf, planner imprimible pdf + 6 conteos page_id (Mis Plantillas Premium ×4 países, Aprendamos Inglés ×4, SomosBrota) | 2 tarjetas (Aprendamos Inglés AR ≥34/50; Mis Plantillas Premium 10/47, límite); 3 señales; 2 nodos nuevos propuestos (mapas-ingles-es, agendas-calendarios-2027-es); ver RAW `2027-01-01-es-A-huella` | sin cambio |
 | 2027-01-01 (mañana, 06:45) | BR | C operadores (viernes; tabla BR: Resumos Animados, Tutoria EAD, Léo Lima, Clube do Cálculo, Mapas da Guarda, Joneson Paz, cadernodoconcurseiro, Mapas Visuais) | — | 8 conteos page_id | 0 tarjetas; 8 señales (Mapas da Guarda reactivó 42/46, ya tarjeta 12-05; Clube do Cálculo posible zombi) | — |
