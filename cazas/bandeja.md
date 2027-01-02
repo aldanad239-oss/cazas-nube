@@ -1507,6 +1507,8 @@ ES 2026-11-30 (tarde): nada que pase la vara; se barrió guía PDF, plantillas e
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2027-01-01 tarde: nada que pase la vara; se barrió concorso INPS/agenzia entrate/funzionari/polizia locale/quiz/schemi concorso (IT), hărți mentale/bacalaureat (RO). Señales: Rotinavia IT 14 de 7+/18 pero multitema, sin SKU ≥10; Smarter Guides HQ IT ráfaga ≥50 ads ≤1 d multi-SKU (re-medir ~01-08); Guida Pronta «178 mappe per i concorsi nei Comuni» 2 ads ≤2 d (re-medir ~01-08). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 EU 2027-01-01 mañana: nada que pase la vara; se barrió fișe terapie/CBT/psihoterapie, protocoale psihoterapie, materiale psihologi (RO), schede psicoterapia/CBT/materiali psicologi (IT). Señales: Therapy Toolkit IT (19 de 7+ en 2 SKU) es molde OT Toolkit en lista negra, no va; NeuroBridge Therapy Resources RO (1604934376027497): 11 activos «megapack logopedic», todos ≤3,5 d → re-medir ~01-08; Ebookloft RO sigue 28 activos (ya tarjeta 12-31).
 
 EU 2026-12-31 tarde: nada que pase la vara; se barrió contabilità excel/principianti, modelli contratti (IT), contabilitate/facturare PFA/plan de afaceri (RO). Señal: Lumvia IT («72 fogli Excel», 12 activos, todos ≤5 d, lotes 12-26/29/31) → re-medir ~01-06.
