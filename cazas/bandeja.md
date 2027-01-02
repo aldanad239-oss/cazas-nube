@@ -470,6 +470,20 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Hemodiálise em Imagens» (libro ilustrado PDF, 46 págs · 10 partes + checklist) — Aprenda Vendo BR · `guias-prescricao-medicina-br` · 2027-01-01 (tarde) · sesión BR
+- **Qué es:** e-book PDF ilustrado («explicado com desenhos») de hemodiálise para técnicos/enfermería de diálisis y quien llega a la diálise: 10 partes (fístula, alarmes, peso seco/UF, Kt/V, potássio, cãibra, hipotensão), «Livro + Checklist por R$ 19,90, pagamento único», acceso por e-mail/área de acceso, abre en celular, garantía 7 días. Precio aprox. (anotado en el copy del ad).
+- **Por qué es ganador:** cohorte **30/41** de 7+ activos, un solo page_id (1381475808392119), más viejo ~16 d · 5 fechas distintas de creación y 10 ads creados hoy/ayer (operador vivo, no zombi) · un ad por concepto del libro (fístula, UF, priming, alarmes, Kt/V) = prueba de creativos en serie · nombre de página de marca (no persona, sin cara en los títulos) · nicho de avatar que trabaja de eso, competencia chica (búsquedas angostas sin otro operador; Biblioteca Prática 1/9 es el único clon visto, tema «Visual de Hemodiálise»).
+- **Qué hacer:** modelar el molde «un tema clínico acotado, dibujado, 40-50 págs + checklist a ~20 BRL» · llevarlo a IT (emodialisi per infermieri, «illustrata») y RO (hemodializă pentru asistenți), luego DE/FR; ojo: es un tema médico, revisar la exactitud clínica y el permiso de imagen antes de producir.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1381475808392119)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir (checkout, precio real, upsell).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube · Score n/e · Decisión: —
+
+**Señales del día BR (2027-01-01 tarde)**
+- Descomplica medical (1482831968243606): 16/37 de 7+ (antes 17/31), lote nuevo de ≤3 d con creativos «quiz clínico» (Queimado: quanto de soro?, Pneumotórax ou hemotórax?) además de Manual do Plantão y guías Antibióticos/Gasometria; ya tuvo tarjeta 12-24; re-medir ~01-12.
+- Plantão Pediátrico (1538908155969577): «Doses Pediátricas Rápidas» 1/9 de 7+, 8 ads creados en un solo día (~6,9 d, en el límite); re-medir ~01-05.
+- Porque na Enfermagem (1535658292965869): 0/2 («3 guias de enfermagem», ≤4 d); EJ Editora: «Cofen em 348 mapas» = concursos, ráfaga de ~8 ads, sin medir cohorte.
+- Búsquedas en cero: `protocolos clínicos bolso ebook` (1 ad, persona), `ultrassom guia rápido pdf` (0, ALL sin mirar).
+
 BR 2027-01-01 (C operadores): nada que pase la vara como tarjeta nueva; se re-midieron Resumos Animados, Tutoria EAD, Léo Lima, Clube do Cálculo, Mapas da Guarda, Joneson Paz, cadernodoconcurseiro y Mapas Visuais.
 
 **Señales del día BR (2027-01-01 mañana)**

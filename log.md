@@ -302,3 +302,4 @@
 ## [2027-01-01] caza-auto | EU B psicologia-fichas-terapeutas-ro → 0 candidatos a bandeja
 
 ## [2027-01-01] caza-auto | EN B perforar planners-2027-imprimibles (tarde) → 0 candidatos a bandeja
+## [2027-01-01] caza-auto | BR B perforar guias-prescricao-medicina-br (tarde) → 1 candidato a bandeja
