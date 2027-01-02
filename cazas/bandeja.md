@@ -1026,6 +1026,21 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Farmacología Ilustrada (PDF + videos animados 3D)» — Estudia Sencillo MX/CO · `psicofarmacologia-visual-es` · 2027-01-02 mañana · sesión ES
+- **Qué es:** curso/pack de farmacología visual «sin memorizar» para estudiantes y clínicos de salud: PDF ilustrado + videos animados 3D (copy «Farmacología Ilustrada: PDF y videos 3D»), con ramas de actualización clínica (GLP-1/semaglutida/tirzepatida, interacciones, «semáforo» de fármacos). Página de marca sin cara, ads en USD. Precio no visible por API.
+- **Por qué es ganador:** **≥46 de 50 con 7+ días / 50 activos** (piso por tope de la API; 218 activos en MX, 212 en CO; page_id 113453315134646); el más viejo ≥35 d (creado ~11-27), creados en 5+ fechas distintas y 15 creados hace ~3 d = operador vivo; ~55 ángulos de copy distintos (fábrica de creativos, señal de escala). Antes solo se había medido en cohorte 0 (12-23).
+- **Qué hacer:** modelar el molde «farmacología visual sin memorizar + actualización clínica (GLP-1)» para enfermería/medicina y llevarlo a IT (y DE/FR/RO), con la normativa local; verificar en la PC si es PDF de pago único o membresía/video antes de decidir.
+- **Ads Library:** [MX · Estudia Sencillo](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=113453315134646) · [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=113453315134646)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2027-01-02 mañana)**
+- Nube Digital Latam (113171692103867): 50 activos (tope), ≈26 con 7+ d, creativos solo «⭐ (5/5)» + «Chatea con nosotros»; producto no identificable por API → no pasa el gate; verificar en la PC.
+- Digital nova (113987581660285): 8 activos, 2 nuevos de hoy «130 mapas mentales de urgencias en PDF» (resto veterinaria/memoria); cohorte 0; re-medir ~01-16.
+- Farmacología Visual (1041572865711036): 1 ad «55 mapas mentales de farmacología US$9,90» (BRL), sin cohorte.
+- Farmacología Descomplicada (1182161921654987): 7 ads de hoy «ACCEDE AQUÍ» (BRL), cohorte 0. Conexión Emprendedora AR: 2 ads pack $3.500, sin cohorte.
+- Educación Online GTQ «Farmacología Ilustrada» (1000194223173287): 3 ads ≈25 d; molde Estudia Sencillo en GT; 3/3, debajo de la vara.
+
 ### 🎯 «Plantillas editables para psicólogos» + «Impulsa tu consultorio psicológico» — Cer Solutions MX · `recursos-consultorio-es` · 2027-01-01 tarde · sesión ES
 - **Qué es:** kit de plantillas editables para psicólogos (formatos de consultorio) vendido por página de marca sin cara, ads en USD solo en MX; la misma página vende un SKU aparte de 250 plantillas para ferreterías (oficios, se ignora). Precio y formato exacto no visibles por API.
 - **Por qué es ganador:** **10 de 10 con 7+ días / 10 activos** en MX del SKU psicología (page_id 106139672439939; el más viejo ~88 d, creado 10-06; creados en 7+ fechas entre 10-06 y 12-23; el último hace ~13 d = operador vivo). Tercer operador del mismo molde que la tarjeta del 12-18 (Psicologia & Recursos 22/22 CO, Psicoideas 13/13): el molde «plantillas/formatos para psicólogos» ya corre en CO y ahora en MX. CO 0, AR 0.
