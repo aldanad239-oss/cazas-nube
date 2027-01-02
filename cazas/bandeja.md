@@ -1021,6 +1021,21 @@ BR 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron Mapas 
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Plantillas editables para psicólogos» + «Impulsa tu consultorio psicológico» — Cer Solutions MX · `recursos-consultorio-es` · 2027-01-01 tarde · sesión ES
+- **Qué es:** kit de plantillas editables para psicólogos (formatos de consultorio) vendido por página de marca sin cara, ads en USD solo en MX; la misma página vende un SKU aparte de 250 plantillas para ferreterías (oficios, se ignora). Precio y formato exacto no visibles por API.
+- **Por qué es ganador:** **10 de 10 con 7+ días / 10 activos** en MX del SKU psicología (page_id 106139672439939; el más viejo ~88 d, creado 10-06; creados en 7+ fechas entre 10-06 y 12-23; el último hace ~13 d = operador vivo). Tercer operador del mismo molde que la tarjeta del 12-18 (Psicologia & Recursos 22/22 CO, Psicoideas 13/13): el molde «plantillas/formatos para psicólogos» ya corre en CO y ahora en MX. CO 0, AR 0.
+- **Qué hacer:** modelar el kit de formatos para psicólogos (historia clínica, consentimiento, informes, plan de intervención) y llevarlo a IT (también DE/FR/RO), adaptando la norma local; es la misma decisión que la tarjeta del 12-18, no una oferta nueva. Verificar en la PC embudo y precio antes de decidir.
+- **Ads Library:** [MX · Cer Solutions](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=106139672439939)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score n/e (embudo sin verificar) · Decisión: —
+
+**Señales del día ES (2027-01-01 tarde)**
+- Consultorio Nutri Listo (1431610173366748): 8/8 de 7+ (≈11 d, «+1.500 materiales · 7 módulos», «+3400 Nutricionistas», pago único, USD), a 2 de la vara; re-medir ~01-05.
+- Universo de recursos (1575380205647669): 3 activos («Transforma tus sesiones terapéuticas»), sin cohorte.
+- educa digital (1070457929477883) PEN: 5 activos, consultas infantiles + agenda docente 2027 + meditación (mezcla con excluidos); sin cohorte.
+- Studio Facile: 1 ad «La Fisioterapia Explicada con Dibujos» (USD) en el bloque ES; molde ya conocido.
+- Fonoaudiología, odontología y psicopedagogía: 0-5 resultados sin operador con cohorte (ValorVirtual PEN 4 ads de hoy, ráfaga).
+
 ### 🎯 «180 mapas de inglés + 5 bonos» — Aprendamos Inglés AR · `mapas-ingles-es` · 2027-01-01 · sesión ES
 - **Qué es:** pack de 180 mapas visuales para aprender inglés + 5 bonos, pago único («Pagás una vez y es tuyo para siempre»), «$18.990» en el copy (moneda por confirmar, voseo rioplatense). Formato PDF/mapas.
 - **Por qué es ganador:** **≥34 de 50 devueltos con 7+ días** (piso; 89 activos estimados), el más viejo ≈27 d, siete lotes de creación entre 12-05 y 12-31 = operador vivo; una sola oferta repetida en varias versiones de creativo; página de marca (no persona). Solo AR: MX 0, CL 0.
