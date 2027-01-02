@@ -25,6 +25,11 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2027-01-02 (mañana, C agenda): nada que pase la vara; se siguieron por page_id Smarter Guides HQ, Studio Facile y Central Pack (informe en RAW).
+- Smarter Guides HQ (1459644813890377): `CPT` 27/48 de 7+ (más viejo ~16 d); sin filtro 0/50 (ráfaga de hoy ≤0,4 d: LSAT, NCLEX, CISSP, PLAB 1, FCICM); ya tiene tarjeta (12-10), sin cambio.
+- Central Pack (1178523422005192): `volumes` 14/52 de 7+ (más viejo ~27 d, lote nuevo 01-01); ya pasa la cifra, pero mismo molde que Smart Digital (tarjeta 12-17) y temas minería/petróleo/obra: queda como señal; decidir junto con aquella.
+- Studio Facile (1272162682644374): 0 activos (apagó; últimos ads 12-19/22), re-medir ~01-16.
+
 EN 2027-01-01 (tarde): nada que pase la vara; se barrió teacher binder, virtual assistant templates, nurse brain sheet, real estate checklist, freelancer contracts, small business finance tracker, medical coding, etsy seller planner, student planner 2027, project manager notion.
 - Faultlineltd (1499469526588827, GBP): 22 ads en US/GB/NZ, solo ≈6 de 7+ y mezclados con streetwear; kit pequeño negocio £3,99 + calculadoras de oficios (oficios-de-obra): cohorte <10.
 - Studio Facile y Smarter Guides HQ vuelven por medical coding (ya tienen tarjeta).
