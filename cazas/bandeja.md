@@ -475,6 +475,22 @@ EN 2026-11-30 (2ª corrida, 17:38): nada que pase la vara; se barrió study guid
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «O consultório inteiro por R$ 97» + «50 intervenções para a clínica infantil» (kits de registro clínico y plantillas para psicólogos) — Neuro em pratica BR · `mapas-psicopatologia-br` · 2027-01-02 · sesión BR
+- **Qué es:** kits digitales (PDF/plantillas) para psicólogos: «consultório inteiro» (documentos, registro clínico, casos) a R$ 97 + «50 intervenções para a clínica infantil» + «Registro Clínico Seguro» + «Oito grandes nomes, um mesmo caso» (abordagens comparadas); dirigido al profesional, no a padres. Precio R$ 97 visto en el título del ad; resto no verificado.
+- **Por qué es ganador:** cohorte **15/41** de 7+ activos, un solo page_id (1321238134398935), más viejo ~49 d · ads creados en 8+ fechas distintas entre 11-11 y 01-01, con 5 creativos activos desde hace ~3-4 d (operador vivo, no zombi) · 5 conceptos rotando (consultorio, infantil, registro, 8 nombres, «todo bom psicólogo registra assim») · nombre de página sin persona · operador nuevo: no estaba en el cerebro.
+- **Qué hacer:** modelar el molde «biblioteca de documentos clínicos + kit de intervenciones por público» a ~R$ 97 · mismo nodo que Educacao mind, NeuroKit Clínico y Joneson Paz (3 tarjetas previas) → comparar cuál molde gana · llevarlo a IT (cartelle e moduli per psicologi) y RO (fișe clinice psihologi), luego DE/FR; ojo: «clínica infantil» ≠ neurokids (excluido), es herramienta del psicólogo; confirmar en la landing que no es mentoría ni servicio.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1321238134398935)
+- **Landing:** no disponible (la API no trae URL); verificar en la PC antes de decidir (checkout, precio real, upsell).
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube · Score n/e · Decisión: —
+
+**Señales del día BR (2027-01-02 mañana, huella)**
+- Gleidson Nunes Recursos Pedagógicos (105034902248495): 9/18 de 7+ (un piso bajo la vara), embudo WhatsApp, ads «api.whatsapp.com»/«GARANTA JÁ», más viejo ~33 d; material pedagógico, oferta no legible por API; re-medir ~01-09.
+- Instituto Prime Cursos (1262064986998712): 6/21 de 7+, «+30 Apostilas de Enfermagem R$ 29,90» y «+500 Apostilas Técnicas»; lote nuevo ≤6 d; re-medir ~01-09.
+- Coordenação em Dia (1400073156518188): 7/12 de 7+, «110 documentos prontos para a coordenação» (pedagogía), mismo creativo repetido; re-medir ~01-09.
+- Lucas Vicentin – Projetos Culturais (516160574923023): 0/44 de 7+ (todos ≤5,6 d), «40 projetos culturais R$ 9,90» + servicio de elaboración y radar de editais (mezcla con servicios); sin tarjeta.
+- JSM Planilhas (1137888916082087): 0/50+ de 7+ (103 activos, todos ≤2,4 d; ráfaga de un creativo de reseñas); medir con ALL antes de juzgar.
+- Decoração Sem Complicação (1157534970781745): 1/24, manualidades/moldes (excluido); Escala em Dia 0/7, Pasta da Família 0/5, Tabela Oficina Mecânica 1/3, Receba Certo 0/2: <10.
+
 ### 🎯 «Hemodiálise em Imagens» (libro ilustrado PDF, 46 págs · 10 partes + checklist) — Aprenda Vendo BR · `guias-prescricao-medicina-br` · 2027-01-01 (tarde) · sesión BR
 - **Qué es:** e-book PDF ilustrado («explicado com desenhos») de hemodiálise para técnicos/enfermería de diálisis y quien llega a la diálise: 10 partes (fístula, alarmes, peso seco/UF, Kt/V, potássio, cãibra, hipotensão), «Livro + Checklist por R$ 19,90, pagamento único», acceso por e-mail/área de acceso, abre en celular, garantía 7 días. Precio aprox. (anotado en el copy del ad).
 - **Por qué es ganador:** cohorte **30/41** de 7+ activos, un solo page_id (1381475808392119), más viejo ~16 d · 5 fechas distintas de creación y 10 ads creados hoy/ayer (operador vivo, no zombi) · un ad por concepto del libro (fístula, UF, priming, alarmes, Kt/V) = prueba de creativos en serie · nombre de página de marca (no persona, sin cara en los títulos) · nicho de avatar que trabaja de eso, competencia chica (búsquedas angostas sin otro operador; Biblioteca Prática 1/9 es el único clon visto, tema «Visual de Hemodiálise»).
