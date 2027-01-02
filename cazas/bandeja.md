@@ -25,6 +25,9 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2027-01-01 (tarde): nada que pase la vara; se barrió teacher binder, virtual assistant templates, nurse brain sheet, real estate checklist, freelancer contracts, small business finance tracker, medical coding, etsy seller planner, student planner 2027, project manager notion.
+- Faultlineltd (1499469526588827, GBP): 22 ads en US/GB/NZ, solo ≈6 de 7+ y mezclados con streetwear; kit pequeño negocio £3,99 + calculadoras de oficios (oficios-de-obra): cohorte <10.
+- Studio Facile y Smarter Guides HQ vuelven por medical coding (ya tienen tarjeta).
 ### 🎯 Biblioteca de PDFs de psiquiatría y psicología clínica — Smart Mind Reads US · `adhd-founder-kit-us` (perforando TDAH) · 2027-01-01 · sesión EN
 - **Qué es:** página que vende «Digital PDF» de psiquiatría/psicología clínica, un título por lote de ads (Case Formulation, Comprehensive Review of Psychiatry 2026, Neuropsychological Assessment, Somatic Therapy Workbook, Inattentive ADHD Workbook for Adults); precio no visible por API.
 - **Por qué es ganador:** cohorte 7+ US 11/19 activos (GB/NZ: mismo conjunto de 19, sin desglose) · un solo page_id 1092549587255487 · ≥6 fechas de creación, más viejo ≈ 37 d, lote nuevo del 12-31/01-01 (8 ads, operador vivo) · 516 ads en ALL, catálogo de ≥15 títulos · página sin cara ni persona.
